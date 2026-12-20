@@ -1,0 +1,105 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_LUAN_CHUYEN_CAN_BO_CONG_CHUC",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về luân chuyển cán bộ, công chức",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN CỦA ĐẢNG, QUY ĐỊNH VỀ CÔNG TÁC CÁN BỘ, LUÂN CHUYỂN, ĐIỀU ĐỘNG VÀ BỐ TRÍ CÁN BỘ];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Quan điểm, nguyên tắc",
+          "noiDungChiTiet": "1. Đặt dưới sự lãnh đạo của cấp ủy, tổ chức đảng.\n2. Bảo đảm nguyên tắc tập trung dân chủ.\n3. Gắn luân chuyển với quy hoạch, đào tạo, bồi dưỡng cán bộ.\n4. Không tăng thêm chức danh để thực hiện luân chuyển.\n5. Có cơ chế quản lý, giám sát và đánh giá cán bộ luân chuyển.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Mục đích, yêu cầu",
+          "noiDungChiTiet": "[MỤC ĐÍCH, YÊU CẦU CỦA CÔNG TÁC LUÂN CHUYỂN CÁN BỘ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "1. Luân chuyển cán bộ là [KHÁI NIỆM LUÂN CHUYỂN CÁN BỘ].\n2. Người địa phương là [KHÁI NIỆM NGƯỜI ĐỊA PHƯƠNG].\n3. Cơ quan nơi đi là [KHÁI NIỆM CƠ QUAN NƠI ĐI].\n4. Cơ quan nơi đến là [KHÁI NIỆM CƠ QUAN NƠI ĐẾN].",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "QUY ĐỊNH CỤ THỂ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Phạm vi, đối tượng, chức danh luân chuyển",
+          "noiDungChiTiet": "[PHẠM VI, ĐỐI TƯỢNG VÀ CÁC CHỨC DANH THUỘC DIỆN LUÂN CHUYỂN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Tiêu chuẩn, điều kiện",
+          "noiDungChiTiet": "[TIÊU CHUẨN, ĐIỀU KIỆN CỦA CÁN BỘ ĐƯỢC LUÂN CHUYỂN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Thẩm quyền, trách nhiệm",
+          "noiDungChiTiet": "[THẨM QUYỀN QUYẾT ĐỊNH VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN LIÊN QUAN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Kế hoạch, quy trình, hồ sơ luân chuyển",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ XÂY DỰNG KẾ HOẠCH, QUY TRÌNH VÀ HỒ SƠ LUÂN CHUYỂN CÁN BỘ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Thời gian luân chuyển",
+          "noiDungChiTiet": "[THỜI GIAN, THỜI HẠN LUÂN CHUYỂN VÀ CÁC TRƯỜNG HỢP ĐẶC THÙ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Nhận xét, đánh giá cán bộ luân chuyển",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ NHẬN XÉT, ĐÁNH GIÁ, THEO DÕI KẾT QUẢ VÀ QUÁ TRÌNH CÔNG TÁC CỦA CÁN BỘ LUÂN CHUYỂN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_10",
+          "tieuDeMuc": "Bố trí cán bộ sau luân chuyển",
+          "noiDungChiTiet": "[NGUYÊN TẮC, ĐIỀU KIỆN VÀ PHƯƠNG ÁN BỐ TRÍ CÁN BỘ SAU LUÂN CHUYỂN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_11",
+          "tieuDeMuc": "Chế độ, chính sách",
+          "noiDungChiTiet": "[CÁC CHẾ ĐỘ, CHÍNH SÁCH ĐỐI VỚI CÁN BỘ LUÂN CHUYỂN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_12",
+          "tieuDeMuc": "Kiểm tra, giám sát và xử lý vi phạm",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ KIỂM TRA, GIÁM SÁT VÀ XỬ LÝ VI PHẠM TRONG CÔNG TÁC LUÂN CHUYỂN CÁN BỘ]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}   

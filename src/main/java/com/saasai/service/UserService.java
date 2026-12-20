@@ -2,6 +2,7 @@ package com.saasai.service;
 
 import com.saasai.repository.BillingInvoiceRepository;
 import com.saasai.repository.CreditTransactionRepository;
+import com.saasai.repository.TransactionRecordRepository;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
@@ -28,6 +29,7 @@ import com.saasai.dto.UserCreditSummaryDTO;
 import com.saasai.feature.payment.BillingInvoiceDTO;
 import com.saasai.feature.payment.CreditAccount;
 import com.saasai.feature.payment.CreditAccountRepository;
+import com.saasai.feature.payment.TransactionDTO;
 
 import java.util.List;
 import java.util.stream.Collectors;
@@ -52,6 +54,16 @@ public class UserService {
         @Autowired 
         private CreditTransactionRepository creditTransactionRepository;
 
+        @Autowired
+        private TransactionRecordRepository transactionRecordRepository;
+
+        @Transactional(readOnly = true)
+        public List<TransactionDTO> getPaymentTransactions(String userId) {
+                return transactionRecordRepository.findByUser_UserIdOrderByCreatedAtDesc(userId)
+                        .stream()
+                        .map(TransactionDTO::from)
+                        .toList();
+        }
 
         @Transactional(readOnly = true)
         public UserCreditSummaryDTO getUserCreditSummaryByUserId(String userId) {

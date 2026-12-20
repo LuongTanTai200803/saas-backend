@@ -1,0 +1,68 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_CUNG_CAP_THONG_TIN_BAO_CHI",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về việc cung cấp thông tin cho báo chí [TRONG PHẠM VI CƠ QUAN/ĐƠN VỊ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi áp dụng",
+          "noiDungChiTiet": "Quy định mục đích, nguyên tắc, trách nhiệm, nội dung, hình thức cung cấp thông tin [VÀ VIỆC PHỐI HỢP, KIỂM SOÁT, CÔNG KHAI THÔNG TIN CHO BÁO CHÍ TRONG PHẠM VI ĐIỀU CHỈNH]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Mục đích",
+          "noiDungChiTiet": "1. Bảo đảm công khai, chính xác [VÀ KỊP THỜI].\n2. Định hướng dư luận [THEO CHỦ TRƯƠNG, QUAN ĐIỂM VÀ ĐỊNH HƯỚNG CỦA CƠ QUAN CÓ THẨM QUYỀN].\n3. Bác bỏ thông tin sai sự thật nếu có."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Phạm vi, đối tượng điều chỉnh",
+          "noiDungChiTiet": "[QUY ĐỊNH PHẠM VI THÔNG TIN ĐƯỢC CUNG CẤP VÀ ĐỐI TƯỢNG ÁP DỤNG GỒM CƠ QUAN CUNG CẤP THÔNG TIN, CƠ QUAN BÁO CHÍ, CƠ QUAN ĐỊNH HƯỚNG THÔNG TIN VÀ CÁC TỔ CHỨC ĐẢNG, CƠ QUAN, ĐƠN VỊ LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nguyên tắc cung cấp và đăng tải thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUYÊN TẮC CUNG CẤP VÀ ĐĂNG TẢI THÔNG TIN ĐÚNG THẨM QUYỀN, CHÍNH XÁC, KHÁCH QUAN, KỊP THỜI; BẢO ĐẢM ĐỊNH HƯỚNG, BẢO MẬT VÀ TUÂN THỦ QUY ĐỊNH VỀ BÁO CHÍ, TIẾP CẬN THÔNG TIN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NỘI DUNG, TRÁCH NHIỆM, HÌNH THỨC CUNG CẤP THÔNG TIN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Nội dung cung cấp thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC NHÓM THÔNG TIN ĐƯỢC CUNG CẤP CHO BÁO CHÍ, BAO GỒM THÔNG TIN SAU KỲ HỌP, SAU KIỂM TRA, SAU KẾT LUẬN VÀ CÁC THÔNG TIN ĐƯỢC PHÉP CÔNG KHAI KHÁC]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Trách nhiệm, thẩm quyền cung cấp thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH CHỦ THỂ CÓ THẨM QUYỀN PHÁT NGÔN, CUNG CẤP THÔNG TIN; TRÁCH NHIỆM CỦA CƠ QUAN THAM MƯU, ĐƠN VỊ LIÊN QUAN TRONG VIỆC CHUẨN BỊ, KIỂM DUYỆT VÀ PHỐI HỢP CUNG CẤP THÔNG TIN]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Hình thức cung cấp thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC HÌNH THỨC CUNG CẤP THÔNG TIN NHƯ HỌP BÁO, THÔNG CÁO BÁO CHÍ, TRẢ LỜI PHỎNG VẤN, CUNG CẤP VĂN BẢN HOẶC HÌNH THỨC PHÙ HỢP KHÁC]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

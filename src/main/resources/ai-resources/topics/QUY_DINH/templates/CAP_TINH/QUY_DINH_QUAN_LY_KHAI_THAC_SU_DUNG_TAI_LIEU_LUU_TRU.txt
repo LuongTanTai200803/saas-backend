@@ -1,0 +1,124 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_QUAN_LY_KHAI_THAC_SU_DUNG_TAI_LIEU_LUU_TRU",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về quản lý, khai thác, sử dụng tài liệu tại [CƠ QUAN/ĐƠN VỊ/KHO LƯU TRỮ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN QUY ĐỊNH VỀ CÔNG TÁC LƯU TRỮ, QUẢN LÝ, KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "noiDungChiTiet": "[PHẠM VI ĐIỀU CHỈNH VÀ ĐỐI TƯỢNG ÁP DỤNG]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Nguyên tắc khai thác, sử dụng tài liệu",
+          "noiDungChiTiet": "1. Khai thác, sử dụng tài liệu phải đúng quy định của Đảng, pháp luật của Nhà nước.\n2. Bảo đảm an toàn, kịp thời, nhanh chóng, chính xác.\n3. Thực hiện đúng trình tự, thủ tục khai thác, sử dụng tài liệu.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Thành phần tài liệu lưu trữ",
+          "noiDungChiTiet": "[CÁC THÀNH PHẦN, LOẠI HÌNH VÀ PHẠM VI TÀI LIỆU LƯU TRỮ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Hình thức khai thác, sử dụng tài liệu",
+          "noiDungChiTiet": "[CÁC HÌNH THỨC KHAI THÁC, SỬ DỤNG TÀI LIỆU]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "QUY ĐỊNH CỤ THỂ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Quyền và trách nhiệm của tổ chức, cá nhân khai thác tài liệu",
+          "noiDungChiTiet": "[QUYỀN, TRÁCH NHIỆM VÀ NGHĨA VỤ CỦA TỔ CHỨC, CÁ NHÂN KHAI THÁC TÀI LIỆU]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Quyền và trách nhiệm của Văn phòng cấp ủy/cơ quan lưu trữ",
+          "noiDungChiTiet": "[QUYỀN, TRÁCH NHIỆM VÀ NHIỆM VỤ CỦA CƠ QUAN LƯU TRỮ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Thẩm quyền cho phép mang tài liệu ra ngoài kho",
+          "noiDungChiTiet": "[THẨM QUYỀN, ĐIỀU KIỆN VÀ QUY TRÌNH CHO PHÉP MANG TÀI LIỆU RA NGOÀI KHO LƯU TRỮ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Thẩm quyền sao, chụp tài liệu",
+          "noiDungChiTiet": "[THẨM QUYỀN, ĐIỀU KIỆN VÀ QUY TRÌNH SAO, CHỤP TÀI LIỆU]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Thẩm quyền cho phép đọc, xem trực tiếp tài liệu",
+          "noiDungChiTiet": "[THẨM QUYỀN, ĐIỀU KIỆN VÀ QUY TRÌNH CHO PHÉP ĐỌC, XEM TRỰC TIẾP TÀI LIỆU]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_10",
+          "tieuDeMuc": "Trình tự, thủ tục khai thác tài liệu",
+          "noiDungChiTiet": "[TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ, PHÊ DUYỆT, KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "QUẢN LÝ, BẢO QUẢN, BẢO VỆ TÀI LIỆU",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_11",
+          "tieuDeMuc": "Trách nhiệm quản lý, bảo quản tài liệu",
+          "noiDungChiTiet": "[TRÁCH NHIỆM QUẢN LÝ, BẢO QUẢN, BẢO VỆ VÀ DUY TRÌ AN TOÀN TÀI LIỆU]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_12",
+          "tieuDeMuc": "Các hành vi bị nghiêm cấm",
+          "noiDungChiTiet": "[CÁC HÀNH VI BỊ NGHIÊM CẤM TRONG QUẢN LÝ, KHAI THÁC, SỬ DỤNG VÀ BẢO VỆ TÀI LIỆU]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_13",
+          "tieuDeMuc": "Tài liệu quý, hiếm",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ XÁC ĐỊNH, QUẢN LÝ, BẢO QUẢN VÀ KHAI THÁC TÀI LIỆU QUÝ, HIẾM]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_14",
+          "tieuDeMuc": "Thống kê, quản lý tài liệu",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ THỐNG KÊ, CẬP NHẬT, THEO DÕI VÀ QUẢN LÝ TÀI LIỆU]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_IV",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

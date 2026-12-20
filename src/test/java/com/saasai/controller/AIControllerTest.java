@@ -1,11 +1,12 @@
 package com.saasai.controller;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
-import com.saasai.feature.ai.AiStreamResponseDTO;
+import com.saasai.entity.User;
+import com.saasai.feature.ai.AiCompletionRequestDTO;
+import com.saasai.feature.ai.AiCompletionService;
 import com.saasai.feature.ai.AiController;
-import com.saasai.feature.ai.AiService;
+import com.saasai.feature.ai.AiProviderResultDTO;
+import com.saasai.service.UserService;
 import org.junit.jupiter.api.AfterEach;
-import org.springframework.web.servlet.mvc.method.annotation.SseEmitter;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -16,23 +17,15 @@ import org.springframework.http.MediaType;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.test.web.servlet.MockMvc;
-import org.springframework.test.web.servlet.MvcResult;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
+import org.springframework.test.util.ReflectionTestUtils;
 
-import java.nio.charset.StandardCharsets;
-import java.util.List;
-import java.util.Map;
-
-import static org.hamcrest.Matchers.containsString;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.doAnswer;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
-import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.asyncDispatch;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.request;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 @ExtendWith(MockitoExtension.class)
@@ -41,18 +34,22 @@ class AIControllerTest {
     private static final String USER_ID = "user-uuid-10293";
 
     @Mock
-    private AiService aiService;
+    private UserService userService;
+
+    @Mock
+    private AiCompletionService aiCompletionService;
 
     @InjectMocks
     private AiController aiController;
 
     private MockMvc mockMvc;
-    private final ObjectMapper objectMapper = new ObjectMapper();
 
     @BeforeEach
     void setUp() {
+        ReflectionTestUtils.setField(aiController, "userService", userService);
         mockMvc = MockMvcBuilders.standaloneSetup(aiController).build();
-        SecurityContextHolder.getContext().setAuthentication(new UsernamePasswordAuthenticationToken(USER_ID, null));
+        SecurityContextHolder.getContext().setAuthentication(
+                new UsernamePasswordAuthenticationToken(USER_ID, null));
     }
 
     @AfterEach
@@ -61,56 +58,31 @@ class AIControllerTest {
     }
 
     @Test
-    void completionsShouldStreamSseEvents() throws Exception {
-        doAnswer(invocation -> {
-                    SseEmitter emitter = invocation.getArgument(6);
-                    emitter.send(AiStreamResponseDTO.builder().type("content").text("chunk-1").build());
-                    emitter.send(AiStreamResponseDTO.builder()
-                            .type("verify_done")
-                            .actualCreditDeducted(4.1)
-                            .refundedCredit(0.4)
-                            .currentBalance(345.9)
-                            .build());
-                    emitter.complete();
-                    return null;
-                }).when(aiService)
-                .processCompletion(eq(502), eq(USER_ID), eq("{}"), eq("Rewrite"), eq(true), eq("claude-sonnet-4.6"), any());
+    void completionsShouldReturnProviderResult() throws Exception {
+        User user = User.builder().userId(USER_ID).build();
+        AiProviderResultDTO result = AiProviderResultDTO.builder()
+                .content("generated content")
+                .model("test-model")
+                .finishReason("stop")
+                .promptTokens(10)
+                .completionTokens(20)
+                .totalTokens(30)
+                .build();
 
-        MvcResult mvcResult = mockMvc.perform(post("/api/v1/ai/completions")
-                        .contentType(MediaType.APPLICATION_JSON)
-                        .content(objectMapper.writeValueAsString(Map.of(
-                                "sessionId", "502",
-                                "wizardStateJson", "{}",
-                                "promptCommand", "Rewrite",
-                                "pinEditorContext", true,
-                                "model", "claude-sonnet-4.6"
-                        ))))
-                .andExpect(request().asyncStarted())
-                .andReturn();
+        when(userService.getUserById(USER_ID)).thenReturn(user);
+        when(aiCompletionService.complete(eq(user), any(AiCompletionRequestDTO.class)))
+                .thenReturn(result);
 
-        mvcResult.getAsyncResult(5000);
-
-        mockMvc.perform(asyncDispatch(mvcResult))
+        mockMvc.perform(post("/api/v1/ai/completions")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content("""
+                        {"sessionUuid":"session-1","userText":"Rewrite this","model":"test-model","fileId":[]}
+                        """))
                 .andExpect(status().isOk())
-                .andExpect(content().string(containsString("\"type\":\"content\"")))
-                .andExpect(content().string(containsString("\"type\":\"verify_done\"")));
-    }
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data.content").value("generated content"))
+                .andExpect(jsonPath("$.data.model").value("test-model"));
 
-    @Test
-    void exportShouldReturnBinaryFile() throws Exception {
-        byte[] fileContent = "mock-file-content".getBytes(StandardCharsets.UTF_8);
-
-        when(aiService.exportDocument(eq("502"), eq(USER_ID), eq("DOCX"))).thenReturn(fileContent);
-
-        mockMvc.perform(post("/api/v1/ai/exporter/export")
-                        .contentType(MediaType.APPLICATION_JSON)
-                        .content(objectMapper.writeValueAsString(Map.of(
-                                "sessionId", "502",
-                                "exportFormat", "DOCX",
-                                "htmlContent", "<h1>Document</h1>"
-                        ))))
-                .andExpect(status().isOk())
-                .andExpect(header().string("Content-Disposition", "attachment; filename=\"document.docx\""))
-                .andExpect(content().bytes(fileContent));
+        verify(aiCompletionService).complete(eq(user), any(AiCompletionRequestDTO.class));
     }
 }

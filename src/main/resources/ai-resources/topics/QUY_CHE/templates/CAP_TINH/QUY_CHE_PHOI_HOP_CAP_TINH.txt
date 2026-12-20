@@ -1,0 +1,79 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_PHOI_HOP_CAP_TINH",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "[TÊN CƠ QUAN BAN HÀNH]",
+  "trichYeu": "phối hợp giữa [CƠ QUAN A] với [CƠ QUAN B/CÁC CƠ QUAN] trong [LĨNH VỰC PHỐI HỢP]",
+  "cauDanChuyenTiep": "[TÊN CƠ QUAN CÓ THẨM QUYỀN] ban hành Quy chế phối hợp giữa [CƠ QUAN A] với [CƠ QUAN B], như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [CĂN CỨ 1];\n- Căn cứ [CĂN CỨ 2];\n- Xét đề nghị của [CƠ QUAN/ĐƠN VỊ ĐỀ NGHỊ].",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi, đối tượng điều chỉnh",
+          "noiDungChiTiet": "1. Quy chế này quy định nguyên tắc, nội dung, trách nhiệm, phương pháp phối hợp giữa [CƠ QUAN A] và [CƠ QUAN B/CÁC CƠ QUAN].\n2. Quy chế này áp dụng đối với [ĐỐI TƯỢNG ÁP DỤNG]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nguyên tắc phối hợp",
+          "noiDungChiTiet": "1. Tuân thủ Điều lệ Đảng, quy định của Đảng và pháp luật của Nhà nước.\n2. Bảo đảm sự lãnh đạo, chỉ đạo tập trung, thống nhất của [CẤP CÓ THẨM QUYỀN].\n3. Phối hợp trên cơ sở chức năng, nhiệm vụ, quyền hạn của mỗi cơ quan.\n4. Bảo đảm kịp thời, chính xác và bảo mật thông tin, tài liệu."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NỘI DUNG, TRÁCH NHIỆM, PHƯƠNG PHÁP PHỐI HỢP",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nội dung phối hợp",
+          "noiDungChiTiet": "1. Phối hợp trong [NỘI DUNG/LĨNH VỰC PHỐI HỢP].\n2. Trao đổi, cung cấp thông tin về [NỘI DUNG THÔNG TIN].\n3. Tham mưu, đề xuất [NỘI DUNG THAM MƯU].\n4. Kiểm tra, giám sát, đôn đốc [NỘI DUNG THỰC HIỆN].\n5. Thực hiện nhiệm vụ do cấp có thẩm quyền giao."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Trách nhiệm của [CƠ QUAN A]",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Trách nhiệm của [CƠ QUAN B]",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Phương pháp phối hợp",
+          "noiDungChiTiet": "1. Phối hợp bằng văn bản.\n2. Tổ chức họp, trao đổi trực tiếp khi cần.\n3. Cử đầu mối theo dõi, thực hiện.\n4. Cung cấp hồ sơ, tài liệu theo quy định.\n5. Báo cáo cấp có thẩm quyền đối với vấn đề vượt thẩm quyền."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Chế độ họp và báo cáo",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Trách nhiệm tổ chức thực hiện",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

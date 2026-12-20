@@ -1,0 +1,58 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_NGHI_THUC_PHAN_CONG_TRAO_TANG_KHEN_THUONG",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về việc phân công [TRAO TẶNG HUY HIỆU ĐẢNG/KHEN THƯỞNG/TỔ CHỨC NGHI LỄ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Mục đích, yêu cầu",
+          "noiDungChiTiet": "1. Khích lệ, động viên, ghi nhận, tôn vinh [TỔ CHỨC ĐẢNG, ĐẢNG VIÊN VÀ CÁC ĐỐI TƯỢNG ĐƯỢC KHEN THƯỞNG, TRAO TẶNG].\n2. Bảo đảm đúng đối tượng, tiêu chuẩn, quy trình, thủ tục; tổ chức trang trọng, kịp thời."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Phạm vi, đối tượng áp dụng",
+          "noiDungChiTiet": "[QUY ĐỊNH PHẠM VI ÁP DỤNG VÀ ĐỐI TƯỢNG GỒM ĐẢNG VIÊN ĐƯỢC TẶNG HUY HIỆU ĐẢNG; CẤP ỦY, TỔ CHỨC ĐẢNG VÀ CÁN BỘ ĐƯỢC PHÂN CÔNG DỰ, TRAO TẶNG, TỔ CHỨC NGHI LỄ HOẶC THỰC HIỆN KHEN THƯỞNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "PHÂN CÔNG THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Phân công cấp tỉnh",
+          "noiDungChiTiet": "[QUY ĐỊNH PHÂN CÔNG CẤP ỦY, LÃNH ĐẠO, CÁN BỘ CẤP TỈNH DỰ, TRAO TẶNG, TỔ CHỨC NGHI LỄ VÀ THỰC HIỆN CÁC NHIỆM VỤ LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Phân công cấp huyện/cấp xã/cơ sở nếu có",
+          "noiDungChiTiet": "[QUY ĐỊNH PHÂN CÔNG CẤP ỦY, TỔ CHỨC ĐẢNG, CÁN BỘ CẤP HUYỆN/CẤP XÃ/CƠ SỞ TRONG VIỆC DỰ, TRAO TẶNG, TỔ CHỨC NGHI LỄ HOẶC THỰC HIỆN CÁC NHIỆM VỤ LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Trách nhiệm chuẩn bị, tổ chức",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CHUẨN BỊ HUY HIỆU, GIẤY TỜ, CHƯƠNG TRÌNH, ĐỊA ĐIỂM, THÀNH PHẦN, TỔ CHỨC NGHI LỄ VÀ CÁC NỘI DUNG PHỤC VỤ TRAO TẶNG, KHEN THƯỞNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

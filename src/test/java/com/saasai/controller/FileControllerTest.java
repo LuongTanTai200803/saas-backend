@@ -20,6 +20,7 @@ import java.time.LocalDateTime;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.ArgumentMatchers.isNull;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.multipart;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
@@ -57,8 +58,7 @@ class FileControllerTest {
                 "file",
                 "test.pdf",
                 "application/pdf",
-                "mock-content".getBytes()
-        );
+                "mock-content".getBytes());
 
         FileMetadataResponseDTO response = FileMetadataResponseDTO.builder()
                 .fileId("file_abc123")
@@ -70,18 +70,17 @@ class FileControllerTest {
                 .uploadedBy("Nguyễn Văn A")
                 .build();
 
-            when(fileService.uploadFile(any(), eq("LEGAL"), eq("SESSION"), ""))
+        when(fileService.uploadFile(any(), eq("LEGAL"), eq("SESSION"), isNull()))
                 .thenReturn(response);
 
         mockMvc.perform(multipart("/api/v1/files/upload")
-                        .file(file)
-                        .param("category", "LEGAL"))
+                .file(file)
+                .param("category", "LEGAL")
+                .param("sessionUuid", "SESSION"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.success").value(true))
-                .andExpect(jsonPath("$.message").value("Tải file thành công"))
-                .andExpect(jsonPath("$.data.fileId").value("file_abc123"))
-                .andExpect(jsonPath("$.data.fileName").value("test.pdf"))
-                .andExpect(jsonPath("$.data.category").value("LEGAL"))
-                .andExpect(jsonPath("$.data.uploadedBy").value("Nguyễn Văn A"));
+                .andExpect(jsonPath("$.fileId").value("file_abc123"))
+                .andExpect(jsonPath("$.fileName").value("test.pdf"))
+                .andExpect(jsonPath("$.category").value("LEGAL"))
+                .andExpect(jsonPath("$.uploadedBy").value("Nguyễn Văn A"));
     }
 }

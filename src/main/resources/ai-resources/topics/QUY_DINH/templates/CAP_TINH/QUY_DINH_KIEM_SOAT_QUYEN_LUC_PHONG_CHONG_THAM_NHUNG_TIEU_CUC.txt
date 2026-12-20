@@ -1,0 +1,125 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_KIEM_SOAT_QUYEN_LUC_PHONG_CHONG_THAM_NHUNG_TIEU_CUC",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về kiểm soát quyền lực và phòng, chống tham nhũng, tiêu cực trong [LĨNH VỰC/CÔNG TÁC]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định về kiểm soát quyền lực và phòng, chống tham nhũng, tiêu cực trong [LĨNH VỰC/CÔNG TÁC] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "noiDungChiTiet": "Quy định phạm vi điều chỉnh, đối tượng áp dụng và các nội dung liên quan đến kiểm soát quyền lực, phòng, chống tham nhũng, tiêu cực trong [LĨNH VỰC/CÔNG TÁC].",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "Giải thích các thuật ngữ về quyền lực, kiểm soát quyền lực, tổ chức có thẩm quyền, cá nhân có thẩm quyền, nhân sự và người có quan hệ gia đình.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "HÀNH VI THAM NHŨNG, TIÊU CỰC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Hành vi lợi dụng, lạm dụng chức vụ, quyền hạn",
+          "noiDungChiTiet": "Quy định các hành vi lợi dụng, lạm dụng chức vụ, quyền hạn và các biểu hiện vi phạm trong thực hiện nhiệm vụ, quyền hạn.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Hành vi chạy chức, chạy quyền",
+          "noiDungChiTiet": "Quy định các hành vi chạy chức, chạy quyền, tác động, can thiệp hoặc lợi dụng các mối quan hệ nhằm đạt được lợi ích trong công tác cán bộ.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Các hành vi tiêu cực khác",
+          "noiDungChiTiet": "Quy định các hành vi tiêu cực khác có liên quan đến kiểm soát quyền lực, công tác cán bộ và thực hiện nhiệm vụ được giao.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "TRÁCH NHIỆM KIỂM SOÁT QUYỀN LỰC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Trách nhiệm của cấp ủy, tổ chức đảng, tập thể lãnh đạo",
+          "noiDungChiTiet": "Quy định trách nhiệm của cấp ủy, tổ chức đảng và tập thể lãnh đạo trong lãnh đạo, tổ chức, thực hiện và kiểm soát quyền lực.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Trách nhiệm của thành viên cấp ủy, tổ chức đảng, tập thể lãnh đạo",
+          "noiDungChiTiet": "Quy định trách nhiệm của từng thành viên trong thực hiện nhiệm vụ, quyền hạn, kiểm soát quyền lực và phòng ngừa vi phạm.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Trách nhiệm của người đứng đầu",
+          "noiDungChiTiet": "Quy định trách nhiệm của người đứng đầu trong quản lý, điều hành, kiểm soát quyền lực, phát hiện và xử lý các hành vi vi phạm.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Trách nhiệm của cơ quan tham mưu",
+          "noiDungChiTiet": "Quy định trách nhiệm của cơ quan tham mưu trong tham mưu, đề xuất, kiểm tra, giám sát và thực hiện các quy định về kiểm soát quyền lực.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_10",
+          "tieuDeMuc": "Trách nhiệm của cán bộ tham mưu",
+          "noiDungChiTiet": "Quy định trách nhiệm của cán bộ tham mưu trong thực hiện nhiệm vụ, bảo đảm khách quan, đúng quy định và không để xảy ra các hành vi tiêu cực.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_11",
+          "tieuDeMuc": "Trách nhiệm của nhân sự",
+          "noiDungChiTiet": "Quy định trách nhiệm của nhân sự trong chấp hành quy định, kê khai, cung cấp thông tin, phối hợp và phòng ngừa các hành vi vi phạm.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_IV",
+      "tieuDeMuc": "XỬ LÝ VI PHẠM",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_12",
+          "tieuDeMuc": "Xử lý trách nhiệm",
+          "noiDungChiTiet": "Quy định nguyên tắc, trách nhiệm, thẩm quyền và hình thức xử lý đối với tổ chức, cá nhân vi phạm quy định về kiểm soát quyền lực.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_13",
+          "tieuDeMuc": "Xử lý hành vi tham nhũng, tiêu cực",
+          "noiDungChiTiet": "Quy định việc phát hiện, xử lý, chuyển xử lý và phối hợp xử lý các hành vi tham nhũng, tiêu cực theo thẩm quyền và quy định.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_V",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

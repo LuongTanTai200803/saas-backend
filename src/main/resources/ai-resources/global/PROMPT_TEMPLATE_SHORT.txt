@@ -39,7 +39,7 @@ HƯỚNG DẪN TRÍCH XUẤT CÁC TRƯỜNG CỤ THỂ:
 SCHEMA OUTPUT BẮT BUỘC:
 
 {
-  "source": "USER_UPLOAD",
+  "source": "SYSTEM",
   "templateCode": "templateCode: xác định mẫu cụ thể bên trong topic.
 
 Ví dụ: QUYET_DINH_PHE_DUYET_KET_QUA

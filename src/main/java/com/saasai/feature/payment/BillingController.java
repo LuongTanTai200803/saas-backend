@@ -156,7 +156,8 @@ public class BillingController {
         
     @GetMapping("/invoices/{invoiceId}/status")
     public ResponseEntity<ApiResponseDTO<Map<String,Object>>> getInvoiceStatus(@PathVariable String invoiceId) {
-        BillingInvoice invoice = billingInvoiceRepository.findById(invoiceId)
+        String userId = (String) SecurityContextHolder.getContext().getAuthentication().getPrincipal();
+        BillingInvoice invoice = billingInvoiceRepository.findByInvoiceIdAndUser_UserId(invoiceId, userId)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Invoice not found"));
         Map<String, Object> payload = new LinkedHashMap<>();
         payload.put("invoiceId", invoice.getInvoiceId());

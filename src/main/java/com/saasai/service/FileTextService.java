@@ -5,8 +5,6 @@ import com.saasai.repository.FileMetadataRepository;
 import com.saasai.repository.redis.FileNormalizedTextRedisRepository;
 import org.springframework.stereotype.Service;
 
-import java.util.UUID;
-
 @Service
 public class FileTextService {
 
@@ -21,16 +19,20 @@ public class FileTextService {
         this.fileTextRedisRepository = fileTextRedisRepository;
     }
 
-    // Lấy normalizedText theo flow Redis-first, nếu không có thì lấy từ DB và cache vào Redis
     public String getNormalizedText(String rawFileId, String userId) {
         if (userId == null) {
             throw new IllegalArgumentException("userId không được null");
         }
 
         String fileId = normalizeFileId(rawFileId);
+        FileMetadata fileMetadata = fileMetadataRepository
+                .findByFileIdAndUser_UserId(fileId, userId)
+                .orElseThrow(() -> new IllegalArgumentException(
+                        "Không tìm thấy file hoặc bạn không có quyền truy cập"
+                ));
 
         return fileTextRedisRepository.find(fileId)
-                .orElseGet(() -> loadFromDatabaseAndCache(fileId, userId));
+                .orElseGet(() -> loadFromDatabaseAndCache(fileId, fileMetadata));
     }
    
     // Xóa normalizedText khỏi Redis cache, ví dụ khi file bị xóa hoặc cập nhật
@@ -43,14 +45,8 @@ public class FileTextService {
     // Lấy normalizedText từ DB và cache vào Redis
     private String loadFromDatabaseAndCache(
             String fileId,
-            String userId
+            FileMetadata fileMetadata
     ) {
-        FileMetadata fileMetadata = fileMetadataRepository
-                .findByFileIdAndUser_UserId(fileId, userId)
-                .orElseThrow(() -> new IllegalArgumentException(
-                        "Không tìm thấy file hoặc bạn không có quyền truy cập"
-                ));
-
         String normalizedText = fileMetadata.getNormalizedText();
 
         if (normalizedText == null || normalizedText.isBlank()) {

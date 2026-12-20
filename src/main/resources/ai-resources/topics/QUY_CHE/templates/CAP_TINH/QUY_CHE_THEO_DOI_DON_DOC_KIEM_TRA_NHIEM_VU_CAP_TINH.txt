@@ -1,0 +1,138 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_THEO_DOI_DON_DOC_KIEM_TRA_NHIEM_VU_CAP_TINH",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "",
+  "trichYeu": "theo dõi, đôn đốc, kiểm tra việc thực hiện nhiệm vụ do [CƠ QUAN GIAO NHIỆM VỤ] giao trên [TÊN HỆ THỐNG/CƠ CHẾ QUẢN LÝ]",
+  "cauDanChuyenTiep": "",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [CĂN CỨ 1];\n- Căn cứ [CĂN CỨ 2];\n- Xét đề nghị của [CƠ QUAN/ĐƠN VỊ ĐỀ NGHỊ].",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "NHỮNG QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nguyên tắc chung",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Phân loại nhóm nhiệm vụ, nhiệm vụ được giao",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "CẬP NHẬT VÀ XỬ LÝ THÔNG TIN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nội dung thông tin phải cập nhật",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Trách nhiệm và quy trình cập nhật thông tin",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Theo dõi, trao đổi, xử lý thông tin cập nhật",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "THEO DÕI, ĐÔN ĐỐC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn theo dõi, đôn đốc",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Nội dung theo dõi, đôn đốc",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Hình thức theo dõi, đôn đốc",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "KIỂM TRA, GIÁM SÁT",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn kiểm tra, giám sát",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Nội dung kiểm tra, giám sát",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Hình thức và căn cứ kiểm tra, giám sát",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "TRÁCH NHIỆM VÀ ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Trách nhiệm của cơ quan đầu mối",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 14",
+          "tieuDeMuc": "Trách nhiệm của cơ quan, tổ chức, cá nhân được giao nhiệm vụ",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 15",
+          "tieuDeMuc": "Thời hạn thông tin, báo cáo",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 16",
+          "tieuDeMuc": "Cơ chế đánh giá, xếp loại kết quả",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 17",
+          "tieuDeMuc": "Xây dựng, quản lý hệ thống",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 18",
+          "tieuDeMuc": "Điều khoản thi hành",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

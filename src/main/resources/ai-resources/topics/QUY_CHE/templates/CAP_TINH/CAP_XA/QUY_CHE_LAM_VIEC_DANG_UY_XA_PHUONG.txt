@@ -1,0 +1,118 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_LAM_VIEC_DANG_UY_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ LÀM VIỆC",
+  "coQuanBanHanh": "ĐẢNG ỦY [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ]",
+  "trichYeu": "của Ban Chấp hành Đảng bộ [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ], khóa [KHÓA], nhiệm kỳ [NHIỆM KỲ]",
+  "cauDanChuyenTiep": "Ban Chấp hành Đảng bộ [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ] ban hành Quy chế làm việc như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ Điều lệ Đảng Cộng sản Việt Nam;\n- Căn cứ [QUY ĐỊNH/HƯỚNG DẪN CỦA TRUNG ƯƠNG];\n- Căn cứ [QUY CHẾ/QUY ĐỊNH CỦA TỈNH ỦY];\n- Thực hiện Nghị quyết Đại hội Đảng bộ [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ], nhiệm kỳ [NHIỆM KỲ];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN CỦA TẬP THỂ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Ban Chấp hành Đảng bộ",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ LÃNH ĐẠO TOÀN DIỆN VỀ XÂY DỰNG ĐẢNG, HỆ THỐNG CHÍNH TRỊ, KINH TẾ - XÃ HỘI, QUỐC PHÒNG - AN NINH, KIỂM TRA, GIÁM SÁT VÀ CÁC LĨNH VỰC LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Ban Thường vụ Đảng ủy",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA BAN THƯỜNG VỤ ĐẢNG ỦY]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Thường trực Đảng ủy",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA THƯỜNG TRỰC ĐẢNG ỦY]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN CỦA CÁ NHÂN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Đảng ủy viên",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA ĐẢNG ỦY VIÊN]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Ủy viên Ban Thường vụ",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA ỦY VIÊN BAN THƯỜNG VỤ]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Bí thư Đảng ủy",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA BÍ THƯ ĐẢNG ỦY]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của các Phó Bí thư Đảng ủy",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA CÁC PHÓ BÍ THƯ ĐẢNG ỦY]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "NGUYÊN TẮC, CHẾ ĐỘ LÀM VIỆC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Nguyên tắc làm việc",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUYÊN TẮC TẬP TRUNG DÂN CHỦ; TẬP THỂ LÃNH ĐẠO, CÁ NHÂN PHỤ TRÁCH; CẤP DƯỚI PHỤC TÙNG CẤP TRÊN; PHÂN CẤP GẮN VỚI KIỂM TRA, GIÁM SÁT]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Chế độ hội nghị",
+          "noiDungChiTiet": "[QUY ĐỊNH CHẾ ĐỘ HỘI NGHỊ]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Chế độ thông tin, báo cáo, bảo mật",
+          "noiDungChiTiet": "[QUY ĐỊNH CHẾ ĐỘ THÔNG TIN, BÁO CÁO VÀ BẢO MẬT]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Chế độ ban hành, quản lý văn bản",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC BAN HÀNH, QUẢN LÝ VÀ SỬ DỤNG VĂN BẢN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "MỐI QUAN HỆ CÔNG TÁC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Quan hệ với cấp ủy cấp trên",
+          "noiDungChiTiet": "[QUY ĐỊNH MỐI QUAN HỆ CÔNG TÁC VỚI CẤP ỦY CẤP TRÊN]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Quan hệ với HĐND, UBND, MTTQ và các tổ chức chính trị - xã hội",
+          "noiDungChiTiet": "[QUY ĐỊNH MỐI QUAN HỆ CÔNG TÁC VỚI HĐND, UBND, MTTQ VÀ CÁC TỔ CHỨC CHÍNH TRỊ - XÃ HỘI]."
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": "Quy chế này có hiệu lực kể từ ngày ký. Trong quá trình thực hiện nếu có khó khăn, vướng mắc, [CƠ QUAN THAM MƯU] tổng hợp, báo cáo Ban Thường vụ Đảng ủy xem xét sửa đổi, bổ sung cho phù hợp."
+        }
+      ]
+    }
+  ]
+}

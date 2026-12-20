@@ -1,0 +1,117 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_KHEN_THUONG_TO_CHUC_DANG_DANG_VIEN",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về khen thưởng tổ chức đảng và đảng viên",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "noiDungChiTiet": "1. Phạm vi điều chỉnh: [QUY ĐỊNH TIÊU CHUẨN, HÌNH THỨC, THẨM QUYỀN, QUY TRÌNH, THỦ TỤC, HỒ SƠ VÀ KINH PHÍ KHEN THƯỞNG TỔ CHỨC ĐẢNG, ĐẢNG VIÊN].\n2. Đối tượng áp dụng: [TỔ CHỨC ĐẢNG, ĐẢNG VIÊN, CẤP ỦY VÀ CƠ QUAN THAM MƯU VỀ TỔ CHỨC CÁN BỘ, ỦY BAN KIỂM TRA CÁC CẤP VÀ CÁC TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nguyên tắc khen thưởng",
+          "noiDungChiTiet": "1. Thành tích đến đâu, khen thưởng đến đó.\n2. Kịp thời, đúng đối tượng, công khai, minh bạch.\n3. Không khen thưởng đối tượng đang bị kỷ luật hoặc đang xem xét kỷ luật.\n4. Không khen thưởng nhiều lần cho một thành tích."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Các loại hình khen thưởng",
+          "noiDungChiTiet": "1. Khen thưởng định kỳ.\n2. Khen thưởng không định kỳ.\n3. Khen thưởng chuyên đề hoặc đột xuất."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Hình thức khen thưởng",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC HÌNH THỨC KHEN THƯỞNG ÁP DỤNG ĐỐI VỚI TỔ CHỨC ĐẢNG VÀ ĐẢNG VIÊN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "TIÊU CHUẨN, HÌNH THỨC KHEN THƯỞNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Biểu dương",
+          "noiDungChiTiet": "[QUY ĐỊNH ĐỐI TƯỢNG, TIÊU CHUẨN, ĐIỀU KIỆN VÀ HÌNH THỨC BIỂU DƯƠNG]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Giấy khen",
+          "noiDungChiTiet": "[QUY ĐỊNH TIÊU CHUẨN, ĐIỀU KIỆN, ĐỐI TƯỢNG VÀ THẨM QUYỀN TẶNG GIẤY KHEN]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Bằng khen",
+          "noiDungChiTiet": "[QUY ĐỊNH TIÊU CHUẨN, ĐIỀU KIỆN, ĐỐI TƯỢNG VÀ THẨM QUYỀN TẶNG BẰNG KHEN]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Cờ thi đua/cờ khen thưởng",
+          "noiDungChiTiet": "[QUY ĐỊNH TIÊU CHUẨN, ĐIỀU KIỆN, ĐỐI TƯỢNG VÀ THẨM QUYỀN TẶNG CỜ THI ĐUA/CỜ KHEN THƯỞNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "THẨM QUYỀN KHEN THƯỞNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Thẩm quyền đối với đảng viên",
+          "noiDungChiTiet": "[QUY ĐỊNH THẨM QUYỀN, PHẠM VI VÀ TRÁCH NHIỆM CỦA CÁC CẤP TRONG VIỆC KHEN THƯỞNG ĐẢNG VIÊN]."
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Thẩm quyền đối với tổ chức đảng",
+          "noiDungChiTiet": "[QUY ĐỊNH THẨM QUYỀN, PHẠM VI VÀ TRÁCH NHIỆM CỦA CÁC CẤP TRONG VIỆC KHEN THƯỞNG TỔ CHỨC ĐẢNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "QUY TRÌNH, HỒ SƠ, KINH PHÍ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Quy trình, thủ tục khen thưởng",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÌNH TỰ, THỦ TỤC XÉT, ĐỀ NGHỊ, THẨM ĐỊNH VÀ QUYẾT ĐỊNH KHEN THƯỞNG]."
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Hồ sơ đề nghị khen thưởng",
+          "noiDungChiTiet": "[QUY ĐỊNH THÀNH PHẦN HỒ SƠ, BIỂU MẪU, TÀI LIỆU MINH CHỨNG VÀ CÁC YÊU CẦU ĐỐI VỚI HỒ SƠ ĐỀ NGHỊ KHEN THƯỞNG]."
+        },
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Thời hạn đề nghị xét khen thưởng",
+          "noiDungChiTiet": "[QUY ĐỊNH THỜI HẠN, MỐC THỜI GIAN VÀ TRÁCH NHIỆM GỬI ĐỀ NGHỊ XÉT KHEN THƯỞNG]."
+        },
+        {
+          "code": "Điều 14",
+          "tieuDeMuc": "Mức tiền thưởng và nguồn kinh phí",
+          "noiDungChiTiet": "[QUY ĐỊNH MỨC TIỀN THƯỞNG, CÁCH TÍNH, NGUỒN KINH PHÍ VÀ VIỆC QUẢN LÝ, SỬ DỤNG KINH PHÍ KHEN THƯỞNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

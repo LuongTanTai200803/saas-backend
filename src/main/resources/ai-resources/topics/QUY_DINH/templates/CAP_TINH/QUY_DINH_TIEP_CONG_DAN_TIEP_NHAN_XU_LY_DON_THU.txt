@@ -1,0 +1,121 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_TIEP_CONG_DAN_TIEP_NHAN_XU_LY_DON_THU",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về tiếp công dân và tiếp nhận, xử lý đơn, thư [TRONG PHẠM VI CƠ QUAN/ĐƠN VỊ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "1. Quy định này quy định về nguyên tắc, thẩm quyền, trách nhiệm, nội dung, quy trình, thủ tục trong việc tiếp công dân và tiếp nhận, xử lý đơn, thư [TRONG PHẠM VI, LĨNH VỰC QUẢN LÝ CỦA CHỦ THỂ BAN HÀNH].\n2. Quy định này áp dụng đối với [CƠ QUAN TIẾP CÔNG DÂN, BAN NỘI CHÍNH, VĂN PHÒNG CẤP ỦY, ỦY BAN KIỂM TRA VÀ CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN CÓ LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "1. Tiếp công dân là [NỘI DUNG GIẢI THÍCH KHÁI NIỆM TIẾP CÔNG DÂN].\n2. Đơn, thư là [NỘI DUNG GIẢI THÍCH CÁC LOẠI ĐƠN, THƯ THUỘC PHẠM VI ĐIỀU CHỈNH].\n3. Xử lý đơn, thư là [NỘI DUNG GIẢI THÍCH HOẠT ĐỘNG TIẾP NHẬN, PHÂN LOẠI, CHUYỂN, HƯỚNG DẪN HOẶC XỬ LÝ ĐƠN, THƯ]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nguyên tắc tiếp nhận, xử lý",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUYÊN TẮC TIẾP NHẬN, XỬ LÝ ĐÚNG THẨM QUYỀN, TRÌNH TỰ, THỦ TỤC; KHÁCH QUAN, KỊP THỜI; BẢO ĐẢM BẢO MẬT THÔNG TIN; KHÔNG GÂY PHIỀN HÀ, ĐÙN ĐẨY TRÁCH NHIỆM VÀ BẢO VỆ QUYỀN, LỢI ÍCH HỢP PHÁP CỦA CÔNG DÂN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "TIẾP CÔNG DÂN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Trách nhiệm tiếp công dân của người đứng đầu",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM TRỰC TIẾP TIẾP CÔNG DÂN, ĐỊNH KỲ TIẾP CÔNG DÂN, CHỈ ĐẠO XỬ LÝ VÀ THEO DÕI KẾT QUẢ GIẢI QUYẾT CỦA NGƯỜI ĐỨNG ĐẦU]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Tổ chức tiếp công dân",
+          "noiDungChiTiet": "[QUY ĐỊNH ĐỊA ĐIỂM, THỜI GIAN, LỊCH TIẾP CÔNG DÂN; PHÂN CÔNG CÁN BỘ; VIỆC GHI NHẬN, LẬP HỒ SƠ VÀ THEO DÕI NỘI DUNG TIẾP CÔNG DÂN]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Trường hợp từ chối tiếp công dân",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC TRƯỜNG HỢP ĐƯỢC TỪ CHỐI TIẾP CÔNG DÂN, THẨM QUYỀN, CÁCH THỨC THÔNG BÁO VÀ VIỆC GHI NHẬN LÝ DO TỪ CHỐI THEO QUY ĐỊNH]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "TIẾP NHẬN, PHÂN LOẠI, XỬ LÝ ĐƠN THƯ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Tiếp nhận đơn, thư",
+          "noiDungChiTiet": "[QUY ĐỊNH HÌNH THỨC TIẾP NHẬN TRỰC TIẾP, QUA BƯU CHÍNH HOẶC PHƯƠNG THỨC KHÁC; VIỆC GHI SỔ, VÀO SỔ VÀ LẬP HỒ SƠ TIẾP NHẬN]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Nghiên cứu, phân loại đơn, thư",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC NGHIÊN CỨU NỘI DUNG, XÁC ĐỊNH LOẠI ĐƠN, THẨM QUYỀN GIẢI QUYẾT VÀ PHÂN LOẠI ĐƠN ĐỦ ĐIỀU KIỆN HOẶC KHÔNG ĐỦ ĐIỀU KIỆN XỬ LÝ]."
+        },
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Điều kiện xử lý, lưu đơn",
+          "noiDungChiTiet": "[QUY ĐỊNH ĐIỀU KIỆN TIẾP NHẬN, XỬ LÝ; CÁC TRƯỜNG HỢP KHÔNG XỬ LÝ; VIỆC LƯU TRỮ, QUẢN LÝ VÀ TRA CỨU ĐƠN, THƯ]."
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Xử lý đơn khiếu nại",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC KIỂM TRA ĐIỀU KIỆN, XÁC ĐỊNH THẨM QUYỀN, CHUYỂN ĐƠN, HƯỚNG DẪN HOẶC THAM MƯU GIẢI QUYẾT ĐƠN KHIẾU NẠI]."
+        },
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Xử lý đơn tố cáo",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC TIẾP NHẬN, PHÂN LOẠI, XÁC ĐỊNH THẨM QUYỀN, XỬ LÝ VÀ CHUYỂN ĐƠN TỐ CÁO; BẢO VỆ NGƯỜI TỐ CÁO VÀ BẢO MẬT THÔNG TIN THEO QUY ĐỊNH]."
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Xử lý kiến nghị, phản ánh",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC TIẾP NHẬN, PHÂN LOẠI, CHUYỂN CƠ QUAN CÓ THẨM QUYỀN HOẶC THAM MƯU XỬ LÝ NỘI DUNG KIẾN NGHỊ, PHẢN ÁNH]."
+        },
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Thời hạn xử lý",
+          "noiDungChiTiet": "[QUY ĐỊNH THỜI HẠN PHÂN LOẠI, CHUYỂN, HƯỚNG DẪN, XỬ LÝ VÀ THÔNG BÁO KẾT QUẢ ĐỐI VỚI TỪNG LOẠI ĐƠN, THƯ THEO QUY ĐỊNH]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "TRÁCH NHIỆM, BÁO CÁO, TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 14",
+          "tieuDeMuc": "Trách nhiệm, mối quan hệ phối hợp",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA CƠ QUAN TIẾP CÔNG DÂN, BAN NỘI CHÍNH, VĂN PHÒNG CẤP ỦY, ỦY BAN KIỂM TRA VÀ CÁC CƠ QUAN, ĐƠN VỊ LIÊN QUAN; CƠ CHẾ PHỐI HỢP TRONG TIẾP NHẬN, XỬ LÝ ĐƠN, THƯ]."
+        },
+        {
+          "code": "Điều 15",
+          "tieuDeMuc": "Chế độ thông tin, báo cáo",
+          "noiDungChiTiet": "[QUY ĐỊNH NỘI DUNG, HÌNH THỨC, THỜI HẠN VÀ TRÁCH NHIỆM TỔNG HỢP, BÁO CÁO ĐỊNH KỲ HOẶC ĐỘT XUẤT VỀ CÔNG TÁC TIẾP CÔNG DÂN VÀ XỬ LÝ ĐƠN, THƯ]."
+        },
+        {
+          "code": "Điều 16",
+          "tieuDeMuc": "Hiệu lực và trách nhiệm thi hành",
+          "noiDungChiTiet": "[QUY ĐỊNH THỜI ĐIỂM CÓ HIỆU LỰC VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN LIÊN QUAN TRONG VIỆC THI HÀNH QUY ĐỊNH]."
+        }
+      ]
+    }
+  ]
+}

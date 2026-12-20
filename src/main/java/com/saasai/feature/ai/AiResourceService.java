@@ -241,10 +241,19 @@ public class AiResourceService {
         public String getRulesPath(String topicCode) {
                 String safeTopicCode = validateCode(topicCode);
 
-                return ROOT_PATH
+                String directPath = ROOT_PATH
                                 + "/topics/"
                                 + safeTopicCode
                                 + "/rules.json";
+
+                if (new ClassPathResource(directPath).exists()) {
+                        return directPath;
+                }
+
+                return ROOT_PATH
+                                + "/topics/"
+                                + safeTopicCode
+                                + "/templates/rules.json";
         }
 
         private String readText(String resourcePath) {

@@ -1,0 +1,106 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_MAU_CHUNG_CAP_TINH",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "[TÊN CƠ QUAN BAN HÀNH]",
+  "trichYeu": "[VỀ/HOẠT ĐỘNG CỦA/PHỐI HỢP GIỮA/LÀM VIỆC CỦA] [TÊN CHỦ THỂ, LĨNH VỰC]",
+  "cauDanChuyenTiep": "[TÊN CƠ QUAN CÓ THẨM QUYỀN] ban hành Quy chế [TÊN QUY CHẾ], như sau:",
+  "cauKetHanhChinh": "Quy chế này có hiệu lực thi hành kể từ ngày ký. Trong quá trình thực hiện nếu có khó khăn, vướng mắc hoặc nội dung chưa phù hợp, [CƠ QUAN ĐẦU MỐI] tổng hợp, báo cáo [CẤP CÓ THẨM QUYỀN] xem xét, sửa đổi, bổ sung.",
+  "doanCanCu": "- Căn cứ Điều lệ Đảng Cộng sản Việt Nam;\n- Căn cứ [VĂN BẢN CỦA TRUNG ƯƠNG];\n- Căn cứ [QUY CHẾ LÀM VIỆC/VĂN BẢN CỦA TỈNH ỦY];\n- Căn cứ [VĂN BẢN CHUYÊN NGÀNH HOẶC QUYẾT ĐỊNH THÀNH LẬP NẾU CÓ];\n- Xét đề nghị của [CƠ QUAN THAM MƯU/CHỦ TRÌ],",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh",
+          "noiDungChiTiet": "Quy chế này quy định về [NGUYÊN TẮC/NỘI DUNG/TRÁCH NHIỆM/PHƯƠNG PHÁP/CHẾ ĐỘ LÀM VIỆC] trong [LĨNH VỰC]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Đối tượng áp dụng",
+          "noiDungChiTiet": "Quy chế này áp dụng đối với [CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nguyên tắc thực hiện",
+          "noiDungChiTiet": "1. Tuân thủ Điều lệ Đảng, quy định của Đảng, pháp luật của Nhà nước.\n2. Bảo đảm sự lãnh đạo, chỉ đạo tập trung, thống nhất của [CẤP CÓ THẨM QUYỀN].\n3. Thực hiện đúng chức năng, nhiệm vụ, quyền hạn của từng cơ quan, tổ chức, cá nhân.\n4. Bảo đảm chủ động, kịp thời, chặt chẽ, hiệu quả; bảo mật thông tin, tài liệu theo quy định."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NỘI DUNG, NHIỆM VỤ VÀ TRÁCH NHIỆM",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nội dung thực hiện/phối hợp",
+          "noiDungChiTiet": "1. [NỘI DUNG 1].\n2. [NỘI DUNG 2].\n3. [NỘI DUNG 3].\n4. [NỘI DUNG KHÁC THEO LĨNH VỰC]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Trách nhiệm của [CHỦ THỂ A]",
+          "noiDungChiTiet": "1. Chủ trì [NỘI DUNG CÔNG VIỆC].\n2. Phối hợp [NỘI DUNG CÔNG VIỆC].\n3. Báo cáo [NỘI DUNG/KẾT QUẢ].\n4. Đề xuất [NỘI DUNG]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Trách nhiệm của [CHỦ THỂ B]",
+          "noiDungChiTiet": "1. Phối hợp thực hiện [NỘI DUNG].\n2. Cung cấp thông tin, tài liệu [PHỤC VỤ CÔNG VIỆC].\n3. Tham gia kiểm tra, giám sát [NỘI DUNG].\n4. Báo cáo [KẾT QUẢ THỰC HIỆN]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Phương pháp thực hiện/phối hợp",
+          "noiDungChiTiet": "1. Trao đổi, cung cấp thông tin bằng văn bản.\n2. Tổ chức họp định kỳ hoặc đột xuất.\n3. Cử đầu mối theo dõi, tham mưu, tổng hợp.\n4. Báo cáo cấp có thẩm quyền đối với vấn đề vượt thẩm quyền.\n5. Quản lý, sử dụng, bảo mật hồ sơ, tài liệu theo quy định."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "CHẾ ĐỘ LÀM VIỆC, THÔNG TIN, BÁO CÁO",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Chế độ họp",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Chế độ thông tin, báo cáo",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Khen thưởng, xử lý vi phạm nếu có",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Kinh phí thực hiện nếu có",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Trách nhiệm tổ chức thực hiện",
+          "noiDungChiTiet": "[CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN LIÊN QUAN] chịu trách nhiệm thi hành Quy chế này."
+        },
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

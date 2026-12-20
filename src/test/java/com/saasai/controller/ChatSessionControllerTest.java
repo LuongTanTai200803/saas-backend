@@ -69,27 +69,26 @@ class ChatSessionControllerTest {
                 .thenReturn(session);
 
         mockMvc.perform(post("/api/v1/chat-sessions")
-                        .contentType(MediaType.APPLICATION_JSON)
-                        .content(objectMapper.writeValueAsString(Map.of(
-                                "tagId", "dang_tinh_uy",
-                                "sessionName", "Khởi tạo văn bản mới"
-                        ))))
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(objectMapper.writeValueAsString(Map.of(
+                        "tagId", "dang_tinh_uy",
+                        "sessionName", "Khởi tạo văn bản mới"))))
                 .andExpect(status().isCreated())
-                .andExpect(jsonPath("$.sessionUuid").value("502"))
-                .andExpect(jsonPath("$.assistantId").value(1));
+                .andExpect(jsonPath("$.data.sessionUuid").value("502"))
+                .andExpect(jsonPath("$.data.assistantId").value(1));
     }
 
     @Test
     void updateEditorContentShouldReturnSuccess() throws Exception {
-        doNothing().when(chatSessionService).updateEditorContent("502", "user@example.com", "<p>Nội dung</p>");
+        doNothing().when(chatSessionService).updateEditorContent("502", USER_ID, "<p>Nội dung</p>");
 
         mockMvc.perform(put("/api/v1/chat-sessions/502/editor")
-                        .contentType(MediaType.APPLICATION_JSON)
-                        .content(objectMapper.writeValueAsString(Map.of("htmlContent", "<p>Nội dung</p>"))))
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(objectMapper.writeValueAsString(Map.of("htmlContent", "<p>Nội dung</p>"))))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.success").value(true))
                 .andExpect(jsonPath("$.message").value("Đã lưu bản nháp văn bản thành công"));
 
-        verify(chatSessionService).updateEditorContent("502", "user@example.com", "<p>Nội dung</p>");
+        verify(chatSessionService).updateEditorContent("502", USER_ID, "<p>Nội dung</p>");
     }
 }

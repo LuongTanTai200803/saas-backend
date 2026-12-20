@@ -1,0 +1,120 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_CHUNG_LOAI_2",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[TÊN CƠ QUAN BAN HÀNH]",
+  "trichYeu": "về [NỘI DUNG CẦN QUY ĐỊNH]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định về [NỘI DUNG] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [ĐIỀU LỆ ĐẢNG/VĂN BẢN CẤP TRÊN];\n- Căn cứ [QUY ĐỊNH, HƯỚNG DẪN, LUẬT, NGHỊ ĐỊNH, QUY CHẾ LÀM VIỆC LIÊN QUAN];\n- Căn cứ [KẾT LUẬN/KẾ HOẠCH/QUY CHẾ/QUYẾT ĐỊNH NẾU CÓ];\n- Xét đề nghị của [CƠ QUAN THAM MƯU NẾU CÓ],",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "Quy định phạm vi điều chỉnh và đối tượng áp dụng đối với nội dung được điều chỉnh trong Quy định.",
+          "tieuMuc": [
+            {
+              "code": "KHOAN_1",
+              "tieuDeMuc": "Phạm vi điều chỉnh",
+              "noiDungChiTiet": "Xác định phạm vi nội dung, nguyên tắc, thẩm quyền, trách nhiệm, quy trình, thủ tục hoặc tiêu chí được điều chỉnh.",
+              "tieuMuc": []
+            },
+            {
+              "code": "KHOAN_2",
+              "tieuDeMuc": "Đối tượng áp dụng",
+              "noiDungChiTiet": "Xác định các cơ quan, tổ chức, cá nhân liên quan thuộc phạm vi áp dụng.",
+              "tieuMuc": []
+            }
+          ]
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "Giải thích các thuật ngữ chuyên môn, nghiệp vụ được sử dụng trong Quy định khi cần thiết.",
+          "tieuMuc": [
+            {
+              "code": "KHOAN_1",
+              "tieuDeMuc": "[THUẬT NGỮ 1]",
+              "noiDungChiTiet": "[GIẢI THÍCH THUẬT NGỮ 1]",
+              "tieuMuc": []
+            },
+            {
+              "code": "KHOAN_2",
+              "tieuDeMuc": "[THUẬT NGỮ 2]",
+              "noiDungChiTiet": "[GIẢI THÍCH THUẬT NGỮ 2]",
+              "tieuMuc": []
+            }
+          ]
+        },
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Mục đích, yêu cầu hoặc nguyên tắc",
+          "noiDungChiTiet": "Quy định các mục đích, yêu cầu hoặc nguyên tắc bảo đảm sự lãnh đạo của Đảng, đúng chủ trương, đường lối, chính sách, pháp luật, đúng thẩm quyền, trình tự, thủ tục, khách quan, công khai, minh bạch, kịp thời, chính xác và trách nhiệm của tập thể, cá nhân, nhất là người đứng đầu. Các nội dung không quy định tại Quy định này thực hiện theo quy định hiện hành có liên quan.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "NỘI DUNG QUY ĐỊNH CỤ THỂ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "[NỘI DUNG CỤ THỂ THỨ NHẤT]",
+          "noiDungChiTiet": "Quy định nội dung cụ thể thứ nhất của lĩnh vực điều chỉnh, bao gồm các nội dung, yêu cầu, điều kiện hoặc quy tắc liên quan.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "[NỘI DUNG CỤ THỂ THỨ HAI]",
+          "noiDungChiTiet": "Quy định nội dung cụ thể thứ hai của lĩnh vực điều chỉnh, bao gồm các nội dung, yêu cầu, điều kiện hoặc quy tắc liên quan.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Thẩm quyền, trách nhiệm",
+          "noiDungChiTiet": "Quy định thẩm quyền, trách nhiệm của các cơ quan, chủ thể, tổ chức, cá nhân liên quan trong thực hiện nội dung điều chỉnh.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Quy trình, thủ tục thực hiện",
+          "noiDungChiTiet": "Quy định các bước, trình tự, thủ tục và yêu cầu thực hiện nội dung điều chỉnh.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Hồ sơ, biểu mẫu, thời hạn hoặc chế độ báo cáo",
+          "noiDungChiTiet": "Quy định về hồ sơ, biểu mẫu, thời hạn, chế độ báo cáo và các yêu cầu liên quan khi nội dung điều chỉnh có quy định.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Phân công thực hiện",
+          "noiDungChiTiet": "Quy định việc phân công cơ quan chủ trì hướng dẫn, theo dõi, kiểm tra, cơ quan phối hợp và trách nhiệm thi hành của các cấp ủy, tổ chức đảng, cơ quan, đơn vị, cá nhân có liên quan.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_10",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "Quy định thời điểm có hiệu lực thi hành, văn bản thay thế và việc xử lý khó khăn, vướng mắc trong quá trình thực hiện.",
+          "tieuMuc": []
+        }
+      ]
+    }
+  ]
+}

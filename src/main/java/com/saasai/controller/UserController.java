@@ -18,6 +18,8 @@ import com.saasai.service.UserService;
 import com.saasai.dto.UserCreditSummaryDTO;
 import com.saasai.feature.ai.ApiResponseDTO;
 import com.saasai.feature.payment.BillingInvoiceDTO;
+import com.saasai.feature.payment.TransactionDTO;
+import java.util.List;
 
 
 @RestController
@@ -78,6 +80,17 @@ public class UserController {
 
         UserCreditSummaryDTO summary = userService.getUserCreditSummaryByEmail(email);
         return ResponseEntity.ok(ApiResponseDTO.success("OK", summary));
+    }
+
+    @GetMapping("/transactions")
+    public ResponseEntity<ApiResponseDTO<List<TransactionDTO>>> getPaymentTransactions() {
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        if (authentication == null || !authentication.isAuthenticated()
+                || !(authentication.getPrincipal() instanceof String userId)
+                || userId.isBlank() || "anonymousUser".equals(userId)) {
+            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
+        }
+        return ResponseEntity.ok(ApiResponseDTO.success("OK", userService.getPaymentTransactions(userId)));
     }
 
     // Lấy thông tin hóa đơn cụ thể của người dùng dựa trên invoiceId

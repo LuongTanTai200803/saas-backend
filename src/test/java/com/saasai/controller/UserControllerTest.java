@@ -3,6 +3,7 @@ package com.saasai.controller;
 import com.saasai.dto.DocumentDTO;
 import com.saasai.dto.PaginatedResponseDTO;
 import com.saasai.dto.UserProfileDTO;
+import com.saasai.feature.payment.TransactionDTO;
 import com.saasai.service.UserService;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -20,6 +21,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.verify;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
@@ -114,5 +116,29 @@ class UserControllerTest {
                         .value("Hoan thanh"))
                 .andExpect(jsonPath("$.totalPages").value(1))
                 .andExpect(jsonPath("$.totalElements").value(1));
+    }
+
+    @Test
+    void paymentTransactionsUseAuthenticatedUserRatherThanRequestParameter() throws Exception {
+        SecurityContextHolder.getContext().setAuthentication(
+                new UsernamePasswordAuthenticationToken(USER_ID, null, List.of()));
+        when(userService.getPaymentTransactions(USER_ID)).thenReturn(List.of(
+                new TransactionDTO(17L, "invoice-1", "payment-1", 150000L,
+                        "PAID", LocalDateTime.of(2026, 12, 1, 10, 0), USER_ID, "memo-1")));
+
+        mockMvc.perform(get("/api/v1/users/transactions").param("userId", "another-user"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data[0].invoiceId").value("invoice-1"))
+                .andExpect(jsonPath("$.data[0].amount").value(150000))
+                .andExpect(jsonPath("$.data[0].status").value("PAID"));
+
+        verify(userService).getPaymentTransactions(USER_ID);
+    }
+
+    @Test
+    void paymentTransactionsRejectMissingAuthentication() throws Exception {
+        SecurityContextHolder.clearContext();
+        mockMvc.perform(get("/api/v1/users/transactions"))
+                .andExpect(status().isUnauthorized());
     }
 }
