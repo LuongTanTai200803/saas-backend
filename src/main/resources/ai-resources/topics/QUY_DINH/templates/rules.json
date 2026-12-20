@@ -1,0 +1,415 @@
+[
+  {
+    "templateCode": "QUY_DINH_PHAN_CAP_QUAN_LY_TRACH_NHIEM_QUYEN_HAN",
+    "priority": 110,
+    "titleKeywords": [
+      "quy định phân cấp quản lý",
+      "phân cấp quản lý trách nhiệm quyền hạn",
+      "quản lý trách nhiệm quyền hạn"
+    ],
+    "doiTuongApDung": [
+      "cấp ủy",
+      "tổ chức đảng",
+      "cơ quan",
+      "tập thể lãnh đạo",
+      "người đứng đầu"
+    ],
+    "loaiVanBanApDung": [
+      "quy định phân cấp quản lý",
+      "quy định trách nhiệm quyền hạn"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_TIEU_CHUAN_CHUC_DANH_DANH_MUC_CHUC_VU_LANH_DAO",
+    "priority": 110,
+    "titleKeywords": [
+      "tiêu chuẩn chức danh",
+      "danh mục chức vụ lãnh đạo",
+      "tiêu chuẩn chức vụ lãnh đạo"
+    ],
+    "doiTuongApDung": [
+      "cán bộ",
+      "công chức",
+      "viên chức",
+      "chức danh lãnh đạo",
+      "cấp ủy"
+    ],
+    "loaiVanBanApDung": [
+      "quy định tiêu chuẩn chức danh",
+      "quy định chức vụ lãnh đạo"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_KIEM_TRA_GIAM_SAT_GIAI_QUYET_TO_CAO",
+    "priority": 115,
+    "titleKeywords": [
+      "kiểm tra giám sát giải quyết tố cáo",
+      "kiểm tra",
+      "giám sát",
+      "giải quyết tố cáo"
+    ],
+    "doiTuongApDung": [
+      "cấp ủy",
+      "tổ chức đảng",
+      "đảng viên",
+      "cơ quan kiểm tra"
+    ],
+    "loaiVanBanApDung": [
+      "quy định kiểm tra giám sát",
+      "quy định giải quyết tố cáo"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_TIEP_CONG_DAN_TIEP_NHAN_XU_LY_DON_THU",
+    "priority": 115,
+    "titleKeywords": [
+      "tiếp công dân",
+      "tiếp nhận xử lý đơn thư",
+      "xử lý đơn thư"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "người đứng đầu",
+      "cán bộ",
+      "công chức",
+      "công dân"
+    ],
+    "loaiVanBanApDung": [
+      "quy định tiếp công dân",
+      "quy định tiếp nhận xử lý đơn thư"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_DANH_GIA_XEP_LOAI_CHAM_DIEM",
+    "priority": 110,
+    "titleKeywords": [
+      "đánh giá xếp loại chấm điểm",
+      "chấm điểm đánh giá",
+      "xếp loại"
+    ],
+    "doiTuongApDung": [
+      "cán bộ",
+      "đảng viên",
+      "tổ chức đảng",
+      "cơ quan",
+      "đơn vị"
+    ],
+    "loaiVanBanApDung": [
+      "quy định đánh giá xếp loại",
+      "quy định chấm điểm"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_CHE_DO_CHI_TIEU_DINH_MUC_TAI_CHINH",
+    "priority": 110,
+    "titleKeywords": [
+      "chế độ chi tiêu định mức tài chính",
+      "chi tiêu",
+      "định mức tài chính"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "đơn vị",
+      "cán bộ",
+      "người quản lý tài chính"
+    ],
+    "loaiVanBanApDung": [
+      "quy định chế độ chi tiêu",
+      "quy định định mức tài chính"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_CUNG_CAP_THONG_TIN_BAO_CHI",
+    "priority": 105,
+    "titleKeywords": [
+      "cung cấp thông tin báo chí",
+      "thông tin báo chí",
+      "cung cấp thông tin"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "người phát ngôn",
+      "cán bộ được giao nhiệm vụ"
+    ],
+    "loaiVanBanApDung": [
+      "quy định cung cấp thông tin báo chí"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_NGHI_THUC_PHAN_CONG_TRAO_TANG_KHEN_THUONG",
+    "priority": 105,
+    "titleKeywords": [
+      "nghi thức phân công trao tặng khen thưởng",
+      "trao tặng khen thưởng",
+      "nghi thức khen thưởng"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "tổ chức đảng",
+      "đảng viên",
+      "cán bộ"
+    ],
+    "loaiVanBanApDung": [
+      "quy định nghi thức khen thưởng",
+      "quy định phân công trao tặng"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_KHEN_THUONG_TO_CHUC_DANG_DANG_VIEN",
+    "priority": 110,
+    "titleKeywords": [
+      "khen thưởng tổ chức đảng đảng viên",
+      "khen thưởng đảng viên",
+      "khen thưởng tổ chức đảng"
+    ],
+    "doiTuongApDung": [
+      "tổ chức đảng",
+      "đảng viên",
+      "cấp ủy"
+    ],
+    "loaiVanBanApDung": [
+      "quy định khen thưởng tổ chức đảng",
+      "quy định khen thưởng đảng viên"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_QUAN_LY_SU_DUNG_PHAN_MEM_VAN_BAN_DIEN_TU",
+    "priority": 110,
+    "titleKeywords": [
+      "quản lý sử dụng phần mềm văn bản điện tử",
+      "phần mềm văn bản điện tử",
+      "văn bản điện tử"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "tổ chức đảng",
+      "cán bộ",
+      "công chức",
+      "đơn vị"
+    ],
+    "loaiVanBanApDung": [
+      "quy định quản lý phần mềm văn bản điện tử",
+      "quy định sử dụng văn bản điện tử"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_QUAN_LY_KHAI_THAC_SU_DUNG_TAI_LIEU_LUU_TRU",
+    "priority": 110,
+    "titleKeywords": [
+      "quản lý khai thác sử dụng tài liệu lưu trữ",
+      "tài liệu lưu trữ",
+      "khai thác sử dụng tài liệu"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "đơn vị lưu trữ",
+      "cán bộ",
+      "đảng viên"
+    ],
+    "loaiVanBanApDung": [
+      "quy định quản lý tài liệu lưu trữ",
+      "quy định khai thác tài liệu lưu trữ"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_PHAT_NGON_TRA_LOI_PHONG_VAN_BAO_CHI",
+    "priority": 115,
+    "titleKeywords": [
+      "phát ngôn trả lời phỏng vấn báo chí",
+      "phát ngôn",
+      "phỏng vấn báo chí"
+    ],
+    "doiTuongApDung": [
+      "người phát ngôn",
+      "cơ quan",
+      "cán bộ",
+      "người đứng đầu"
+    ],
+    "loaiVanBanApDung": [
+      "quy định phát ngôn",
+      "quy định trả lời phỏng vấn báo chí"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_HOC_TAP_QUAN_TRIET_TUYEN_TRUYEN_VAN_BAN_DANG",
+    "priority": 105,
+    "titleKeywords": [
+      "học tập quán triệt tuyên truyền văn bản đảng",
+      "học tập quán triệt",
+      "tuyên truyền văn bản đảng"
+    ],
+    "doiTuongApDung": [
+      "cấp ủy",
+      "tổ chức đảng",
+      "đảng viên",
+      "cán bộ"
+    ],
+    "loaiVanBanApDung": [
+      "quy định học tập quán triệt",
+      "quy định tuyên truyền văn bản"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_LUAN_CHUYEN_CAN_BO_CONG_CHUC",
+    "priority": 110,
+    "titleKeywords": [
+      "luân chuyển cán bộ công chức",
+      "luân chuyển cán bộ",
+      "luân chuyển công chức"
+    ],
+    "doiTuongApDung": [
+      "cán bộ",
+      "công chức",
+      "cấp ủy",
+      "cơ quan tham mưu"
+    ],
+    "loaiVanBanApDung": [
+      "quy định luân chuyển cán bộ",
+      "quy định luân chuyển công chức"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_CHUC_NANG_NHIEM_VU_TO_CHUC_BO_MAY_BIEN_CHE",
+    "priority": 110,
+    "titleKeywords": [
+      "chức năng nhiệm vụ tổ chức bộ máy biên chế",
+      "chức năng nhiệm vụ",
+      "tổ chức bộ máy biên chế"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "đơn vị",
+      "tổ chức đảng",
+      "cơ quan tham mưu"
+    ],
+    "loaiVanBanApDung": [
+      "quy định chức năng nhiệm vụ",
+      "quy định tổ chức bộ máy biên chế"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_KIEM_SOAT_QUYEN_LUC_PHONG_CHONG_THAM_NHUNG_TIEU_CUC",
+    "priority": 120,
+    "titleKeywords": [
+      "kiểm soát quyền lực phòng chống tham nhũng tiêu cực",
+      "kiểm soát quyền lực",
+      "phòng chống tham nhũng tiêu cực",
+      "chạy chức chạy quyền"
+    ],
+    "doiTuongApDung": [
+      "cấp ủy",
+      "tổ chức đảng",
+      "tập thể lãnh đạo",
+      "người đứng đầu",
+      "cơ quan tham mưu",
+      "cán bộ tham mưu",
+      "nhân sự"
+    ],
+    "loaiVanBanApDung": [
+      "quy định kiểm soát quyền lực",
+      "quy định phòng chống tham nhũng tiêu cực",
+      "quy định chống chạy chức chạy quyền"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_NGHI_THUC_TRAO_TANG_LE_TANG_NGHI_LE",
+    "priority": 110,
+    "titleKeywords": [
+      "nghi thức trao tặng lễ tang nghi lễ",
+      "trao tặng huy hiệu đảng",
+      "tổ chức lễ tang",
+      "phân công nghi thức"
+    ],
+    "doiTuongApDung": [
+      "đảng viên",
+      "cán bộ",
+      "công chức",
+      "viên chức",
+      "cơ quan tổ chức nghi lễ"
+    ],
+    "loaiVanBanApDung": [
+      "quy định trao tặng",
+      "quy định lễ tang",
+      "quy định nghi lễ"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_MA_DINH_DANH_DU_LIEU_KY_THUAT",
+    "priority": 120,
+    "titleKeywords": [
+      "mã định danh dữ liệu kỹ thuật",
+      "mã định danh cơ quan",
+      "kết nối chia sẻ dữ liệu",
+      "danh mục kỹ thuật"
+    ],
+    "doiTuongApDung": [
+      "cơ quan đảng",
+      "tổ chức đảng",
+      "đơn vị trực thuộc",
+      "đơn vị sử dụng hệ thống thông tin"
+    ],
+    "loaiVanBanApDung": [
+      "quy định mã định danh",
+      "quy định kết nối chia sẻ dữ liệu",
+      "quy định danh mục kỹ thuật"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_TIEU_CHI_DANH_GIA_CONG_NHAN_MO_HINH_TO_CHUC_DANG",
+    "priority": 115,
+    "titleKeywords": [
+      "tiêu chí đánh giá công nhận mô hình tổ chức đảng",
+      "đánh giá mô hình tổ chức đảng",
+      "công nhận mô hình"
+    ],
+    "doiTuongApDung": [
+      "chi bộ cơ sở",
+      "chi bộ trực thuộc",
+      "đảng bộ cơ sở",
+      "cấp ủy cấp trên",
+      "cơ quan tham mưu tổ chức xây dựng đảng"
+    ],
+    "loaiVanBanApDung": [
+      "quy định tiêu chí đánh giá mô hình",
+      "quy định công nhận mô hình tổ chức đảng"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_CHUNG_LOAI_1",
+    "priority": 70,
+    "titleKeywords": [
+      "khung mẫu chung quy định loại 1",
+      "quy định chung loại 1"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "tổ chức đảng",
+      "cấp ủy",
+      "tổ chức",
+      "cá nhân"
+    ],
+    "loaiVanBanApDung": [
+      "quy định chung",
+      "quy định"
+    ]
+  },
+  {
+    "templateCode": "QUY_DINH_CHUNG_LOAI_2",
+    "priority": 65,
+    "titleKeywords": [
+      "khung mẫu chung quy định loại 2",
+      "quy định chung loại 2"
+    ],
+    "doiTuongApDung": [
+      "cơ quan",
+      "tổ chức đảng",
+      "cấp ủy",
+      "tổ chức",
+      "cá nhân"
+    ],
+    "loaiVanBanApDung": [
+      "quy định chung",
+      "quy định"
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_MA_DINH_DANH_DU_LIEU_KY_THUAT",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "mã định danh của các cơ quan [PHẠM VI ÁP DỤNG] trên mạng máy tính",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định mã định danh của các cơ quan [PHẠM VI ÁP DỤNG] trên mạng máy tính như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC CĂN CỨ BAN HÀNH];\nXét đề nghị của [CƠ QUAN/ĐƠN VỊ ĐỀ NGHỊ];",
+  "cacMuc": [
+    {
+      "code": "DIEU_1",
+      "tieuDeMuc": "Quy định về mã định danh",
+      "noiDungChiTiet": "Quy định hệ thống mã định danh và nguyên tắc xác định mã định danh cho các đơn vị theo cấp tổ chức.",
+      "tieuMuc": [
+        {
+          "code": "KHOAN_1",
+          "tieuDeMuc": "Mã định danh đơn vị cấp 1",
+          "noiDungChiTiet": "Quy định cấu trúc, nguyên tắc và mã định danh áp dụng đối với đơn vị cấp 1.",
+          "tieuMuc": []
+        },
+        {
+          "code": "KHOAN_2",
+          "tieuDeMuc": "Mã định danh đơn vị cấp 2",
+          "noiDungChiTiet": "Quy định cấu trúc, nguyên tắc và mã định danh áp dụng đối với đơn vị cấp 2.",
+          "tieuMuc": []
+        },
+        {
+          "code": "KHOAN_3",
+          "tieuDeMuc": "Mã định danh cấp 3, cấp 4",
+          "noiDungChiTiet": "Quy định cấu trúc, nguyên tắc và mã định danh áp dụng đối với đơn vị cấp 3, cấp 4.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "DIEU_2",
+      "tieuDeMuc": "Tổ chức thực hiện",
+      "noiDungChiTiet": "Quy định việc sử dụng mã định danh trong kết nối, chia sẻ dữ liệu, cập nhật mã khi thay đổi cơ cấu tổ chức và trách nhiệm quản lý mã định danh.",
+      "tieuMuc": [
+        {
+          "code": "KHOAN_1",
+          "tieuDeMuc": "Mã định danh phục vụ kết nối, chia sẻ dữ liệu",
+          "noiDungChiTiet": "Quy định việc sử dụng mã định danh trong kết nối, chia sẻ, trao đổi dữ liệu giữa các cơ quan, đơn vị trên hệ thống thông tin và mạng máy tính.",
+          "tieuMuc": []
+        },
+        {
+          "code": "KHOAN_2",
+          "tieuDeMuc": "Cập nhật mã định danh khi thay đổi tổ chức",
+          "noiDungChiTiet": "Quy định việc báo cáo, cập nhật mã định danh khi phát sinh đơn vị mới, đổi tên, tách, nhập, giải thể hoặc có thay đổi liên quan.",
+          "tieuMuc": []
+        },
+        {
+          "code": "KHOAN_3",
+          "tieuDeMuc": "Trách nhiệm quản lý, hiệu chỉnh, cấp mã định danh",
+          "noiDungChiTiet": "Quy định trách nhiệm của [CƠ QUAN QUẢN LÝ] trong quản lý, cấp, hiệu chỉnh, cập nhật và hướng dẫn sử dụng mã định danh.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "DIEU_3",
+      "tieuDeMuc": "Hiệu lực thi hành",
+      "noiDungChiTiet": "Quy định thời điểm có hiệu lực thi hành và trách nhiệm triển khai thực hiện.",
+      "tieuMuc": []
+    }
+  ]
+}

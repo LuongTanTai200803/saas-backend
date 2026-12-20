@@ -1,0 +1,90 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_KIEM_TRA_GIAM_SAT_GIAI_QUYET_TO_CAO",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về [KIỂM TRA, GIÁM SÁT/GIẢI QUYẾT TỐ CÁO/XỬ LÝ ĐƠN TỐ CÁO, KHIẾU NẠI KỶ LUẬT ĐẢNG]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "[QUY ĐỊNH PHẠM VI ĐIỀU CHỈNH VỀ TỔ CHỨC KIỂM TRA, GIÁM SÁT, GIẢI QUYẾT TỐ CÁO, XỬ LÝ ĐƠN VÀ KHIẾU NẠI KỶ LUẬT ĐẢNG; ĐỐI TƯỢNG ÁP DỤNG GỒM ỦY BAN KIỂM TRA, ĐOÀN KIỂM TRA, TỔ CHỨC ĐẢNG, ĐẢNG VIÊN, NGƯỜI TỐ CÁO, ĐỐI TƯỢNG KIỂM TRA VÀ CƠ QUAN PHỐI HỢP]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "1. [THUẬT NGỮ 1] là [NỘI DUNG GIẢI THÍCH].\n2. [THUẬT NGỮ 2] là [NỘI DUNG GIẢI THÍCH]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nguyên tắc thực hiện",
+          "noiDungChiTiet": "1. Đúng thẩm quyền, trình tự, thủ tục.\n2. Khách quan, chính xác, kịp thời.\n3. Bảo mật thông tin theo quy định.\n4. Bảo đảm quyền và lợi ích hợp pháp của các bên liên quan."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "THẨM QUYỀN, TRÌNH TỰ, THỦ TỤC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Thẩm quyền giải quyết",
+          "noiDungChiTiet": "[QUY ĐỊNH CHỦ THỂ CÓ THẨM QUYỀN KIỂM TRA, GIÁM SÁT, TIẾP NHẬN VÀ GIẢI QUYẾT TỐ CÁO; PHÂN ĐỊNH THẨM QUYỀN THEO ĐỐI TƯỢNG, NỘI DUNG VÀ PHẠM VI]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Tiếp nhận, phân loại thông tin/đơn/tố cáo",
+          "noiDungChiTiet": "[QUY ĐỊNH HÌNH THỨC TIẾP NHẬN, KIỂM TRA ĐIỀU KIỆN, PHÂN LOẠI, XỬ LÝ VÀ CHUYỂN THÔNG TIN, ĐƠN, TỐ CÁO ĐẾN CƠ QUAN CÓ THẨM QUYỀN]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Thành lập đoàn hoặc phân công xử lý",
+          "noiDungChiTiet": "[QUY ĐỊNH THẨM QUYỀN, ĐIỀU KIỆN, TRÌNH TỰ THÀNH LẬP ĐOÀN KIỂM TRA, GIÁM SÁT HOẶC PHÂN CÔNG CÁ NHÂN, ĐƠN VỊ THỰC HIỆN XỬ LÝ]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Thẩm tra, xác minh",
+          "noiDungChiTiet": "[QUY ĐỊNH NỘI DUNG, PHƯƠNG PHÁP, TRÌNH TỰ THẨM TRA, XÁC MINH; VIỆC THU THẬP, KIỂM TRA TÀI LIỆU, LÀM VIỆC VỚI CÁC BÊN VÀ LẬP HỒ SƠ]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Kết luận, xử lý sau kết luận",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC BAN HÀNH KẾT LUẬN, THÔNG BÁO KẾT QUẢ, XEM XÉT XỬ LÝ VI PHẠM, KIẾN NGHỊ BIỆN PHÁP KHẮC PHỤC VÀ THEO DÕI THỰC HIỆN SAU KẾT LUẬN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "QUYỀN VÀ TRÁCH NHIỆM",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Quyền, trách nhiệm của người tố cáo/đối tượng kiểm tra",
+          "noiDungChiTiet": "[QUY ĐỊNH QUYỀN, NGHĨA VỤ, TRÁCH NHIỆM CUNG CẤP THÔNG TIN, TÀI LIỆU VÀ PHỐI HỢP CỦA NGƯỜI TỐ CÁO, ĐỐI TƯỢNG KIỂM TRA, GIÁM SÁT]."
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Trách nhiệm của cơ quan, tổ chức, cá nhân liên quan",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CUNG CẤP HỒ SƠ, TÀI LIỆU, PHỐI HỢP, BẢO VỆ THÔNG TIN VÀ THỰC HIỆN YÊU CẦU CỦA CHỦ THỂ CÓ THẨM QUYỀN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

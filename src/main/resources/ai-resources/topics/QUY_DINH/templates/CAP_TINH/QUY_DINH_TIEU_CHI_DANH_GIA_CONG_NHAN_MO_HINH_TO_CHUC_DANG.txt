@@ -1,0 +1,123 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_TIEU_CHI_DANH_GIA_CONG_NHAN_MO_HINH_TO_CHUC_DANG",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về tiêu chí đánh giá việc thực hiện mô hình [TÊN MÔ HÌNH]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định về tiêu chí đánh giá việc thực hiện mô hình [TÊN MÔ HÌNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "Quy định phạm vi điều chỉnh và đối tượng áp dụng đối với việc thực hiện, đánh giá, công nhận mô hình [TÊN MÔ HÌNH].",
+          "tieuMuc": [
+            {
+              "code": "KHOAN_1",
+              "tieuDeMuc": "Phạm vi điều chỉnh",
+              "noiDungChiTiet": "Xác định phạm vi nội dung được điều chỉnh liên quan đến tiêu chí, quy trình, phương pháp, thẩm quyền đánh giá và công nhận mô hình.",
+              "tieuMuc": []
+            },
+            {
+              "code": "KHOAN_2",
+              "tieuDeMuc": "Đối tượng áp dụng",
+              "noiDungChiTiet": "Xác định các tổ chức đảng, cấp ủy, cơ quan tham mưu và đối tượng có liên quan thuộc phạm vi áp dụng.",
+              "tieuMuc": []
+            }
+          ]
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Nguyên tắc đánh giá",
+          "noiDungChiTiet": "Quy định nguyên tắc đánh giá bảo đảm nghiêm túc, công bằng, khách quan, phản ánh đúng chất lượng hoạt động và làm căn cứ đánh giá, xếp loại, thi đua, khen thưởng.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "NỘI DUNG, QUY TRÌNH, PHƯƠNG PHÁP, THẨM QUYỀN ĐÁNH GIÁ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Nội dung tiêu chí đánh giá",
+          "noiDungChiTiet": "Quy định hệ thống tiêu chí đánh giá việc thực hiện mô hình, bao gồm kết quả thực hiện nhiệm vụ chính trị, chất lượng sinh hoạt, đoàn kết và kỷ luật, chất lượng cán bộ, đảng viên.",
+          "tieuMuc": [
+            {
+              "code": "KHOAN_1",
+              "tieuDeMuc": "Hoàn thành tốt nhiệm vụ chính trị",
+              "noiDungChiTiet": "Quy định tiêu chí đánh giá kết quả thực hiện nhiệm vụ chính trị, nhiệm vụ chuyên môn và các nhiệm vụ được giao.",
+              "tieuMuc": []
+            },
+            {
+              "code": "KHOAN_2",
+              "tieuDeMuc": "Chất lượng sinh hoạt tốt",
+              "noiDungChiTiet": "Quy định tiêu chí đánh giá chất lượng tổ chức sinh hoạt, nội dung, hình thức và kết quả sinh hoạt của tổ chức đảng.",
+              "tieuMuc": []
+            },
+            {
+              "code": "KHOAN_3",
+              "tieuDeMuc": "Đoàn kết, kỷ luật tốt",
+              "noiDungChiTiet": "Quy định tiêu chí đánh giá tinh thần đoàn kết, chấp hành nguyên tắc tổ chức, kỷ luật và các quy định của tổ chức đảng.",
+              "tieuMuc": []
+            },
+            {
+              "code": "KHOAN_4",
+              "tieuDeMuc": "Cán bộ, đảng viên tốt",
+              "noiDungChiTiet": "Quy định tiêu chí đánh giá phẩm chất, trách nhiệm, năng lực, ý thức tổ chức kỷ luật và kết quả thực hiện nhiệm vụ của cán bộ, đảng viên.",
+              "tieuMuc": []
+            }
+          ]
+        },
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Quy trình thực hiện mô hình",
+          "noiDungChiTiet": "Quy định các bước, trình tự, nội dung triển khai, thực hiện, tự đánh giá và tổng hợp kết quả thực hiện mô hình.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Phương pháp, thẩm quyền đánh giá, công nhận",
+          "noiDungChiTiet": "Quy định phương pháp đánh giá, chấm điểm, xếp loại, thẩm quyền xem xét, quyết định và công nhận kết quả thực hiện mô hình.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Sử dụng kết quả đánh giá",
+          "noiDungChiTiet": "Quy định việc sử dụng kết quả đánh giá, công nhận mô hình làm căn cứ phục vụ đánh giá, xếp loại, thi đua, khen thưởng và các mục đích liên quan.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Phân công thực hiện",
+          "noiDungChiTiet": "Quy định trách nhiệm của cấp ủy, tổ chức đảng, cơ quan tham mưu, đơn vị và các chủ thể liên quan trong tổ chức thực hiện, đánh giá và công nhận mô hình.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "Quy định thời điểm có hiệu lực thi hành, trách nhiệm triển khai và các nội dung chuyển tiếp nếu có.",
+          "tieuMuc": []
+        }
+      ]
+    }
+  ],
+  "phuLuc": [
+    {
+      "tenPhuLuc": "Mẫu quyết định công nhận",
+      "noiDung": "[MẪU QUYẾT ĐỊNH CÔNG NHẬN]"
+    },
+    {
+      "tenPhuLuc": "Mẫu phiếu đánh giá/chấm điểm",
+      "noiDung": "[MẪU PHIẾU ĐÁNH GIÁ/CHẤM ĐIỂM]"
+    }
+  ]
+}

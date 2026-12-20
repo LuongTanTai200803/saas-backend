@@ -1,0 +1,101 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_PHAT_NGON_TRA_LOI_PHONG_VAN_BAO_CHI",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "phát ngôn và trả lời phỏng vấn các cơ quan báo chí của [CƠ QUAN/ĐƠN VỊ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN QUY ĐỊNH VỀ PHÁT NGÔN, CUNG CẤP THÔNG TIN VÀ TRẢ LỜI PHỎNG VẤN BÁO CHÍ];\nXét đề nghị của [CƠ QUAN/ĐƠN VỊ THAM MƯU];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi, đối tượng áp dụng",
+          "noiDungChiTiet": "[PHẠM VI ĐIỀU CHỈNH VÀ ĐỐI TƯỢNG ÁP DỤNG]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Nguyên tắc phát ngôn, trả lời phỏng vấn",
+          "noiDungChiTiet": "1. Bảo đảm đúng chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước.\n2. Bảo đảm kịp thời, chính xác, thống nhất và công khai theo quy định.\n3. Thực hiện theo cơ chế một đầu mối phát ngôn, cung cấp thông tin.\n4. Người phát ngôn chịu trách nhiệm về nội dung phát ngôn theo thẩm quyền.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "NGƯỜI PHÁT NGÔN VÀ HÌNH THỨC CUNG CẤP THÔNG TIN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Người phát ngôn",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ NGƯỜI PHÁT NGÔN, NGƯỜI ĐƯỢC ỦY QUYỀN PHÁT NGÔN VÀ ĐIỀU KIỆN THỰC HIỆN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Thẩm quyền phát ngôn, trả lời phỏng vấn",
+          "noiDungChiTiet": "[THẨM QUYỀN, PHẠM VI VÀ TRÁCH NHIỆM PHÁT NGÔN, TRẢ LỜI PHỎNG VẤN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Hình thức phát ngôn, cung cấp thông tin",
+          "noiDungChiTiet": "[CÁC HÌNH THỨC PHÁT NGÔN, CUNG CẤP THÔNG TIN VÀ TRẢ LỜI PHỎNG VẤN BÁO CHÍ]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "QUY TRÌNH THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Quy trình thực hiện",
+          "noiDungChiTiet": "[QUY TRÌNH TIẾP NHẬN YÊU CẦU, XÁC ĐỊNH NỘI DUNG, PHỐI HỢP, PHÊ DUYỆT VÀ THỰC HIỆN PHÁT NGÔN, TRẢ LỜI PHỎNG VẤN]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_IV",
+      "tieuDeMuc": "TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Trách nhiệm của cơ quan tham mưu",
+          "noiDungChiTiet": "[TRÁCH NHIỆM THAM MƯU, TỔNG HỢP, CUNG CẤP VÀ KIỂM TRA THÔNG TIN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Trách nhiệm của Văn phòng cấp ủy",
+          "noiDungChiTiet": "[TRÁCH NHIỆM PHỐI HỢP, ĐIỀU PHỐI, CUNG CẤP THÔNG TIN VÀ HỖ TRỢ PHÁT NGÔN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Trách nhiệm của cơ quan báo chí, phóng viên",
+          "noiDungChiTiet": "[TRÁCH NHIỆM CỦA CƠ QUAN BÁO CHÍ, PHÓNG VIÊN TRONG QUÁ TRÌNH TIẾP NHẬN, SỬ DỤNG VÀ ĐĂNG TẢI THÔNG TIN]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_V",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

@@ -23,6 +23,11 @@ services:
     restart: unless-stopped
     volumes:
       - redis_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
     command: ["redis-server", "--save", "60", "1"]
 
   app:
@@ -54,7 +59,7 @@ services:
       - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}
       - GOOGLE_CLIENT_SECRET=${GOOGLE_CLIENT_SECRET}
     ports:
-      - "127.0.0.1:8080:8080"
+      - "8080:8080"
     command: ["sh", "-c", "until nc -z db 3306; do echo 'waiting for db'; sleep 2; done; java -jar app.jar"]
     volumes:
       - ./uploads:/app/uploads
@@ -63,7 +68,7 @@ services:
       db:
         condition: service_healthy
       redis:
-        condition: service_started
+        condition: service_healthy
 
 volumes:
   db_data:

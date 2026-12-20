@@ -1,0 +1,113 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_CHUNG_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "[CƠ QUAN/CẤP ỦY BAN HÀNH]",
+  "trichYeu": "[LÀM VIỆC/HOẠT ĐỘNG/PHỐI HỢP/TIẾP DÂN/BẢO VỆ BÍ MẬT NHÀ NƯỚC/QUẢN LÝ HỆ THỐNG VÀ NỘI DUNG KHÁC]",
+  "cauDanChuyenTiep": "[CHỦ THỂ CÓ THẨM QUYỀN] ban hành Quy chế [TÊN QUY CHẾ] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN NỀN TẢNG CAO NHẤT: ĐIỀU LỆ ĐẢNG/LUẬT/NGHỊ QUYẾT/QUY ĐỊNH];\n- Căn cứ [VĂN BẢN CHUYÊN NGÀNH TRỰC TIẾP ĐIỀU CHỈNH NỘI DUNG QUY CHẾ];\n- Căn cứ [QUY CHẾ/QUY ĐỊNH CỦA CẤP TRÊN TRỰC TIẾP];\n- Căn cứ [QUY CHẾ LÀM VIỆC CỦA CẤP ỦY/CƠ QUAN BAN HÀNH];\n- Căn cứ [QUYẾT ĐỊNH THÀNH LẬP/KẾT LUẬN/ĐỀ NGHỊ CỦA CƠ QUAN THAM MƯU NẾU CÓ];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "1. Quy chế này quy định về [NỘI DUNG ĐIỀU CHỈNH].\n2. Quy chế này áp dụng đối với [CHỦ THỂ/CƠ QUAN/CÁ NHÂN LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Mục đích/Nguyên tắc chung",
+          "noiDungChiTiet": "1. [NGUYÊN TẮC TUÂN THỦ QUY ĐỊNH CỦA ĐẢNG, PHÁP LUẬT CỦA NHÀ NƯỚC].\n2. [NGUYÊN TẮC TẬP TRUNG DÂN CHỦ/TẬP THỂ LÃNH ĐẠO, CÁ NHÂN PHỤ TRÁCH/PHỐI HỢP ĐÚNG CHỨC NĂNG].\n3. [NGUYÊN TẮC CÔNG KHAI, MINH BẠCH, BẢO MẬT, ĐÚNG THẨM QUYỀN NẾU PHÙ HỢP].\n4. [NGUYÊN TẮC TRÁCH NHIỆM CÁ NHÂN VÀ TRÁCH NHIỆM CƠ QUAN CHỦ TRÌ]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN/NỘI DUNG THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của [TẬP THỂ/CƠ QUAN CHỦ TRÌ]",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN VÀ TRÁCH NHIỆM CỦA TẬP THỂ/CƠ QUAN CHỦ TRÌ TRONG PHẠM VI QUY CHẾ]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Trách nhiệm của [NGƯỜI ĐỨNG ĐẦU/CƠ QUAN THƯỜNG TRỰC]",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CHỈ ĐẠO, ĐIỀU HÀNH, TỔ CHỨC TRIỂN KHAI VÀ THEO DÕI THỰC HIỆN CỦA NGƯỜI ĐỨNG ĐẦU/CƠ QUAN THƯỜNG TRỰC]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Trách nhiệm của [CƠ QUAN PHỐI HỢP/THÀNH VIÊN/CÁ NHÂN LIÊN QUAN]",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM, PHẠM VI THAM GIA VÀ NGHĨA VỤ PHỐI HỢP CỦA CÁC CƠ QUAN, THÀNH VIÊN VÀ CÁ NHÂN LIÊN QUAN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "CHẾ ĐỘ LÀM VIỆC/PHƯƠNG PHÁP PHỐI HỢP/QUY TRÌNH THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Chế độ làm việc",
+          "noiDungChiTiet": "[QUY ĐỊNH HÌNH THỨC VÀ CHẾ ĐỘ HỌP ĐỊNH KỲ, ĐỘT XUẤT, GIAO BAN, XIN Ý KIẾN BẰNG VĂN BẢN VÀ CÁC HÌNH THỨC LÀM VIỆC KHÁC NẾU CÓ]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Chế độ thông tin, báo cáo",
+          "noiDungChiTiet": "[QUY ĐỊNH CHẾ ĐỘ BÁO CÁO ĐỊNH KỲ THÁNG/QUÝ/6 THÁNG/NĂM HOẶC ĐỘT XUẤT; CƠ QUAN TỔNG HỢP VÀ NƠI NHẬN BÁO CÁO]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Phương pháp phối hợp hoặc quy trình xử lý",
+          "noiDungChiTiet": "[QUY ĐỊNH CƠ QUAN CHỦ TRÌ, CƠ QUAN PHỐI HỢP, THỜI HẠN, HÌNH THỨC VĂN BẢN VÀ CÁCH THỨC XỬ LÝ KHI CÓ Ý KIẾN KHÁC NHAU]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "KIỂM TRA, GIÁM SÁT, KHEN THƯỞNG VÀ XỬ LÝ VI PHẠM",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Kiểm tra, giám sát",
+          "noiDungChiTiet": "[QUY ĐỊNH CHỦ THỂ, NỘI DUNG, HÌNH THỨC VÀ TRÁCH NHIỆM KIỂM TRA, GIÁM SÁT VIỆC THỰC HIỆN QUY CHẾ]."
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Khen thưởng và xử lý vi phạm",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC KHEN THƯỞNG TẬP THỂ, CÁ NHÂN THỰC HIỆN TỐT VÀ XEM XÉT, XỬ LÝ CÁC TRƯỜNG HỢP VI PHẠM QUY CHẾ]."
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": "[CHỈ RÕ CƠ QUAN, TỔ CHỨC, CÁ NHÂN CHỊU TRÁCH NHIỆM TRIỂN KHAI VÀ THI HÀNH QUY CHẾ]."
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "Quy chế này có hiệu lực kể từ ngày ký."
+        },
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Sửa đổi, bổ sung",
+          "noiDungChiTiet": "Trong quá trình thực hiện nếu có khó khăn, vướng mắc hoặc phát sinh vấn đề mới, [CƠ QUAN THƯỜNG TRỰC/CƠ QUAN THAM MƯU] tổng hợp, báo cáo [CHỦ THỂ CÓ THẨM QUYỀN] xem xét, sửa đổi, bổ sung cho phù hợp."
+        }
+      ]
+    }
+  ]
+}

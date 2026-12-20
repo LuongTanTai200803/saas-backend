@@ -1,0 +1,118 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_LAM_VIEC_BAN_CHI_DAO_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ LÀM VIỆC/HOẠT ĐỘNG",
+  "coQuanBanHanh": "ĐẢNG ỦY [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ]\nBAN CHỈ ĐẠO [TÊN BAN CHỈ ĐẠO]",
+  "trichYeu": "của Ban Chỉ đạo [TÊN BAN CHỈ ĐẠO]",
+  "cauDanChuyenTiep": "Ban Chỉ đạo [TÊN BAN CHỈ ĐẠO] ban hành Quy chế làm việc/hoạt động như sau:",
+  "cauKetHanhChinh": "Quy chế này có hiệu lực kể từ ngày ký...",
+  "doanCanCu": "- Căn cứ [VĂN BẢN CHỈ ĐẠO CẤP TRÊN];\n- Căn cứ [QUY CHẾ LÀM VIỆC CỦA ĐẢNG ỦY];\n- Căn cứ Quyết định số [SỐ QUYẾT ĐỊNH] về thành lập Ban Chỉ đạo [TÊN BAN CHỈ ĐẠO];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "1. Quy chế này quy định nguyên tắc, nhiệm vụ, quyền hạn, chế độ làm việc và quan hệ công tác của Ban Chỉ đạo.\n2. Quy chế áp dụng đối với lãnh đạo, thành viên Ban Chỉ đạo, Cơ quan Thường trực và các cơ quan, tổ chức, cá nhân có liên quan."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nguyên tắc làm việc",
+          "noiDungChiTiet": "1. Ban Chỉ đạo chịu sự lãnh đạo, chỉ đạo của [BAN THƯỜNG VỤ/THƯỜNG TRỰC ĐẢNG ỦY].\n2. Làm việc theo nguyên tắc tập trung dân chủ, tập thể thảo luận, Trưởng Ban kết luận.\n3. Không làm thay chức năng, nhiệm vụ của cơ quan, tổ chức, cá nhân có thẩm quyền.\n4. Đề cao trách nhiệm cá nhân của từng thành viên."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Ban Chỉ đạo",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA BAN CHỈ ĐẠO]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Trưởng Ban",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA TRƯỞNG BAN]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của Phó Trưởng Ban Thường trực",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA PHÓ TRƯỞNG BAN THƯỜNG TRỰC]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của các Phó Trưởng Ban",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA CÁC PHÓ TRƯỞNG BAN]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của thành viên Ban Chỉ đạo",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ, QUYỀN HẠN CỦA CÁC THÀNH VIÊN BAN CHỈ ĐẠO]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Cơ quan Thường trực của Ban Chỉ đạo",
+          "noiDungChiTiet": "[QUY ĐỊNH VỊ TRÍ, NHIỆM VỤ VÀ TRÁCH NHIỆM CỦA CƠ QUAN THƯỜNG TRỰC]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "CHẾ ĐỘ LÀM VIỆC VÀ QUAN HỆ CÔNG TÁC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Các cuộc họp của Ban Chỉ đạo",
+          "noiDungChiTiet": "[QUY ĐỊNH HỌP ĐỊNH KỲ, ĐỘT XUẤT, CHUYÊN ĐỀ; THÀNH PHẦN THAM DỰ; VIỆC CHUẨN BỊ NỘI DUNG]."
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Chế độ làm việc và cơ chế phối hợp",
+          "noiDungChiTiet": "[QUY ĐỊNH CHẾ ĐỘ LÀM VIỆC VÀ CƠ CHẾ PHỐI HỢP GIỮA BAN CHỈ ĐẠO VỚI CÁC CƠ QUAN, TỔ CHỨC, CÁ NHÂN LIÊN QUAN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "KIỂM TRA, GIÁM SÁT, ĐÁNH GIÁ, KHEN THƯỞNG VÀ XỬ LÝ TRÁCH NHIỆM",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Kiểm tra, giám sát và đánh giá kết quả",
+          "noiDungChiTiet": "[QUY ĐỊNH NỘI DUNG, HÌNH THỨC KIỂM TRA, GIÁM SÁT VÀ ĐÁNH GIÁ KẾT QUẢ HOẠT ĐỘNG]."
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Khen thưởng và xử lý trách nhiệm",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC KHEN THƯỞNG VÀ XỬ LÝ TRÁCH NHIỆM ĐỐI VỚI TẬP THỂ, CÁ NHÂN LIÊN QUAN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "KINH PHÍ VÀ TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Kinh phí hoạt động",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUỒN KINH PHÍ VÀ VIỆC QUẢN LÝ, SỬ DỤNG KINH PHÍ HOẠT ĐỘNG]."
+        },
+        {
+          "code": "Điều 14",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_TIEU_CHUAN_CHUC_DANH_DANH_MUC_CHUC_VU_LANH_DAO",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về [TIÊU CHUẨN CHỨC DANH/DANH MỤC CHỨC DANH, CHỨC VỤ LÃNH ĐẠO]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi và đối tượng áp dụng",
+          "noiDungChiTiet": "1. Quy định này quy định về [PHẠM VI TIÊU CHUẨN CHỨC DANH/DANH MỤC CHỨC DANH, CHỨC VỤ LÃNH ĐẠO].\n2. Áp dụng đối với [CÁN BỘ LÃNH ĐẠO, QUẢN LÝ; CẤP ỦY, TỔ CHỨC ĐẢNG VÀ CƠ QUAN THAM MƯU VỀ CÔNG TÁC CÁN BỘ]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Mục đích, yêu cầu",
+          "noiDungChiTiet": "1. Làm căn cứ để [QUY HOẠCH, ĐÀO TẠO, BỒI DƯỠNG, ĐÁNH GIÁ, BỐ TRÍ, BỔ NHIỆM VÀ QUẢN LÝ CÁN BỘ].\n2. Bảo đảm khách quan, dân chủ, công bằng [VÀ THỐNG NHẤT TRONG VIỆC XÁC ĐỊNH, ÁP DỤNG TIÊU CHUẨN CHỨC DANH]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "TIÊU CHUẨN/DANH MỤC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Tiêu chuẩn chung",
+          "noiDungChiTiet": "1. Về chính trị, tư tưởng: [TIÊU CHUẨN VỀ BẢN LĨNH CHÍNH TRỊ, LẬP TRƯỜNG, QUAN ĐIỂM VÀ Ý THỨC CHẤP HÀNH].\n2. Về đạo đức, lối sống: [TIÊU CHUẨN VỀ PHẨM CHẤT ĐẠO ĐỨC, LỐI SỐNG VÀ Ý THỨC TỔ CHỨC KỶ LUẬT].\n3. Về trình độ, năng lực: [TIÊU CHUẨN VỀ TRÌNH ĐỘ CHUYÊN MÔN, LÝ LUẬN CHÍNH TRỊ VÀ NĂNG LỰC CÔNG TÁC].\n4. Về kinh nghiệm thực tiễn: [TIÊU CHUẨN VỀ QUÁ TRÌNH CÔNG TÁC, KINH NGHIỆM LÃNH ĐẠO, QUẢN LÝ VÀ KẾT QUẢ THỰC TIỄN]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Tiêu chuẩn cụ thể đối với từng chức danh",
+          "noiDungChiTiet": "1. Chức danh [TÊN CHỨC DANH THỨ NHẤT]:\na) Tiêu chuẩn chuyên môn: [TRÌNH ĐỘ, CHUYÊN NGÀNH VÀ YÊU CẦU ĐÀO TẠO].\nb) Tiêu chuẩn năng lực: [NĂNG LỰC LÃNH ĐẠO, QUẢN LÝ VÀ NĂNG LỰC CHUYÊN MÔN].\nc) Điều kiện kinh nghiệm: [THỜI GIAN, VỊ TRÍ VÀ KẾT QUẢ CÔNG TÁC].\n[ÁP DỤNG CẤU TRÚC TƯƠNG TỰ ĐỐI VỚI CÁC CHỨC DANH KHÁC]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Danh mục nhóm chức danh/chức vụ",
+          "noiDungChiTiet": "1. Nhóm [TÊN NHÓM CHỨC DANH/CHỨC VỤ THỨ NHẤT]: [LIỆT KÊ CÁC CHỨC DANH THUỘC NHÓM].\n2. Nhóm [TÊN NHÓM CHỨC DANH/CHỨC VỤ TIẾP THEO]: [LIỆT KÊ CÁC CHỨC DANH THUỘC NHÓM]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "ĐIỀU KHOẢN ÁP DỤNG VÀ TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Trường hợp đặc thù",
+          "noiDungChiTiet": "[QUY ĐỊNH ĐIỀU KIỆN, TIÊU CHÍ VÀ THẨM QUYỀN XEM XÉT, ÁP DỤNG ĐỐI VỚI CÁC TRƯỜNG HỢP ĐẶC THÙ NẾU CÓ]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA CẤP ỦY, CƠ QUAN THAM MƯU VỀ CÔNG TÁC CÁN BỘ VÀ CÁC CƠ QUAN, ĐƠN VỊ LIÊN QUAN TRONG VIỆC TRIỂN KHAI, HƯỚNG DẪN VÀ ÁP DỤNG TIÊU CHUẨN]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "[QUY ĐỊNH THỜI ĐIỂM CÓ HIỆU LỰC THI HÀNH VÀ VIỆC THAY THẾ, BÃI BỎ VĂN BẢN TRƯỚC ĐÓ NẾU CÓ]."
+        }
+      ]
+    }
+  ]
+}

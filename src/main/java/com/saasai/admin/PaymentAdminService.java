@@ -1,7 +1,7 @@
 package com.saasai.admin;
 
 import com.saasai.admin.InvoiceDTO;
-import com.saasai.admin.TransactionDTO;
+import com.saasai.feature.payment.TransactionDTO;
 
 import java.time.LocalDateTime;
 import java.util.List;

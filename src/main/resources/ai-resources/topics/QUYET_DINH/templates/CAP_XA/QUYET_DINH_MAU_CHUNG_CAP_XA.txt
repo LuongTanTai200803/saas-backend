@@ -1,0 +1,25 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUYET_DINH_MAU_CHUNG_CAP_XA",
+  "topicCode": "QUYET_DINH",
+  "tenLoaiVanBan": "QUYẾT ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "[NỘI DUNG QUYẾT ĐỊNH]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quyết định:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN QUY ĐỊNH CÓ LIÊN QUAN];",
+  "cacMuc": [
+    {
+      "code": "I",
+      "tieuDeMuc": "QUYẾT ĐỊNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    },
+    {
+      "code": "II",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

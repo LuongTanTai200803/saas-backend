@@ -29,6 +29,7 @@ import com.saasai.feature.ai.openrouter.OpenRouterResponseFormatDTO;
 
 import com.saasai.feature.payment.CreditAccountRepository;
 import com.saasai.repository.ChatSessionRepository;
+import com.saasai.repository.PromptConfigRepository;
 import com.saasai.repository.UserRepository;
 import com.saasai.service.ChatSessionFileService;
 import com.saasai.service.ChatSessionService;
@@ -72,6 +73,7 @@ public class AiCompletionService {
         private final FileTextService fileTextService;
         private final String promptTemplate;
         private final String scanTemplatePrompt;
+        private final PromptConfigRepository promptConfigRepository;
 
         private final CreditService creditService;
 
@@ -102,6 +104,7 @@ public class AiCompletionService {
                         CreditService creditService,
                         CreditPricingService creditPricingService,
                         ResourceLoader resourceLoader,
+                        PromptConfigRepository promptConfigRepository,
                         UserRepository userRepository,
                         AdminService adminService) throws IOException {
 
@@ -117,18 +120,39 @@ public class AiCompletionService {
                 this.fileTextService = fileTextService;
                 this.creditService = creditService;
                 this.creditPricingService = creditPricingService;
+                this.promptConfigRepository = promptConfigRepository;
                 this.userRepository = userRepository;
                 this.adminService = adminService;
 
-                Resource resource = resourceLoader.getResource(
-                                "classpath:ai-resources/global/Prompt_common.txt");
+                this.promptTemplate = promptConfigRepository
+                                .findByUniqueKey("COMMON::")
+                                .map(prompt -> prompt.getPromptText())
+                                .orElseGet(() -> {
+                                        try {
+                                                return resourceLoader
+                                                                .getResource("classpath:ai-resources/global/Prompt_common.txt")
+                                                                .getContentAsString(StandardCharsets.UTF_8);
+                                        } catch (IOException exception) {
+                                                throw new IllegalStateException(
+                                                                "Không thể tải Prompt_common.txt",
+                                                                exception);
+                                        }
+                                });
 
-                this.promptTemplate = resource.getContentAsString(StandardCharsets.UTF_8);
-
-                Resource scanResource = resourceLoader.getResource(
-                                "classpath:ai-resources/global/PROMPT_SCAN_TEMPLATE.txt");
-
-                this.scanTemplatePrompt = scanResource.getContentAsString(StandardCharsets.UTF_8);
+                this.scanTemplatePrompt = promptConfigRepository
+                                .findByUniqueKey("SPECIAL::PROMPT_SCAN_TEMPLATE.txt")
+                                .map(prompt -> prompt.getPromptText())
+                                .orElseGet(() -> {
+                                        try {
+                                                return resourceLoader
+                                                                .getResource("classpath:ai-resources/global/PROMPT_SCAN_TEMPLATE.txt")
+                                                                .getContentAsString(StandardCharsets.UTF_8);
+                                        } catch (IOException exception) {
+                                                throw new IllegalStateException(
+                                                                "Không thể tải PROMPT_SCAN_TEMPLATE.txt",
+                                                                exception);
+                                        }
+                                });
         }
 
         // =========================================================

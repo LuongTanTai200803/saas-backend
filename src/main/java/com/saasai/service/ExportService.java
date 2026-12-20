@@ -21,13 +21,20 @@ import org.springframework.stereotype.Service;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.IOException;
+import java.io.InputStream;
 import java.math.BigInteger;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.FileVisitResult;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.SimpleFileVisitor;
+import java.nio.file.attribute.BasicFileAttributes;
 import java.text.Normalizer;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import java.util.NoSuchElementException;
+import java.util.concurrent.TimeUnit;
 import java.util.stream.Collectors;
 
 import org.apache.poi.xwpf.usermodel.ParagraphAlignment;
@@ -185,13 +192,105 @@ public class ExportService {
                                 form.getTenVanBan(),
                                 format);
 
-                MediaType mediaType = MediaType.parseMediaType(
-                                "application/vnd.openxmlformats-officedocument.wordprocessingml.document");
+                MediaType mediaType;
+                if ("PDF".equalsIgnoreCase(format.trim())) {
+                        bytes = convertDocxToPdf(bytes);
+                        mediaType = MediaType.APPLICATION_PDF;
+                } else {
+                        mediaType = MediaType.parseMediaType(
+                                        "application/vnd.openxmlformats-officedocument.wordprocessingml.document");
+                }
 
                 return new ExportResult(
                                 bytes,
                                 fileName,
                                 mediaType);
+        }
+
+        // Limit concurrent LibreOffice processes to avoid excessive memory use.
+        private static synchronized byte[] convertDocxToPdf(byte[] docx) throws IOException, InterruptedException {
+                if (docx.length < 4 || docx[0] != 'P' || docx[1] != 'K' || docx[2] != 3 || docx[3] != 4) {
+                        throw new IOException("Dữ liệu DOCX để xuất PDF không hợp lệ");
+                }
+                Path directory = Files.createTempDirectory("document-export-");
+                Exception failure = null;
+                try {
+                        Path input = directory.resolve("document.docx");
+                        Path output = directory.resolve("document.pdf");
+                        Path log = directory.resolve("conversion.log");
+                        Files.write(input, docx);
+
+                        Process process = new ProcessBuilder(
+                                        "libreoffice",
+                                        "-env:UserInstallation=" + directory.resolve("profile").toUri(),
+                                        "--headless", "--convert-to", "pdf:writer_pdf_Export",
+                                        "--outdir", directory.toString(), input.toString())
+                                        .redirectErrorStream(true)
+                                        .redirectOutput(log.toFile())
+                                        .start();
+                        boolean completed;
+                        try {
+                                completed = process.waitFor(60, TimeUnit.SECONDS);
+                        } catch (InterruptedException exception) {
+                                stopConversion(process);
+                                Thread.currentThread().interrupt();
+                                throw exception;
+                        }
+                        if (!completed) {
+                                stopConversion(process);
+                                throw new IOException("Chuyển đổi PDF quá thời gian cho phép");
+                        }
+                        if (process.exitValue() != 0 || !Files.isRegularFile(output)) {
+                                throw new IOException("Chuyển đổi PDF thất bại: " + readConversionLog(log));
+                        }
+                        byte[] pdf = Files.readAllBytes(output);
+                        if (pdf.length < 5 || !"%PDF-".equals(new String(pdf, 0, 5, StandardCharsets.US_ASCII))) {
+                                throw new IOException("Dữ liệu PDF được tạo không hợp lệ");
+                        }
+                        return pdf;
+                } catch (IOException | InterruptedException | RuntimeException exception) {
+                        failure = exception;
+                        throw exception;
+                } finally {
+                        try {
+                                deleteConversionDirectory(directory);
+                        } catch (IOException exception) {
+                                if (failure == null) {
+                                        throw exception;
+                                }
+                                failure.addSuppressed(exception);
+                        }
+                }
+        }
+
+        private static void stopConversion(Process process) {
+                process.descendants().forEach(ProcessHandle::destroyForcibly);
+                process.destroyForcibly();
+        }
+
+        private static String readConversionLog(Path log) throws IOException {
+                try (InputStream input = Files.newInputStream(log)) {
+                        return new String(input.readNBytes(4096), StandardCharsets.UTF_8).trim();
+                }
+        }
+
+        private static void deleteConversionDirectory(Path directory) throws IOException {
+                Files.walkFileTree(directory, new SimpleFileVisitor<>() {
+                        @Override
+                        public FileVisitResult visitFile(Path file, BasicFileAttributes attributes) throws IOException {
+                                Files.delete(file);
+                                return FileVisitResult.CONTINUE;
+                        }
+
+                        @Override
+                        public FileVisitResult postVisitDirectory(Path dir, IOException exception) throws IOException {
+                                if (exception != null) {
+                                        throw exception;
+                                }
+                                Files.delete(dir);
+                                return FileVisitResult.CONTINUE;
+                        }
+                });
         }
 
         // public ExportResult export(

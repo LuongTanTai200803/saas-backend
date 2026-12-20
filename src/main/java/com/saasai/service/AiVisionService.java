@@ -4,6 +4,7 @@ import com.saasai.feature.ai.AiProviderResultDTO;
 import com.saasai.feature.ai.client.OpenRouterClient;
 import com.saasai.feature.ai.openrouter.OpenRouterVisionMessageDTO;
 import com.saasai.feature.ai.openrouter.OpenRouterVisionRequestDTO;
+import com.saasai.repository.PromptConfigRepository;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -36,22 +37,31 @@ public class AiVisionService {
         public AiVisionService(
                         OpenRouterClient openRouterClient,
                         ResourceLoader resourceLoader,
+                        PromptConfigRepository promptConfigRepository,
                         @Value("${openrouter.vision-model}") String model) throws IOException {
 
                 this.openRouterClient = openRouterClient;
                 this.model = model;
 
-                Resource resource = resourceLoader.getResource(
-                                "classpath:ai-resources/global/"
-                                                + "PROMPT_SCAN_TEXT.txt");
-
-                if (!resource.exists()) {
-                        throw new IllegalStateException(
-                                        "Không tìm thấy PROMPT_SCAN_TEXT.txt");
-                }
-
-                this.prompt = resource.getContentAsString(
-                                StandardCharsets.UTF_8);
+                this.prompt = promptConfigRepository
+                                .findByUniqueKey("SPECIAL::PROMPT_SCAN_TEXT.txt")
+                                .map(promptConfig -> promptConfig.getPromptText())
+                                .orElseGet(() -> {
+                                        try {
+                                                Resource resource = resourceLoader.getResource(
+                                                                "classpath:ai-resources/global/PROMPT_SCAN_TEXT.txt");
+                                                if (!resource.exists()) {
+                                                        throw new IllegalStateException(
+                                                                        "Không tìm thấy PROMPT_SCAN_TEXT.txt");
+                                                }
+                                                return resource.getContentAsString(
+                                                                StandardCharsets.UTF_8);
+                                        } catch (IOException exception) {
+                                                throw new IllegalStateException(
+                                                                "Không thể tải PROMPT_SCAN_TEXT.txt",
+                                                                exception);
+                                        }
+                                });
         }
 
         public String extractText(

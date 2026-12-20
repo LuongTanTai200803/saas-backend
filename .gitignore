@@ -8,6 +8,11 @@ logs/
 uploads/
 backups/
 
+# Database dumps containing live data
+web_assist_ai-*.sql
+/mysql-*.sql
+*-backup.sql
+
 # IDE
 .vscode/
 .idea/

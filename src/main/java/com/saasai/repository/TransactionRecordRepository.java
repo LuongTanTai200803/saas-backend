@@ -13,6 +13,7 @@ public interface TransactionRecordRepository extends JpaRepository<TransactionRe
     Optional<TransactionRecord> findByExternalTransactionId(String externalTransactionId);
     Optional<TransactionRecord> findByInvoiceId(String invoiceId);
     Optional<TransactionRecord> findByMemoId(String memoId);
+    List<TransactionRecord> findByUser_UserIdOrderByCreatedAtDesc(String userId);
 
     /**
      * Sums the final amounts of paid billing invoices between the specified date range.

@@ -1,0 +1,128 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_HOAT_DONG_CAP_TINH",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "[TÊN CƠ QUAN BAN HÀNH]",
+  "trichYeu": "hoạt động của [TÊN TỔ CHỨC/LỰC LƯỢNG] trên địa bàn [ĐỊA PHƯƠNG]",
+  "cauDanChuyenTiep": "[TÊN CƠ QUAN CÓ THẨM QUYỀN] ban hành Quy chế hoạt động của [TỔ CHỨC/LỰC LƯỢNG], như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [CĂN CỨ 1];\n- Căn cứ [CĂN CỨ 2];\n- Xét đề nghị của [CƠ QUAN/ĐƠN VỊ ĐỀ NGHỊ].",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi, đối tượng áp dụng",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Chức năng hoặc tiêu chuẩn",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Thành phần hoặc cơ cấu tổ chức",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nguyên tắc hoạt động",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN, QUYỀN LỢI VÀ NGHĨA VỤ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Nhiệm vụ",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Quyền hạn/quyền lợi",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Nghĩa vụ",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Trách nhiệm của cơ quan thường trực/cơ quan quản lý",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "TỔ CHỨC VÀ QUẢN LÝ HOẠT ĐỘNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Thành lập, kiện toàn",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Tổ chức hoạt động",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Quản lý đội ngũ",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Chế độ thông tin, báo cáo",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "KINH PHÍ, KHEN THƯỞNG, KỶ LUẬT",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Kinh phí hoặc chế độ thù lao",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 14",
+          "tieuDeMuc": "Khen thưởng",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 15",
+          "tieuDeMuc": "Kỷ luật/xử lý vi phạm",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 16",
+          "tieuDeMuc": "Trách nhiệm tổ chức thực hiện và hiệu lực thi hành",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

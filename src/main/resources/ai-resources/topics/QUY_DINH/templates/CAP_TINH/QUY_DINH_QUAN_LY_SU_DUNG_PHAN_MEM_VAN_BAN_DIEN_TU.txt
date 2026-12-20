@@ -1,0 +1,112 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_QUAN_LY_SU_DUNG_PHAN_MEM_VAN_BAN_DIEN_TU",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về quản lý, sử dụng phần mềm [TÊN PHẦN MỀM/HỆ THỐNG]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN QUY ĐỊNH VỀ QUẢN LÝ, SỬ DỤNG PHẦN MỀM, VĂN BẢN ĐIỆN TỬ, CHỮ KÝ SỐ VÀ HỆ THỐNG THÔNG TIN];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "noiDungChiTiet": "[PHẠM VI ĐIỀU CHỈNH VÀ ĐỐI TƯỢNG ÁP DỤNG]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "1. Phần mềm là [KHÁI NIỆM PHẦN MỀM].\n2. Người sử dụng là [ĐỐI TƯỢNG SỬ DỤNG PHẦN MỀM].\n3. Tài khoản là [KHÁI NIỆM TÀI KHOẢN].\n4. Quản lý tài khoản là [NỘI DUNG QUẢN LÝ TÀI KHOẢN].\n5. Thiết bị đầu cuối là [KHÁI NIỆM THIẾT BỊ ĐẦU CUỐI].\n6. Mạng diện rộng của Đảng là [KHÁI NIỆM MẠNG DIỆN RỘNG CỦA ĐẢNG].",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Giá trị pháp lý của văn bản điện tử",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ GIÁ TRỊ PHÁP LÝ, HIỆU LỰC VÀ TÍNH HỢP LỆ CỦA VĂN BẢN ĐIỆN TỬ]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "QUẢN LÝ, SỬ DỤNG PHẦN MỀM",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Nguyên tắc sử dụng phần mềm",
+          "noiDungChiTiet": "[CÁC NGUYÊN TẮC SỬ DỤNG PHẦN MỀM]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Quản lý tài khoản, phân quyền",
+          "noiDungChiTiet": "[QUY ĐỊNH CẤP, QUẢN LÝ, THAY ĐỔI, THU HỒI TÀI KHOẢN VÀ PHÂN QUYỀN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Gửi, nhận, xử lý văn bản điện tử",
+          "noiDungChiTiet": "[QUY TRÌNH GỬI, NHẬN, XỬ LÝ VÀ THEO DÕI VĂN BẢN ĐIỆN TỬ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Ký số, phát hành văn bản",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ KÝ SỐ, KIỂM TRA CHỮ KÝ SỐ VÀ PHÁT HÀNH VĂN BẢN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Lập hồ sơ công việc, hồ sơ điện tử",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ LẬP, CẬP NHẬT VÀ QUẢN LÝ HỒ SƠ CÔNG VIỆC, HỒ SƠ ĐIỆN TỬ]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Nộp lưu hồ sơ điện tử",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ THỜI HẠN, QUY TRÌNH VÀ TRÁCH NHIỆM NỘP LƯU HỒ SƠ ĐIỆN TỬ]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_10",
+          "tieuDeMuc": "Trách nhiệm của các cơ quan sử dụng phần mềm",
+          "noiDungChiTiet": "[TRÁCH NHIỆM CỦA CÁC CƠ QUAN, ĐƠN VỊ SỬ DỤNG PHẦN MỀM]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_11",
+          "tieuDeMuc": "Trách nhiệm của Văn phòng cấp ủy",
+          "noiDungChiTiet": "[TRÁCH NHIỆM QUẢN LÝ, HƯỚNG DẪN, HỖ TRỢ, GIÁM SÁT VÀ QUẢN TRỊ PHẦN MỀM CỦA VĂN PHÒNG CẤP ỦY]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_12",
+          "tieuDeMuc": "Trách nhiệm của người sử dụng",
+          "noiDungChiTiet": "[TRÁCH NHIỆM CỦA NGƯỜI SỬ DỤNG PHẦN MỀM]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_13",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ HIỆU LỰC THI HÀNH VÀ TRÁCH NHIỆM THỰC HIỆN]",
+          "tieuMuc": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_PHOI_HOP_UBKT_BAN_XAY_DUNG_DANG_VAN_PHONG_DANG_UY_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "ĐẢNG ỦY [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ]",
+  "trichYeu": "phối hợp giữa Ủy ban Kiểm tra Đảng ủy với [BAN XÂY DỰNG ĐẢNG/VĂN PHÒNG ĐẢNG ỦY] trong thực hiện nhiệm vụ kiểm tra, giám sát và kỷ luật của Đảng",
+  "cauDanChuyenTiep": "Ban Thường vụ Đảng ủy ban hành Quy chế phối hợp như sau:",
+  "cauKetHanhChinh": "Quy chế này có hiệu lực thi hành kể từ ngày ký...",
+  "doanCanCu": "- Căn cứ Điều lệ Đảng Cộng sản Việt Nam;\n- Căn cứ các quy định, hướng dẫn của Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng;\n- Căn cứ Quy chế làm việc của Ban Chấp hành Đảng bộ [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ];\n- Xét đề nghị của Ủy ban Kiểm tra Đảng ủy;",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi phối hợp",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC CƠ QUAN PHỐI HỢP TRONG LĨNH VỰC KIỂM TRA, GIÁM SÁT, KỶ LUẬT CỦA ĐẢNG; THAM MƯU CHO ĐẢNG ỦY, BAN THƯỜNG VỤ, THƯỜNG TRỰC ĐẢNG ỦY]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nguyên tắc phối hợp",
+          "noiDungChiTiet": "1. Căn cứ Cương lĩnh, Điều lệ Đảng, nghị quyết, chỉ thị, quy định của Đảng, pháp luật Nhà nước.\n2. Bảo đảm sự lãnh đạo tập trung, thống nhất của Đảng ủy.\n3. Phối hợp trên cơ sở chức năng, nhiệm vụ, quyền hạn của từng cơ quan.\n4. Có văn bản yêu cầu, văn bản trả lời khi phối hợp hoặc tham gia ý kiến.\n5. Bảo mật thông tin, tài liệu theo quy định."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NỘI DUNG, TRÁCH NHIỆM VÀ PHƯƠNG PHÁP PHỐI HỢP",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nội dung phối hợp",
+          "noiDungChiTiet": "[TRAO ĐỔI THÔNG TIN; KIỂM TRA, GIÁM SÁT; GIẢI QUYẾT TỐ CÁO, KHIẾU NẠI KỶ LUẬT; THẨM ĐỊNH, THAM MƯU CÔNG TÁC CÁN BỘ; RÀ SOÁT CHƯƠNG TRÌNH KIỂM TRA, GIÁM SÁT VÀ CÁC NỘI DUNG LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Trách nhiệm phối hợp",
+          "noiDungChiTiet": "1. Trách nhiệm của Ủy ban Kiểm tra Đảng ủy: [NỘI DUNG TRÁCH NHIỆM].\n2. Trách nhiệm của Ban Xây dựng Đảng: [NỘI DUNG TRÁCH NHIỆM].\n3. Trách nhiệm của Văn phòng Đảng ủy nếu có: [NỘI DUNG TRÁCH NHIỆM]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Phương pháp phối hợp",
+          "noiDungChiTiet": "1. Gửi văn bản khi cần cử cán bộ phối hợp.\n2. Gửi hồ sơ, tài liệu khi lấy ý kiến.\n3. Quy định thời hạn trả lời: [THỜI HẠN] ngày làm việc.\n4. Nếu có ý kiến khác nhau thì báo cáo Ban Thường vụ/Thường trực Đảng ủy xem xét, kết luận."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Trách nhiệm tổ chức thực hiện",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA CÁC CƠ QUAN, ĐƠN VỊ TRONG VIỆC TRIỂN KHAI VÀ THỰC HIỆN QUY CHẾ]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Chế độ họp và báo cáo",
+          "noiDungChiTiet": "[QUY ĐỊNH CHẾ ĐỘ HỌP, TRAO ĐỔI VÀ BÁO CÁO KẾT QUẢ PHỐI HỢP]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

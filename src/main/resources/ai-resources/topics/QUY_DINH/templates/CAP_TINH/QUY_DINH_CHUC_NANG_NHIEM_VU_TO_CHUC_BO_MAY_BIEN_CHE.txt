@@ -1,0 +1,70 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_CHUC_NANG_NHIEM_VU_TO_CHUC_BO_MAY_BIEN_CHE",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "chức năng, nhiệm vụ, tổ chức bộ máy, biên chế của [TÊN ĐƠN VỊ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN QUY ĐỊNH VỀ CHỨC NĂNG, NHIỆM VỤ, TỔ CHỨC BỘ MÁY, BIÊN CHẾ VÀ QUẢN LÝ CƠ QUAN, ĐƠN VỊ];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "VỊ TRÍ, CHỨC NĂNG, NHIỆM VỤ, TỔ CHỨC BỘ MÁY, BIÊN CHẾ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Vị trí, chức năng",
+          "noiDungChiTiet": "1. [TÊN ĐƠN VỊ] là [VỊ TRÍ PHÁP LÝ, VỊ TRÍ TRONG HỆ THỐNG TỔ CHỨC].\n2. [TÊN ĐƠN VỊ] có chức năng [CÁC CHỨC NĂNG CHÍNH CỦA ĐƠN VỊ].",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Nhiệm vụ",
+          "noiDungChiTiet": "1. [NHIỆM VỤ ĐÀO TẠO, BỒI DƯỠNG, THAM MƯU HOẶC TỔ CHỨC THỰC HIỆN].\n2. [NHIỆM VỤ NGHIÊN CỨU, TỔNG KẾT THỰC TIỄN].\n3. [NHIỆM VỤ QUẢN LÝ VĂN BẰNG, CHỨNG CHỈ HOẶC CÁC NỘI DUNG CHUYÊN MÔN KHÁC].\n4. [CÁC NHIỆM VỤ KHÁC THEO PHÂN CÔNG].",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Tổ chức bộ máy, biên chế",
+          "noiDungChiTiet": "1. Lãnh đạo đơn vị.\n2. Các khoa, phòng hoặc đơn vị trực thuộc.\n3. Biên chế.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Con dấu và tài chính",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ SỬ DỤNG CON DẤU, QUẢN LÝ TÀI CHÍNH VÀ CÁC NGUỒN KINH PHÍ CỦA ĐƠN VỊ]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "MỐI QUAN HỆ CÔNG TÁC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Mối quan hệ công tác",
+          "noiDungChiTiet": "[MỐI QUAN HỆ VỚI CƠ QUAN CHỦ QUẢN, CÁC CƠ QUAN THAM MƯU, ĐƠN VỊ LIÊN QUAN VÀ CÁC TỔ CHỨC KHÁC]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": "[TRÁCH NHIỆM TỔ CHỨC THỰC HIỆN, PHỐI HỢP VÀ THI HÀNH QUY ĐỊNH]",
+          "tieuMuc": []
+        }
+      ]
+    }
+  ]
+}

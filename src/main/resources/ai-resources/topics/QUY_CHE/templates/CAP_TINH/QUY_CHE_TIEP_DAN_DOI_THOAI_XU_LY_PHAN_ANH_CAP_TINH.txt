@@ -1,0 +1,48 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_TIEP_DAN_DOI_THOAI_XU_LY_PHAN_ANH_CAP_TINH",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "",
+  "trichYeu": "người đứng đầu [CẤP ỦY/CƠ QUAN] tiếp dân, đối thoại trực tiếp với dân và xử lý phản ánh, kiến nghị của dân",
+  "cauDanChuyenTiep": "[TÊN CƠ QUAN CÓ THẨM QUYỀN] ban hành Quy chế, như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [CĂN CỨ 1];\n- Căn cứ [CĂN CỨ 2].",
+  "cacMuc": [
+    {
+      "code": "Điều 1",
+      "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "noiDungChiTiet": ""
+    },
+    {
+      "code": "Điều 2",
+      "tieuDeMuc": "Nguyên tắc thực hiện",
+      "noiDungChiTiet": ""
+    },
+    {
+      "code": "Điều 3",
+      "tieuDeMuc": "Trách nhiệm của người đứng đầu trong tiếp dân, đối thoại, xử lý phản ánh",
+      "noiDungChiTiet": ""
+    },
+    {
+      "code": "Điều 4",
+      "tieuDeMuc": "Trách nhiệm của các cơ quan tham mưu, phục vụ",
+      "noiDungChiTiet": ""
+    },
+    {
+      "code": "Điều 5",
+      "tieuDeMuc": "Thời gian, địa điểm và hình thức tiếp dân",
+      "noiDungChiTiet": ""
+    },
+    {
+      "code": "Điều 6",
+      "tieuDeMuc": "Quy trình và thời hạn tiếp nhận, xử lý phản ánh, kiến nghị, khiếu nại, tố cáo",
+      "noiDungChiTiet": ""
+    },
+    {
+      "code": "Điều 7",
+      "tieuDeMuc": "Tổ chức thực hiện",
+      "noiDungChiTiet": ""
+    }
+  ]
+}

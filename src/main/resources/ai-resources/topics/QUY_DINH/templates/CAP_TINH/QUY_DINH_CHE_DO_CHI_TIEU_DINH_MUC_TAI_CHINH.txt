@@ -1,0 +1,64 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_CHE_DO_CHI_TIEU_DINH_MUC_TAI_CHINH",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "một số chế độ chi tiêu hoạt động [TRONG PHẠM VI CƠ QUAN/ĐƠN VỊ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];\n- Theo đề nghị của [CƠ QUAN/ĐƠN VỊ THAM MƯU];",
+  "cacMuc": [
+    {
+      "code": "I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "noiDungChiTiet": "1. Phạm vi điều chỉnh: [QUY ĐỊNH CÁC NỘI DUNG CHI TIÊU, ĐỊNH MỨC VÀ CHẾ ĐỘ TÀI CHÍNH ĐƯỢC ĐIỀU CHỈNH].\n2. Đối tượng áp dụng: [TỈNH ỦY, ĐẢNG ỦY TRỰC THUỘC, CƠ QUAN CHUYÊN TRÁCH THAM MƯU GIÚP VIỆC, CÁN BỘ, CÔNG CHỨC VÀ NGƯỜI LAO ĐỘNG THUỘC PHẠM VI ÁP DỤNG]."
+        }
+      ]
+    },
+    {
+      "code": "II",
+      "tieuDeMuc": "QUY ĐỊNH CỤ THỂ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Chế độ chi [NỘI DUNG 1]",
+          "noiDungChiTiet": "1. Đối tượng được chi: [XÁC ĐỊNH ĐỐI TƯỢNG ĐƯỢC HƯỞNG].\n2. Mức chi: [QUY ĐỊNH MỨC CHI, ĐỊNH MỨC VÀ CĂN CỨ TÍNH].\n3. Điều kiện áp dụng: [QUY ĐỊNH ĐIỀU KIỆN, HỒ SƠ VÀ THỦ TỤC ĐƯỢC CHI].\n4. Nguồn kinh phí: [XÁC ĐỊNH NGUỒN KINH PHÍ BẢO ĐẢM]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Chế độ chi [NỘI DUNG 2]",
+          "noiDungChiTiet": "[QUY ĐỊNH ĐỐI TƯỢNG ĐƯỢC CHI, MỨC CHI, ĐIỀU KIỆN ÁP DỤNG VÀ NGUỒN KINH PHÍ ĐỐI VỚI NỘI DUNG CHI THỨ HAI]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Một số chế độ khác",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC CHẾ ĐỘ CHI KHÁC NHƯ CHI XÂY DỰNG VĂN BẢN, TỔ CHỨC HỘI NGHỊ, TIẾP CÔNG DÂN, HOẠT ĐỘNG XÃ HỘI, BỒI DƯỠNG VÀ CÁC NỘI DUNG LIÊN QUAN NẾU CÓ]."
+        }
+      ]
+    },
+    {
+      "code": "III",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Trách nhiệm thực hiện",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA CƠ QUAN, ĐƠN VỊ VÀ CÁ NHÂN TRONG VIỆC LẬP DỰ TOÁN, QUẢN LÝ, SỬ DỤNG, THANH QUYẾT TOÁN KINH PHÍ VÀ KIỂM TRA VIỆC THỰC HIỆN]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "[QUY ĐỊNH THỜI ĐIỂM CÓ HIỆU LỰC VÀ VIỆC THAY THẾ, BÃI BỎ HOẶC TIẾP TỤC ÁP DỤNG CÁC QUY ĐỊNH TRƯỚC ĐÓ NẾU CÓ]."
+        }
+      ]
+    }
+  ]
+}

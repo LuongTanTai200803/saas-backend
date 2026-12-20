@@ -1,0 +1,94 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_NGHI_THUC_TRAO_TANG_LE_TANG_NGHI_LE",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về việc [TỔ CHỨC LỄ/TRAO TẶNG/PHÂN CÔNG NGHI THỨC]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định về việc [TỔ CHỨC LỄ/TRAO TẶNG/PHÂN CÔNG NGHI THỨC] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Mục đích, yêu cầu hoặc đối tượng, phạm vi áp dụng",
+          "noiDungChiTiet": "Quy định mục đích, yêu cầu, đối tượng, phạm vi áp dụng và các nội dung chung liên quan đến việc tổ chức, thực hiện nghi lễ.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Nguyên tắc tổ chức",
+          "noiDungChiTiet": "Quy định các nguyên tắc tổ chức nghi lễ bảo đảm trang trọng, đúng quy định, tiết kiệm, phù hợp truyền thống, điều kiện thực tế và đúng đối tượng, tiêu chuẩn, quy trình.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "ĐỐI TƯỢNG, PHÂN CẤP, PHÂN CÔNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Đối tượng thứ nhất/nhóm đối tượng thứ nhất",
+          "noiDungChiTiet": "Quy định đối tượng, điều kiện, tiêu chuẩn và các nội dung liên quan đến nhóm đối tượng thứ nhất trong việc tổ chức nghi lễ.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Đối tượng thứ hai/nhóm đối tượng thứ hai",
+          "noiDungChiTiet": "Quy định đối tượng, điều kiện, tiêu chuẩn và các nội dung liên quan đến nhóm đối tượng thứ hai trong việc tổ chức nghi lễ.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Phân công cấp tổ chức/cấp trao tặng",
+          "noiDungChiTiet": "Quy định trách nhiệm, thẩm quyền và việc phân công cấp tổ chức, cấp trao tặng hoặc các chủ thể thực hiện nghi lễ.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "NGHI THỨC TỔ CHỨC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Thời điểm tổ chức",
+          "noiDungChiTiet": "Quy định thời điểm, thời gian tổ chức và các điều kiện liên quan đến việc triển khai nghi lễ.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Chương trình, nghi thức",
+          "noiDungChiTiet": "Quy định chương trình, trình tự, nội dung và các nghi thức cụ thể trong quá trình tổ chức.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Chủ trì, khách mời, thành phần tham dự",
+          "noiDungChiTiet": "Quy định chủ thể chủ trì, thành phần khách mời, đại biểu, người tham dự và các nội dung liên quan.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Trách nhiệm chuẩn bị",
+          "noiDungChiTiet": "Quy định trách nhiệm chuẩn bị, phối hợp, bố trí nhân lực, cơ sở vật chất và các điều kiện phục vụ nghi lễ.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_IV",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

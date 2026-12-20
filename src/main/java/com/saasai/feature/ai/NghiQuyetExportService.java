@@ -327,6 +327,11 @@ public class NghiQuyetExportService {
                 System.out.println("template docx sharedAtTopicRoot = " + sharedAtTopicRoot
                                 + " | exists = " + sharedAtTopicRootExists);
 
+                String commonTemplate = "ai-resources/topics/FORM.docx";
+
+                if (new ClassPathResource(commonTemplate).exists()) {
+                        return commonTemplate;
+                }
                 if (sharedAtTopicRootExists) {
                         return sharedAtTopicRoot;
                 }

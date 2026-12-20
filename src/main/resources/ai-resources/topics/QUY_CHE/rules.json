@@ -1,0 +1,218 @@
+[
+  {
+    "templateCode": "QUY_CHE_LAM_VIEC_CAP_TINH",
+    "priority": 100,
+    "titleKeywords": [
+      "Quy chế làm việc",
+      "Quy chế hoạt động của Ban Chấp hành",
+      "Quy chế hoạt động của Ban Thường vụ",
+      "Quy chế làm việc của cấp ủy",
+      "Nhiệm vụ, quyền hạn của tập thể và cá nhân",
+      "Nguyên tắc và chế độ làm việc"
+    ],
+    "doiTuongApDung": "Cơ quan lãnh đạo, cơ quan kiểm tra, ban chỉ đạo hoặc tập thể có chế độ làm việc thường xuyên; cấp ủy, ban thường vụ và các tập thể lãnh đạo.",
+    "loaiVanBanApDung": [
+      "Quy chế làm việc của Ban Chấp hành",
+      "Quy chế làm việc của Ban Thường vụ",
+      "Quy chế làm việc của cơ quan lãnh đạo, cơ quan kiểm tra hoặc tập thể",
+      "Quy chế quy định nhiệm vụ, quyền hạn, nguyên tắc, chế độ làm việc và quan hệ công tác"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_PHOI_HOP_CAP_TINH",
+    "priority": 100,
+    "titleKeywords": [
+      "Quy chế phối hợp",
+      "Phối hợp giữa",
+      "Trách nhiệm phối hợp",
+      "Nội dung và phương pháp phối hợp",
+      "Cơ chế phối hợp giữa các cơ quan"
+    ],
+    "doiTuongApDung": "Hai hoặc nhiều cơ quan, tổ chức, đơn vị hoặc chủ thể có chức năng, nhiệm vụ liên quan và cần phối hợp thường xuyên trong thực hiện nhiệm vụ.",
+    "loaiVanBanApDung": [
+      "Quy chế phối hợp giữa các cơ quan, đơn vị",
+      "Quy chế phối hợp trong tham mưu, thực hiện nhiệm vụ chính trị",
+      "Quy chế phối hợp trong kiểm tra, giám sát và thực hiện nhiệm vụ chuyên môn"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_HOAT_DONG_CAP_TINH",
+    "priority": 95,
+    "titleKeywords": [
+      "Quy chế hoạt động",
+      "Tổ chức và hoạt động",
+      "Nhiệm vụ, quyền hạn và quyền lợi",
+      "Cơ cấu tổ chức",
+      "Chế độ hoạt động"
+    ],
+    "doiTuongApDung": "Ban, hội đồng, tổ chức, đơn vị, lực lượng hoặc mô hình hoạt động được thành lập để thực hiện một chức năng, nhiệm vụ cụ thể.",
+    "loaiVanBanApDung": [
+      "Quy chế hoạt động của ban, hội đồng hoặc tổ chức",
+      "Quy chế tổ chức và hoạt động của đơn vị",
+      "Quy chế quy định chức năng, nhiệm vụ, quyền hạn, nghĩa vụ và chế độ hoạt động"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_TIEP_DAN_DOI_THOAI_XU_LY_PHAN_ANH_CAP_TINH",
+    "priority": 100,
+    "titleKeywords": [
+      "Quy chế tiếp công dân",
+      "Quy chế tiếp dân",
+      "Đối thoại trực tiếp với nhân dân",
+      "Người đứng đầu tiếp dân",
+      "Xử lý phản ánh, kiến nghị của dân",
+      "Tiếp dân, đối thoại và xử lý đơn thư"
+    ],
+    "doiTuongApDung": "Người đứng đầu cấp ủy, cơ quan, tổ chức; cơ quan tham mưu, đơn vị có trách nhiệm tiếp công dân, đối thoại và xử lý phản ánh, kiến nghị.",
+    "loaiVanBanApDung": [
+      "Quy chế người đứng đầu cấp ủy tiếp công dân",
+      "Quy chế tiếp dân và đối thoại trực tiếp với nhân dân",
+      "Quy chế tiếp nhận, xử lý phản ánh, kiến nghị của người dân"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_THEO_DOI_DON_DOC_KIEM_TRA_NHIEM_VU_CAP_TINH",
+    "priority": 100,
+    "titleKeywords": [
+      "Quy chế theo dõi, đôn đốc, kiểm tra nhiệm vụ",
+      "Theo dõi và đôn đốc nhiệm vụ",
+      "Kiểm tra tiến độ thực hiện nhiệm vụ",
+      "Quản lý nhiệm vụ được giao",
+      "Cập nhật, theo dõi và xử lý thông tin nhiệm vụ"
+    ],
+    "doiTuongApDung": "Cơ quan, đơn vị đầu mối theo dõi nhiệm vụ; cơ quan, tổ chức, cá nhân được giao nhiệm vụ và các chủ thể tham gia kiểm tra, giám sát, đôn đốc.",
+    "loaiVanBanApDung": [
+      "Quy chế theo dõi, đôn đốc và kiểm tra nhiệm vụ",
+      "Quy chế quản lý, cập nhật và theo dõi tiến độ thực hiện nhiệm vụ",
+      "Quy chế kiểm tra, giám sát việc thực hiện nhiệm vụ được giao"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_CHUNG_CAP_TINH",
+    "priority": 70,
+    "titleKeywords": [
+      "Quy chế",
+      "Quy định chung",
+      "Phạm vi điều chỉnh, đối tượng áp dụng",
+      "Nhiệm vụ, quyền hạn và trách nhiệm",
+      "Chế độ làm việc, thông tin, báo cáo",
+      "Điều khoản thi hành"
+    ],
+    "doiTuongApDung": "Cơ quan, cấp ủy, tổ chức, đơn vị hoặc tập thể cần ban hành quy chế nhưng không thuộc rõ một nhóm quy chế chuyên biệt đã được định nghĩa.",
+    "loaiVanBanApDung": [
+      "Quy chế chung về tổ chức, hoạt động hoặc quản lý một lĩnh vực",
+      "Quy chế quy định phạm vi, đối tượng, nguyên tắc, nhiệm vụ, trách nhiệm và phương thức thực hiện",
+      "Quy chế có cấu trúc tổng hợp, không có dấu hiệu đặc thù đủ rõ để phân loại vào mẫu chuyên biệt"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_LAM_VIEC_DANG_UY_XA_PHUONG",
+    "priority": 110,
+    "titleKeywords": [
+      "Quy chế làm việc Đảng ủy xã",
+      "Quy chế làm việc Đảng ủy phường",
+      "Quy chế làm việc Ban Chấp hành Đảng bộ xã",
+      "Quy chế làm việc Ban Chấp hành Đảng bộ phường",
+      "Quy chế làm việc Ban Thường vụ Đảng ủy xã",
+      "Quy chế làm việc Ban Thường vụ Đảng ủy phường"
+    ],
+    "doiTuongApDung": "Ban Chấp hành Đảng bộ, Ban Thường vụ, Thường trực Đảng ủy, Đảng ủy viên và các cơ quan, tổ chức có quan hệ công tác tại xã, phường.",
+    "loaiVanBanApDung": [
+      "Quy chế làm việc của Ban Chấp hành Đảng bộ xã, phường",
+      "Quy chế làm việc của Ban Thường vụ Đảng ủy xã, phường",
+      "Quy chế quy định nhiệm vụ, quyền hạn tập thể và cá nhân; nguyên tắc, chế độ làm việc và quan hệ công tác của Đảng ủy xã, phường"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_LAM_VIEC_BAN_CHI_DAO_XA_PHUONG",
+    "priority": 110,
+    "titleKeywords": [
+      "Quy chế làm việc Ban Chỉ đạo",
+      "Quy chế hoạt động Ban Chỉ đạo",
+      "Ban Chỉ đạo Đảng ủy xã",
+      "Ban Chỉ đạo Đảng ủy phường",
+      "Nhiệm vụ, quyền hạn Trưởng ban, Phó Trưởng ban",
+      "Cơ quan thường trực Ban Chỉ đạo"
+    ],
+    "doiTuongApDung": "Ban Chỉ đạo do Đảng ủy, Ban Thường vụ Đảng ủy xã, phường thành lập; Trưởng ban, các Phó Trưởng ban, thành viên và cơ quan thường trực.",
+    "loaiVanBanApDung": [
+      "Quy chế làm việc của Ban Chỉ đạo cấp xã, phường",
+      "Quy chế hoạt động của Ban Chỉ đạo cấp xã, phường",
+      "Quy chế quy định nhiệm vụ, quyền hạn, chế độ làm việc, phối hợp, kiểm tra và trách nhiệm của thành viên Ban Chỉ đạo"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_PHOI_HOP_UBKT_BAN_XAY_DUNG_DANG_VAN_PHONG_DANG_UY_XA_PHUONG",
+    "priority": 115,
+    "titleKeywords": [
+      "Quy chế phối hợp Ủy ban Kiểm tra với Ban Xây dựng Đảng",
+      "Quy chế phối hợp Ủy ban Kiểm tra với Văn phòng Đảng ủy",
+      "Phối hợp trong công tác kiểm tra, giám sát và kỷ luật Đảng",
+      "Trách nhiệm phối hợp của Ủy ban Kiểm tra Đảng ủy",
+      "Quy chế phối hợp UBKT Đảng ủy xã",
+      "Quy chế phối hợp UBKT Đảng ủy phường"
+    ],
+    "doiTuongApDung": "Ủy ban Kiểm tra Đảng ủy xã, phường; Ban Xây dựng Đảng; Văn phòng Đảng ủy và cơ quan, cá nhân liên quan đến công tác kiểm tra, giám sát, kỷ luật Đảng.",
+    "loaiVanBanApDung": [
+      "Quy chế phối hợp giữa Ủy ban Kiểm tra Đảng ủy với Ban Xây dựng Đảng",
+      "Quy chế phối hợp giữa Ủy ban Kiểm tra Đảng ủy với Văn phòng Đảng ủy",
+      "Quy chế phối hợp trong tham mưu và thực hiện công tác kiểm tra, giám sát, kỷ luật Đảng ở xã, phường"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_NGUOI_DUNG_DAU_CAP_UY_TIEP_DAN_XA_PHUONG",
+    "priority": 115,
+    "titleKeywords": [
+      "Quy chế người đứng đầu cấp ủy tiếp dân",
+      "Quy chế Bí thư Đảng ủy tiếp công dân",
+      "Đối thoại trực tiếp với dân",
+      "Xử lý phản ánh, kiến nghị của dân",
+      "Tiếp dân của người đứng đầu cấp ủy xã",
+      "Tiếp dân của người đứng đầu cấp ủy phường"
+    ],
+    "doiTuongApDung": "Bí thư, người đứng đầu cấp ủy xã, phường; cơ quan tham mưu, cơ quan tiếp công dân và tổ chức, cá nhân có phản ánh, kiến nghị, khiếu nại, tố cáo.",
+    "loaiVanBanApDung": [
+      "Quy chế người đứng đầu cấp ủy xã, phường tiếp dân",
+      "Quy chế đối thoại trực tiếp với dân của người đứng đầu cấp ủy",
+      "Quy chế tiếp nhận, xử lý phản ánh, kiến nghị của dân tại cấp xã, phường"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_BAO_VE_BI_MAT_NHA_NUOC_AN_TOAN_AN_NINH_MANG_XA_PHUONG",
+    "priority": 110,
+    "titleKeywords": [
+      "Quy chế bảo vệ bí mật nhà nước",
+      "Quy chế an toàn, an ninh mạng",
+      "Quy chế bảo vệ hệ thống mạng máy tính",
+      "Quản lý, sử dụng và bảo vệ hệ thống mạng",
+      "Bảo đảm an toàn thông tin, an ninh dữ liệu",
+      "Quản lý tài liệu mật, dữ liệu và thiết bị"
+    ],
+    "doiTuongApDung": "Cơ quan Đảng, tổ chức đảng, cán bộ, công chức, viên chức và cá nhân có tiếp cận tài liệu mật hoặc sử dụng mạng, thiết bị, hệ thống và dữ liệu của Đảng tại xã, phường.",
+    "loaiVanBanApDung": [
+      "Quy chế bảo vệ bí mật nhà nước",
+      "Quy chế quản lý, sử dụng và bảo vệ hệ thống mạng máy tính",
+      "Quy chế bảo đảm an toàn, an ninh mạng và an ninh dữ liệu",
+      "Quy chế quản lý tài liệu, dữ liệu, tài khoản, thiết bị và xử lý sự cố an toàn thông tin"
+    ]
+  },
+  {
+    "templateCode": "QUY_CHE_HOAT_DONG_TRANG_THONG_TIN_DIEN_TU_XA_PHUONG",
+    "priority": 110,
+    "titleKeywords": [
+      "Quy chế hoạt động Trang thông tin điện tử",
+      "Quy chế hoạt động Cổng thông tin điện tử",
+      "Quy chế hoạt động chuyên trang tuyên truyền nội bộ",
+      "Ban Biên tập Trang thông tin điện tử",
+      "Quy trình kiểm duyệt, đăng tải thông tin",
+      "Quản lý, vận hành Trang thông tin điện tử Đảng ủy"
+    ],
+    "doiTuongApDung": "Ban Biên tập Trang thông tin điện tử; Ban Tuyên giáo và Dân vận; Văn phòng Đảng ủy; cơ quan chuyên trách tham mưu; chi bộ, đảng bộ cơ sở và cá nhân cung cấp tin, bài.",
+    "loaiVanBanApDung": [
+      "Quy chế hoạt động Trang thông tin điện tử của Đảng ủy xã, phường",
+      "Quy chế quản lý, vận hành Cổng thông tin điện tử",
+      "Quy chế hoạt động chuyên trang tuyên truyền nội bộ",
+      "Quy chế quy định trách nhiệm cung cấp, biên tập, kiểm duyệt, đăng tải và khai thác thông tin điện tử"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_NGUOI_DUNG_DAU_CAP_UY_TIEP_DAN_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "ĐẢNG ỦY [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ]",
+  "trichYeu": "người đứng đầu cấp ủy [XÃ/PHƯỜNG] tiếp dân, đối thoại trực tiếp với dân và xử lý những phản ánh, kiến nghị của dân",
+  "cauDanChuyenTiep": "Ban Thường vụ Đảng ủy ban hành Quy chế như sau:",
+  "cauKetHanhChinh": "Quy chế này có hiệu lực kể từ ngày ký...",
+  "doanCanCu": "- Căn cứ Điều lệ Đảng Cộng sản Việt Nam;\n- Căn cứ Quy định số 11-QĐi/TW;\n- Căn cứ Luật Tiếp công dân, Luật Khiếu nại, Luật Tố cáo;\n- Căn cứ Quy chế làm việc của Ban Chấp hành Đảng bộ [XÃ/PHƯỜNG] [TÊN ĐƠN VỊ];",
+  "cacMuc": [
+    {
+      "code": "Điều 1",
+      "tieuDeMuc": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "noiDungChiTiet": "1. Quy chế này quy định mục đích, nguyên tắc, trách nhiệm, thẩm quyền, quy trình của người đứng đầu cấp ủy trong việc tiếp dân, đối thoại trực tiếp với dân và xử lý phản ánh, kiến nghị, khiếu nại, tố cáo.\n2. Quy chế áp dụng đối với người đứng đầu cấp ủy; người phản ánh, kiến nghị, khiếu nại, tố cáo; các cơ quan, tổ chức, cá nhân liên quan."
+    },
+    {
+      "code": "Điều 2",
+      "tieuDeMuc": "Nguyên tắc thực hiện",
+      "noiDungChiTiet": "[QUY ĐỊNH NGUYÊN TẮC TÔN TRỌNG, LẮNG NGHE NHÂN DÂN; THỰC HIỆN ĐÚNG THẨM QUYỀN; BẢO ĐẢM DÂN CHỦ, CÔNG KHAI, MINH BẠCH; KHÔNG NÉ TRÁNH, ĐÙN ĐẨY TRÁCH NHIỆM; BẢO ĐẢM AN NINH, TRẬT TỰ]."
+    },
+    {
+      "code": "Điều 3",
+      "tieuDeMuc": "Trách nhiệm của người đứng đầu cấp ủy",
+      "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CẤP ỦY TRONG TIẾP DÂN, ĐỐI THOẠI TRỰC TIẾP VỚI DÂN VÀ CHỈ ĐẠO XỬ LÝ PHẢN ÁNH, KIẾN NGHỊ, KHIẾU NẠI, TỐ CÁO]."
+    },
+    {
+      "code": "Điều 4",
+      "tieuDeMuc": "Trách nhiệm của các cơ quan tham mưu",
+      "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA VĂN PHÒNG ĐẢNG ỦY TRONG VIỆC CHỦ TRÌ; UBKT, BAN XÂY DỰNG ĐẢNG, CÔNG AN, MTTQ VÀ CÁC CƠ QUAN LIÊN QUAN TRONG VIỆC PHỐI HỢP]."
+    },
+    {
+      "code": "Điều 5",
+      "tieuDeMuc": "Thời gian, địa điểm, hình thức tiếp dân",
+      "noiDungChiTiet": "[QUY ĐỊNH THỜI GIAN TIẾP DÂN ÍT NHẤT [SỐ NGÀY]/THÁNG; ĐỊA ĐIỂM TIẾP DÂN; HÌNH THỨC TIẾP DÂN TRỰC TIẾP HOẶC TRỰC TUYẾN NẾU PHÙ HỢP]."
+    },
+    {
+      "code": "Điều 6",
+      "tieuDeMuc": "Quy trình và thời hạn tiếp nhận, xử lý",
+      "noiDungChiTiet": "1. Tiếp nhận nội dung thuộc thẩm quyền.\n2. Chuyển, chỉ đạo cơ quan có thẩm quyền giải quyết.\n3. Thông báo bằng văn bản cho người phản ánh/kiến nghị.\n4. Theo dõi, đôn đốc, tổng hợp kết quả."
+    },
+    {
+      "code": "Điều 7",
+      "tieuDeMuc": "Tổ chức thực hiện",
+      "noiDungChiTiet": ""
+    }
+  ]
+}

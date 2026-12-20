@@ -2,8 +2,14 @@ target/
 .git
 .gitignore
 uploads/
+backups/
+logs/
 *.log
 *.tmp
 .idea
 .vscode
 node_modules
+schema.sql
+web_assist_ai-*.sql
+mysql-*.sql
+*-backup.sql

@@ -1,8 +1,8 @@
 package com.saasai.admin;
 
 import com.saasai.entity.BillingInvoice;
-import com.saasai.entity.TransactionRecord;
 import com.saasai.feature.payment.PaymentQrService;
+import com.saasai.feature.payment.TransactionDTO;
 import com.saasai.repository.BillingInvoiceRepository;
 import com.saasai.repository.TransactionRecordRepository;
 
@@ -42,9 +42,10 @@ public class PaymentAdminServiceImpl implements PaymentAdminService {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public List<TransactionDTO> listTransactions() {
         return transactionRecordRepository.findAll().stream()
-                .map(this::toTransactionDto)
+                .map(TransactionDTO::from)
                 .collect(Collectors.toList());
     }
 
@@ -106,17 +107,6 @@ public class PaymentAdminServiceImpl implements PaymentAdminService {
         );
     }
 
-    private TransactionDTO toTransactionDto(TransactionRecord t) {
-        return new TransactionDTO(
-                t.getId(),
-                t.getInvoiceId(),
-                t.getExternalTransactionId(),
-                t.getAmount() != null ? t.getAmount().longValue() : null,
-                t.getStatus(),
-                t.getCreatedAt()
-        );
-    }
-
     @Override
     @Transactional(readOnly = true)
     public List<TransactionDTO> searchTransactions(
@@ -132,7 +122,7 @@ public class PaymentAdminServiceImpl implements PaymentAdminService {
                         to
                 )
                 .stream()
-                .map(this::toTransactionDto)
+                .map(TransactionDTO::from)
                 .toList();
     }
 }

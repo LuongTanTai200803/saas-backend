@@ -1,0 +1,106 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_BAO_VE_BI_MAT_NHA_NUOC_AN_TOAN_AN_NINH_MANG_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "[CƠ QUAN BAN HÀNH]",
+  "trichYeu": "bảo vệ bí mật nhà nước/tổ chức, quản lý, sử dụng, bảo vệ hệ thống mạng máy tính và bảo đảm an toàn, an ninh mạng trong [TÊN CƠ QUAN/ĐƠN VỊ]",
+  "cauDanChuyenTiep": "Ban Thường vụ [TÊN CƠ QUAN BAN HÀNH] ban hành Quy chế như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [LUẬT BẢO VỆ BÍ MẬT NHÀ NƯỚC/LUẬT AN NINH MẠNG/CÁC VĂN BẢN LIÊN QUAN];\n- Căn cứ [QUY ĐỊNH, QUY CHẾ CỦA TRUNG ƯƠNG, TỈNH ỦY/THÀNH ỦY];\n- Xét đề nghị của [VĂN PHÒNG/ĐƠN VỊ THAM MƯU];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh",
+          "noiDungChiTiet": "[QUY ĐỊNH PHẠM VI ĐIỀU CHỈNH VỀ BẢO VỆ BÍ MẬT NHÀ NƯỚC, QUẢN LÝ, SỬ DỤNG, BẢO VỆ HỆ THỐNG MẠNG, DỮ LIỆU VÀ BẢO ĐẢM AN TOÀN, AN NINH MẠNG]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Đối tượng áp dụng",
+          "noiDungChiTiet": "[QUY ĐỊNH CƠ QUAN ĐẢNG, TỔ CHỨC ĐẢNG, CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÀ CÁ NHÂN CÓ TIẾP CẬN TÀI LIỆU MẬT HOẶC SỬ DỤNG MẠNG, THIẾT BỊ, DỮ LIỆU CỦA ĐẢNG]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "[GIẢI THÍCH CÁC THUẬT NGỮ KỸ THUẬT HOẶC NGHIỆP VỤ ĐƯỢC SỬ DỤNG TRONG QUY CHẾ NẾU CÓ]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nguyên tắc chung",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUYÊN TẮC THỰC HIỆN ĐÚNG THẨM QUYỀN; BẢO MẬT; BẢO ĐẢM AN TOÀN; CHỦ ĐỘNG PHÒNG NGỪA; PHÁT HIỆN, NGĂN CHẶN VÀ XỬ LÝ KỊP THỜI CÁC NGUY CƠ, SỰ CỐ]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Các hành vi bị nghiêm cấm",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC HÀNH VI BỊ NGHIÊM CẤM TRONG BẢO VỆ BÍ MẬT NHÀ NƯỚC, QUẢN LÝ HỆ THỐNG MẠNG, DỮ LIỆU VÀ BẢO ĐẢM AN TOÀN, AN NINH MẠNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "QUẢN LÝ, SỬ DỤNG/BẢO VỆ TÀI LIỆU, DỮ LIỆU, HỆ THỐNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Soạn thảo, phát hành, sao chụp, lưu giữ, giao nhận, tiêu hủy tài liệu",
+          "noiDungChiTiet": "[QUY ĐỊNH QUY TRÌNH VÀ TRÁCH NHIỆM TRONG SOẠN THẢO, PHÁT HÀNH, SAO CHỤP, LƯU GIỮ, GIAO NHẬN VÀ TIÊU HỦY TÀI LIỆU]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Quản lý tài khoản, thiết bị, hệ thống, đường truyền",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC CẤP, QUẢN LÝ, SỬ DỤNG TÀI KHOẢN; QUẢN LÝ THIẾT BỊ, HỆ THỐNG VÀ ĐƯỜNG TRUYỀN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "BẢO ĐẢM AN TOÀN, AN NINH",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Quản lý sự cố",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC PHÁT HIỆN, THÔNG BÁO, TIẾP NHẬN, XỬ LÝ VÀ BÁO CÁO SỰ CỐ AN TOÀN, AN NINH]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Quản lý rủi ro",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC NHẬN DIỆN, ĐÁNH GIÁ, PHÒNG NGỪA VÀ KIỂM SOÁT RỦI RO ĐỐI VỚI TÀI LIỆU, DỮ LIỆU VÀ HỆ THỐNG]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Trách nhiệm cơ quan, cá nhân",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA CƠ QUAN, ĐƠN VỊ VÀ CÁ NHÂN TRONG BẢO ĐẢM AN TOÀN, AN NINH]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM TRIỂN KHAI, HƯỚNG DẪN, KIỂM TRA VÀ ĐÔN ĐỐC THỰC HIỆN QUY CHẾ]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Điều khoản chuyển tiếp nếu có",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC NỘI DUNG CHUYỂN TIẾP NẾU CÓ]."
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": "[QUY ĐỊNH NGÀY HIỆU LỰC CỦA QUY CHẾ]"
+        }
+      ]
+    }
+  ]
+}

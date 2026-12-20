@@ -1,0 +1,101 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_LAM_VIEC_CAP_TINH",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ LÀM VIỆC",
+  "coQuanBanHanh": "[TÊN CƠ QUAN BAN HÀNH]",
+  "trichYeu": "của [TÊN CƠ QUAN/TỔ CHỨC], nhiệm kỳ [NHIỆM KỲ]",
+  "cauDanChuyenTiep": "[TÊN CƠ QUAN CÓ THẨM QUYỀN] ban hành Quy chế làm việc của [TÊN CƠ QUAN], như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [CĂN CỨ 1];\n- Căn cứ [CĂN CỨ 2];\n- Xét đề nghị của [CƠ QUAN/ĐƠN VỊ ĐỀ NGHỊ].",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của [TẬP THỂ]",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của [THÀNH VIÊN/CHỨC DANH]",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nhiệm vụ, quyền hạn của [NGƯỜI ĐỨNG ĐẦU/CẤP PHÓ]",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "NGUYÊN TẮC VÀ CHẾ ĐỘ LÀM VIỆC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Nguyên tắc làm việc",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Chế độ làm việc",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Chế độ hội nghị, thông tin, báo cáo",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Chế độ ban hành, quản lý văn bản",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "QUAN HỆ CÔNG TÁC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Quan hệ với cấp trên",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Quan hệ với các cơ quan tham mưu, giúp việc",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Quan hệ với cấp ủy, tổ chức đảng, cơ quan liên quan",
+          "noiDungChiTiet": ""
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Trách nhiệm tổ chức thực hiện",
+          "noiDungChiTiet": ""
+        },
+        {
+          "code": "Điều ...",
+          "tieuDeMuc": "Hiệu lực thi hành",
+          "noiDungChiTiet": ""
+        }
+      ]
+    }
+  ]
+}

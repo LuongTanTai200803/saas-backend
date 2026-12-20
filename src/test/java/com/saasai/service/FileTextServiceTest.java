@@ -16,110 +16,124 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 
 @ExtendWith(MockitoExtension.class)
 class FileTextServiceTest {
 
-@Mock
-private FileNormalizedTextRedisRepository fileTextRedisRepository;
+        @Mock
+        private FileNormalizedTextRedisRepository fileTextRedisRepository;
 
-@Mock
-private FileMetadataRepository fileMetadataRepository;
+        @Mock
+        private FileMetadataRepository fileMetadataRepository;
 
-@InjectMocks
-private FileTextService fileTextService;
+        @InjectMocks
+        private FileTextService fileTextService;
 
-@Test
-void getNormalizedText_shouldReturnFromRedis_whenCacheHit() {
-    String fileId = UUID.randomUUID().toString();
-    String userId = "user-uuid-1";
-    String cachedText = "normalized-from-redis";
+        @Test
+        void getNormalizedText_shouldReturnFromRedis_whenCacheHit() {
+                String fileId = UUID.randomUUID().toString();
+                String userId = "user-uuid-1";
+                String cachedText = "normalized-from-redis";
 
-    when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.of(cachedText));
+                when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
+                                .thenReturn(Optional.of(FileMetadata.builder().fileId(fileId).build()));
+                when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.of(cachedText));
 
-    String result = fileTextService.getNormalizedText(fileId, userId);
+                String result = fileTextService.getNormalizedText(fileId, userId);
 
-    assertEquals(cachedText, result);
-    verify(fileMetadataRepository, never()).findByFileIdAndUser_UserId(fileId, userId);
-    verify(fileTextRedisRepository, never()).save(fileId, cachedText);
-}
+                assertEquals(cachedText, result);
+                verify(fileMetadataRepository).findByFileIdAndUser_UserId(fileId, userId);
+                verify(fileTextRedisRepository, never()).save(fileId, cachedText);
+        }
 
-@Test
-void getNormalizedText_shouldFallbackToDbAndCache_whenCacheMiss() {
-    String fileId = UUID.randomUUID().toString();
-    String userId = "user-uuid-1";
-    String dbText = "normalized-from-db";
+        @Test
+        void getNormalizedText_shouldRejectOtherUsersFileBeforeReadingCache() {
+                String fileId = UUID.randomUUID().toString();
+                String userId = "other-user";
+                when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
+                                .thenReturn(Optional.empty());
 
-    FileMetadata metadata = FileMetadata.builder()
-            .fileId(fileId)
-            .normalizedText(dbText)
-            .build();
+                assertThrows(IllegalArgumentException.class,
+                                () -> fileTextService.getNormalizedText(fileId, userId));
 
-    when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.empty());
-    when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
-            .thenReturn(Optional.of(metadata));
+                verifyNoInteractions(fileTextRedisRepository);
+        }
 
-    String result = fileTextService.getNormalizedText(fileId, userId);
+        @Test
+        void getNormalizedText_shouldFallbackToDbAndCache_whenCacheMiss() {
+                String fileId = UUID.randomUUID().toString();
+                String userId = "user-uuid-1";
+                String dbText = "normalized-from-db";
 
-    assertEquals(dbText, result);
-    verify(fileMetadataRepository).findByFileIdAndUser_UserId(fileId, userId);
-    verify(fileTextRedisRepository).save(fileId, dbText);
-}
+                FileMetadata metadata = FileMetadata.builder()
+                                .fileId(fileId)
+                                .normalizedText(dbText)
+                                .build();
 
-@Test
-void getNormalizedText_shouldThrow_whenNotFoundInRedisAndDb() {
-    String fileId = UUID.randomUUID().toString();
-    String userId = "user-uuid-1";
+                when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.empty());
+                when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
+                                .thenReturn(Optional.of(metadata));
 
-    when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.empty());
-    when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
-            .thenReturn(Optional.empty());
+                String result = fileTextService.getNormalizedText(fileId, userId);
 
-    RuntimeException ex = assertThrows(
-            RuntimeException.class,
-            () -> fileTextService.getNormalizedText(fileId, userId)
-    );
+                assertEquals(dbText, result);
+                verify(fileMetadataRepository).findByFileIdAndUser_UserId(fileId, userId);
+                verify(fileTextRedisRepository).save(fileId, dbText);
+        }
 
-    assertEquals("File không tồn tại hoặc không thuộc về người dùng hiện tại!", ex.getMessage());
-    verify(fileMetadataRepository).findByFileIdAndUser_UserId(fileId, userId);
-}
+        @Test
+        void getNormalizedText_shouldThrow_whenNotFoundInRedisAndDb() {
+                String fileId = UUID.randomUUID().toString();
+                String userId = "user-uuid-1";
 
-@Test
-void getNormalizedText_shouldStripFilePrefix_andStillWork() {
-    String rawFileId = "file_" + UUID.randomUUID();
-    String fileId = rawFileId.substring(5);
-    String userId = "user-uuid-1";
-    String dbText = "normalized-from-db";
+                when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
+                                .thenReturn(Optional.empty());
 
-    FileMetadata metadata = FileMetadata.builder()
-            .fileId(fileId)
-            .normalizedText(dbText)
-            .build();
+                RuntimeException ex = assertThrows(
+                                RuntimeException.class,
+                                () -> fileTextService.getNormalizedText(fileId, userId));
 
-    when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.empty());
-    when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
-            .thenReturn(Optional.of(metadata));
+                assertEquals("Không tìm thấy file hoặc bạn không có quyền truy cập", ex.getMessage());
+                verify(fileMetadataRepository).findByFileIdAndUser_UserId(fileId, userId);
+                verifyNoInteractions(fileTextRedisRepository);
+        }
 
-    String result = fileTextService.getNormalizedText(rawFileId, userId);
+        @Test
+        void getNormalizedText_shouldStripFilePrefix_andStillWork() {
+                String rawFileId = "file_" + UUID.randomUUID();
+                String fileId = rawFileId.substring(5);
+                String userId = "user-uuid-1";
+                String dbText = "normalized-from-db";
 
-    assertEquals(dbText, result);
-    verify(fileTextRedisRepository).find(fileId);
-    verify(fileTextRedisRepository).save(fileId, dbText);
-}
+                FileMetadata metadata = FileMetadata.builder()
+                                .fileId(fileId)
+                                .normalizedText(dbText)
+                                .build();
 
-@Test
-void getNormalizedText_shouldThrow_whenFileIdInvalidUuid() {
-    String badFileId = "file_not-a-uuid";
-    String userId = "user-uuid-1";
+                when(fileTextRedisRepository.find(fileId)).thenReturn(Optional.empty());
+                when(fileMetadataRepository.findByFileIdAndUser_UserId(fileId, userId))
+                                .thenReturn(Optional.of(metadata));
 
-    IllegalArgumentException ex = assertThrows(
-            IllegalArgumentException.class,
-            () -> fileTextService.getNormalizedText(badFileId, userId)
-    );
+                String result = fileTextService.getNormalizedText(rawFileId, userId);
 
-    assertEquals("fileId không hợp lệ: " + badFileId, ex.getMessage());
-    verify(fileTextRedisRepository, never()).find(org.mockito.ArgumentMatchers.anyString());
-    verify(fileMetadataRepository, never()).findByFileIdAndUser_UserId(org.mockito.ArgumentMatchers.anyString(), org.mockito.ArgumentMatchers.anyString());
-}
+                assertEquals(dbText, result);
+                verify(fileTextRedisRepository).find(fileId);
+                verify(fileTextRedisRepository).save(fileId, dbText);
+        }
+
+        @Test
+        void getNormalizedText_shouldThrow_whenFileIdInvalidUuid() {
+                String badFileId = "file_not-a-uuid";
+                String userId = "user-uuid-1";
+
+                IllegalArgumentException ex = assertThrows(
+                                IllegalArgumentException.class,
+                                () -> fileTextService.getNormalizedText(badFileId, userId));
+
+                assertEquals("Không tìm thấy file hoặc bạn không có quyền truy cập", ex.getMessage());
+                verify(fileMetadataRepository).findByFileIdAndUser_UserId("not-a-uuid", userId);
+                verifyNoInteractions(fileTextRedisRepository);
+        }
 }

@@ -65,8 +65,16 @@ HƯỚNG DẪN TRÍCH XUẤT CÁC TRƯỜNG CỤ THỂ:
 - "coQuanBanHanh": Dòng tên cơ quan ban hành ngay dưới tên loại văn bản nếu có (ví dụ: "CỦA BAN THƯỜNG VỤ TỈNH ỦY"). Nếu không có thì để rỗng "".
 - "trichYeu": Trích yếu nội dung văn bản (dòng bắt đầu bằng "về...", "Về việc..."). Sử dụng placeholder cho phần nội dung biến đổi.
 - "doanCanCu": Phần căn cứ, bối cảnh, đánh giá tình hình trước phần chỉ thị/quyết nghị.
-- "cauDanChuyenTiep": Câu dẫn trực tiếp trước khi đi vào các mục/điều chính (ví dụ: "Ban Thường vụ Tỉnh ủy yêu cầu... tập trung thực hiện một số nhiệm vụ trọng tâm sau:").
+- "cauDanChuyenTiep": Câu dẫn trực tiếp trước khi đi vào các mục/điều chính (ví dụ: "Ban Thường vụ Tỉnh ủy yêu cầu... tập trung thực hiện một số nhiệm vụ trọng tâm sau:"). 
 - "cauKetHanhChinh": Câu/đoạn kết mang tính thể thức ở cuối văn bản nếu có.
+  KHÔNG được trích xuất:
+  - Phần "Nơi nhận".
+  - Danh sách cơ quan, cá nhân nhận văn bản.
+  - Dòng lưu văn bản như "Lưu: ...".
+  - Khối chữ ký, chức danh ký, tên người ký.
+  - Các thành phần thể thức nằm ngoài nội dung kết thúc văn bản.
+
+  Nếu không có câu kết phù hợp thì trả về chuỗi rỗng "".
 
 ĐỐI VỚI "cacMuc" VÀ CẤU TRÚC PHÂN CẤP:
 - Mỗi mục lớn (I, II... hoặc 1, 2... hoặc Điều 1, Điều 2...) là 1 phần tử trong mảng "cacMuc".
@@ -75,7 +83,7 @@ HƯỚNG DẪN TRÍCH XUẤT CÁC TRƯỜNG CỤ THỂ:
 SCHEMA OUTPUT BẮT BUỘC:
 
 {
-  "source": "USER_UPLOAD",
+  "source": "SYSTEM",
   "templateCode": "templateCode: xác định mẫu cụ thể bên trong topic.
 
 Ví dụ: QUYET_DINH_PHE_DUYET_KET_QUA

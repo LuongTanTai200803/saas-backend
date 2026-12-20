@@ -1,0 +1,93 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_HOC_TAP_QUAN_TRIET_TUYEN_TRUYEN_VAN_BAN_DANG",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về tổ chức nghiên cứu, học tập, quán triệt, tuyên truyền và triển khai thực hiện các văn bản của Đảng",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] ban hành Quy định [TÊN QUY ĐỊNH] như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "Căn cứ [CÁC VĂN BẢN CỦA ĐẢNG QUY ĐỊNH VỀ NGHIÊN CỨU, HỌC TẬP, QUÁN TRIỆT, TUYÊN TRUYỀN VÀ TRIỂN KHAI THỰC HIỆN VĂN BẢN CỦA ĐẢNG];",
+  "cacMuc": [
+    {
+      "code": "CHUONG_I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "[PHẠM VI ĐIỀU CHỈNH VÀ ĐỐI TƯỢNG ÁP DỤNG]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_2",
+          "tieuDeMuc": "Giải thích từ ngữ",
+          "noiDungChiTiet": "Các văn bản của Đảng trong Quy định này gồm: [CÁC LOẠI VĂN BẢN CỦA ĐẢNG THUỘC PHẠM VI QUÁN TRIỆT, TUYÊN TRUYỀN VÀ TRIỂN KHAI THỰC HIỆN].",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_3",
+          "tieuDeMuc": "Yêu cầu",
+          "noiDungChiTiet": "1. Đổi mới, hiệu quả, đúng đối tượng, phù hợp thực tiễn.\n2. Cán bộ, đảng viên tham gia nghiêm túc, đầy đủ.\n3. Đẩy mạnh ứng dụng công nghệ thông tin, chuyển đổi số.\n4. Tăng cường kiểm tra, giám sát, đánh giá hiệu quả.",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_II",
+      "tieuDeMuc": "NHỮNG QUY ĐỊNH CỤ THỂ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "DIEU_4",
+          "tieuDeMuc": "Quy trình, trách nhiệm tổ chức nghiên cứu, học tập, quán triệt",
+          "noiDungChiTiet": "Bước 1. Xây dựng văn bản chỉ đạo, hướng dẫn.\nBước 2. Tổ chức hội nghị.\nBước 3. Kiểm tra, đánh giá kết quả.\nBước 4. Báo cáo kết quả thực hiện.",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_5",
+          "tieuDeMuc": "Đối tượng nghiên cứu, học tập, quán triệt",
+          "noiDungChiTiet": "[XÁC ĐỊNH ĐỐI TƯỢNG, NỘI DUNG VÀ HÌNH THỨC NGHIÊN CỨU, HỌC TẬP, QUÁN TRIỆT]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_6",
+          "tieuDeMuc": "Báo cáo viên",
+          "noiDungChiTiet": "[TIÊU CHUẨN, NHIỆM VỤ, TRÁCH NHIỆM VÀ PHÂN CÔNG BÁO CÁO VIÊN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_7",
+          "tieuDeMuc": "Viết thu hoạch cá nhân",
+          "noiDungChiTiet": "[ĐỐI TƯỢNG, YÊU CẦU, NỘI DUNG VÀ VIỆC ĐÁNH GIÁ BẢN THU HOẠCH CÁ NHÂN]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_8",
+          "tieuDeMuc": "Triển khai thực hiện văn bản của Đảng",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ TỔ CHỨC TRIỂN KHAI, CỤ THỂ HÓA VÀ THỰC HIỆN VĂN BẢN CỦA ĐẢNG]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_9",
+          "tieuDeMuc": "Đánh giá chất lượng tổ chức học tập, quán triệt",
+          "noiDungChiTiet": "[TIÊU CHÍ, PHƯƠNG PHÁP VÀ TRÁCH NHIỆM ĐÁNH GIÁ CHẤT LƯỢNG TỔ CHỨC HỌC TẬP, QUÁN TRIỆT]",
+          "tieuMuc": []
+        },
+        {
+          "code": "DIEU_10",
+          "tieuDeMuc": "Chế độ báo cáo, kiểm tra, giám sát",
+          "noiDungChiTiet": "[QUY ĐỊNH VỀ CHẾ ĐỘ BÁO CÁO, KIỂM TRA, GIÁM SÁT VÀ ĐÁNH GIÁ KẾT QUẢ THỰC HIỆN]",
+          "tieuMuc": []
+        }
+      ]
+    },
+    {
+      "code": "CHUONG_III",
+      "tieuDeMuc": "ĐIỀU KHOẢN THI HÀNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ]
+}

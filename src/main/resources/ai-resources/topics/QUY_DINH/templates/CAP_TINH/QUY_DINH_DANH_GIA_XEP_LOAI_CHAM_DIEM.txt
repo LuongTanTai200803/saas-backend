@@ -1,0 +1,78 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_DINH_DANH_GIA_XEP_LOAI_CHAM_DIEM",
+  "topicCode": "QUY_DINH",
+  "tenLoaiVanBan": "QUY ĐỊNH",
+  "coQuanBanHanh": "[CHỦ THỂ BAN HÀNH]",
+  "trichYeu": "về kiểm điểm, đánh giá, xếp loại/chấm điểm [CHẤT LƯỢNG TẬP THỂ, CÁ NHÂN, CHI BỘ, ĐẢNG VIÊN HOẶC CÁN BỘ LÃNH ĐẠO, QUẢN LÝ]",
+  "cauDanChuyenTiep": "[CHỦ THỂ BAN HÀNH] quy định như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [VĂN BẢN LÀM CĂN CỨ BAN HÀNH];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "[QUY ĐỊNH PHẠM VI, NỘI DUNG, ĐỐI TƯỢNG VÀ PHẠM VI ÁP DỤNG CỦA VIỆC KIỂM ĐIỂM, ĐÁNH GIÁ, XẾP LOẠI, CHẤM ĐIỂM ĐỐI VỚI TẬP THỂ, CÁ NHÂN TRONG HỆ THỐNG CHÍNH TRỊ; CHI BỘ, ĐẢNG VIÊN VÀ CÁN BỘ LÃNH ĐẠO, QUẢN LÝ]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Mục đích, yêu cầu",
+          "noiDungChiTiet": "1. Bảo đảm thống nhất, đồng bộ [TRONG CÔNG TÁC KIỂM ĐIỂM, ĐÁNH GIÁ, XẾP LOẠI VÀ CHẤM ĐIỂM].\n2. Đánh giá đúng thực chất, chống hình thức.\n3. Gắn đánh giá với kết quả thực hiện nhiệm vụ [VÀ SẢN PHẨM, HIỆU QUẢ CÔNG TÁC]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nguyên tắc đánh giá",
+          "noiDungChiTiet": "1. Tập trung dân chủ.\n2. Tự phê bình và phê bình.\n3. Khách quan, công khai, minh bạch.\n4. Kết hợp định tính và định lượng."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "TIÊU CHÍ, PHƯƠNG PHÁP, QUY TRÌNH",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Tiêu chí đánh giá",
+          "noiDungChiTiet": "1. Nhóm tiêu chí: [XÁC ĐỊNH CÁC NHÓM TIÊU CHÍ ĐÁNH GIÁ THEO TỪNG ĐỐI TƯỢNG].\n2. Thang điểm: [QUY ĐỊNH THANG ĐIỂM, TRỌNG SỐ VÀ CÁCH TÍNH ĐIỂM NẾU CÓ].\n3. Căn cứ xếp loại: [QUY ĐỊNH CĂN CỨ, ĐIỀU KIỆN VÀ NGƯỠNG ĐIỂM ĐỂ XẾP LOẠI]."
+        },
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Phương pháp đánh giá",
+          "noiDungChiTiet": "[QUY ĐỊNH PHƯƠNG PHÁP TỰ ĐÁNH GIÁ, ĐÁNH GIÁ CỦA CẤP CÓ THẨM QUYỀN, LẤY Ý KIẾN VÀ ĐỐI CHIẾU KẾT QUẢ THỰC HIỆN NHIỆM VỤ]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Quy trình đánh giá",
+          "noiDungChiTiet": "Bước 1. [TỰ KIỂM ĐIỂM, TỰ ĐÁNH GIÁ VÀ CHẤM ĐIỂM].\nBước 2. [TỔ CHỨC NHẬN XÉT, THAM GIA Ý KIẾN VÀ THẨM ĐỊNH KẾT QUẢ].\nBước 3. [CẤP CÓ THẨM QUYỀN XEM XÉT, QUYẾT ĐỊNH VÀ CÔNG BỐ KẾT QUẢ]."
+        },
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Mức xếp loại",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC MỨC XẾP LOẠI, ĐIỀU KIỆN, TIÊU CHÍ VÀ NGƯỠNG ĐIỂM TƯƠNG ỨNG VỚI TỪNG MỨC]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Sử dụng kết quả đánh giá",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC SỬ DỤNG KẾT QUẢ ĐÁNH GIÁ, XẾP LOẠI LÀM CĂN CỨ TRONG CÔNG TÁC CÁN BỘ, THI ĐUA, KHEN THƯỞNG, QUY HOẠCH, ĐÀO TẠO VÀ CÁC NỘI DUNG LIÊN QUAN]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "THẨM QUYỀN, TRÁCH NHIỆM, TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": []
+    }
+  ],
+  "phuLuc": [
+    "Mẫu phiếu chấm điểm",
+    "Mẫu báo cáo",
+    "Mẫu bản kiểm điểm"
+  ]
+}

@@ -12,6 +12,9 @@ import lombok.*;
 @Builder
 public class Assistant {
 
+    @Column(name = "assistant_code", nullable = false)
+    private String assistantCode;
+
     @Id
     @Column(name = "assistant_id")
     private Integer assistantId;

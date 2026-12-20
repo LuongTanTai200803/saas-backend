@@ -1,0 +1,128 @@
+{
+  "source": "SYSTEM",
+  "templateCode": "QUY_CHE_HOAT_DONG_TRANG_THONG_TIN_DIEN_TU_XA_PHUONG",
+  "topicCode": "QUY_CHE",
+  "tenLoaiVanBan": "QUY CHẾ",
+  "coQuanBanHanh": "ĐẢNG ỦY [TÊN ĐƠN VỊ]",
+  "trichYeu": "hoạt động Trang thông tin điện tử [TÊN TRANG THÔNG TIN ĐIỆN TỬ]",
+  "cauDanChuyenTiep": "Ban Thường vụ Đảng ủy ban hành Quy chế hoạt động Trang thông tin điện tử như sau:",
+  "cauKetHanhChinh": "",
+  "doanCanCu": "- Căn cứ [CÁC NGHỊ ĐỊNH, THÔNG TƯ VỀ CUNG CẤP THÔNG TIN TRÊN MÔI TRƯỜNG MẠNG];\n- Căn cứ [QUY ĐỊNH VỀ CHỨC NĂNG, NHIỆM VỤ CỦA ĐẢNG ỦY];\n- Căn cứ [ĐỀ ÁN/QUYẾT ĐỊNH THÀNH LẬP TRANG THÔNG TIN ĐIỆN TỬ];\n- Căn cứ [KẾT LUẬN CỦA BAN THƯỜNG VỤ ĐẢNG ỦY];",
+  "cacMuc": [
+    {
+      "code": "Chương I",
+      "tieuDeMuc": "QUY ĐỊNH CHUNG",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 1",
+          "tieuDeMuc": "Phạm vi điều chỉnh, đối tượng áp dụng",
+          "noiDungChiTiet": "[QUY ĐỊNH PHẠM VI ĐIỀU CHỈNH VỀ TỔ CHỨC, QUẢN LÝ VÀ HOẠT ĐỘNG CỦA TRANG THÔNG TIN ĐIỆN TỬ; ĐỐI TƯỢNG ÁP DỤNG GỒM CƠ QUAN CHỦ TRÌ, BAN BIÊN TẬP, CƠ QUAN, ĐƠN VỊ VÀ CÁ NHÂN CÓ LIÊN QUAN]."
+        },
+        {
+          "code": "Điều 2",
+          "tieuDeMuc": "Địa chỉ truy cập",
+          "noiDungChiTiet": "[QUY ĐỊNH TÊN MIỀN, ĐỊA CHỈ TRUY CẬP CHÍNH THỨC CỦA TRANG THÔNG TIN ĐIỆN TỬ]."
+        },
+        {
+          "code": "Điều 3",
+          "tieuDeMuc": "Nguyên tắc hoạt động",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUYÊN TẮC HOẠT ĐỘNG: TUÂN THỦ QUY ĐỊNH PHÁP LUẬT VÀ QUY ĐỊNH CỦA ĐẢNG; BẢO ĐẢM TÍNH ĐỊNH HƯỚNG, CHÍNH XÁC, KỊP THỜI; BẢO VỆ BÍ MẬT NHÀ NƯỚC VÀ AN TOÀN THÔNG TIN]."
+        },
+        {
+          "code": "Điều 4",
+          "tieuDeMuc": "Chức năng, nhiệm vụ",
+          "noiDungChiTiet": "[QUY ĐỊNH CHỨC NĂNG THÔNG TIN, TUYÊN TRUYỀN, PHỔ BIẾN CHỦ TRƯƠNG, ĐƯỜNG LỐI CỦA ĐẢNG, CHÍNH SÁCH, PHÁP LUẬT CỦA NHÀ NƯỚC VÀ NHIỆM VỤ CHÍNH TRỊ CỦA ĐỊA PHƯƠNG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương II",
+      "tieuDeMuc": "QUẢN LÝ HOẠT ĐỘNG CỦA TRANG THÔNG TIN ĐIỆN TỬ",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 5",
+          "tieuDeMuc": "Trách nhiệm của cơ quan chủ trì",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CHỈ ĐẠO, QUẢN LÝ CHUNG; PHÂN CÔNG NHÂN SỰ; ĐỊNH HƯỚNG NỘI DUNG VÀ KIỂM TRA HOẠT ĐỘNG CỦA TRANG THÔNG TIN ĐIỆN TỬ]."
+        },
+        {
+          "code": "Điều 6",
+          "tieuDeMuc": "Trách nhiệm của Văn phòng Đảng ủy",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM THAM MƯU, BẢO ĐẢM ĐIỀU KIỆN KỸ THUẬT, QUẢN LÝ TÀI KHOẢN, HỖ TRỢ VẬN HÀNH VÀ PHỐI HỢP DUY TRÌ HOẠT ĐỘNG CỦA TRANG]."
+        }
+      ]
+    },
+    {
+      "code": "Chương III",
+      "tieuDeMuc": "NHIỆM VỤ, QUYỀN HẠN CỦA BAN BIÊN TẬP",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 7",
+          "tieuDeMuc": "Nhiệm vụ của Ban Biên tập",
+          "noiDungChiTiet": "[QUY ĐỊNH NHIỆM VỤ XÂY DỰNG KẾ HOẠCH, ĐỊNH HƯỚNG NỘI DUNG; TIẾP NHẬN, BIÊN TẬP, KIỂM DUYỆT VÀ ĐĂNG TẢI THÔNG TIN; THEO DÕI, ĐÁNH GIÁ HIỆU QUẢ HOẠT ĐỘNG]."
+        },
+        {
+          "code": "Điều 8",
+          "tieuDeMuc": "Nội dung thông tin đăng tải",
+          "noiDungChiTiet": "[QUY ĐỊNH CÁC NHÓM NỘI DUNG ĐƯỢC ĐĂNG TẢI, BAO GỒM THÔNG TIN CHỈ ĐẠO, ĐIỀU HÀNH; HOẠT ĐỘNG CỦA ĐẢNG ỦY VÀ ĐỊA PHƯƠNG; CÔNG TÁC XÂY DỰNG ĐẢNG; THÔNG TIN TUYÊN TRUYỀN VÀ CÁC NỘI DUNG KHÁC ĐƯỢC PHÉP CÔNG KHAI]."
+        },
+        {
+          "code": "Điều 9",
+          "tieuDeMuc": "Quy trình kiểm duyệt, đăng tải, xử lý thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH QUY TRÌNH TIẾP NHẬN, KIỂM TRA, BIÊN TẬP, PHÊ DUYỆT, ĐĂNG TẢI, ĐÍNH CHÍNH HOẶC GỠ BỎ THÔNG TIN; PHÂN ĐỊNH TRÁCH NHIỆM VÀ THẨM QUYỀN Ở TỪNG KHÂU]."
+        }
+      ]
+    },
+    {
+      "code": "Chương IV",
+      "tieuDeMuc": "VẬN HÀNH, KHAI THÁC",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 10",
+          "tieuDeMuc": "Trách nhiệm cung cấp thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA CÁC CƠ QUAN, ĐƠN VỊ, CHI BỘ, ĐẢNG BỘ CƠ SỞ VÀ CÁ NHÂN TRONG VIỆC CUNG CẤP TIN, BÀI, TƯ LIỆU CHO TRANG]."
+        },
+        {
+          "code": "Điều 11",
+          "tieuDeMuc": "Thời gian cung cấp thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH THỜI HẠN, TẦN SUẤT VÀ THỜI ĐIỂM CUNG CẤP TIN, BÀI; YÊU CẦU CẬP NHẬT THÔNG TIN ĐỊNH KỲ HOẶC ĐỘT XUẤT NẾU CÓ]."
+        },
+        {
+          "code": "Điều 12",
+          "tieuDeMuc": "Bảo đảm vận hành",
+          "noiDungChiTiet": "[QUY ĐỊNH ĐIỀU KIỆN NHÂN LỰC, KINH PHÍ, HẠ TẦNG KỸ THUẬT, BẢO TRÌ, AN TOÀN THÔNG TIN VÀ XỬ LÝ SỰ CỐ ĐỂ DUY TRÌ HOẠT ĐỘNG CỦA TRANG]."
+        },
+        {
+          "code": "Điều 13",
+          "tieuDeMuc": "Khai thác thông tin",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC KHAI THÁC, SỬ DỤNG, CHIA SẺ VÀ TRÍCH DẪN THÔNG TIN ĐĂNG TẢI; BẢO ĐẢM ĐÚNG MỤC ĐÍCH VÀ QUY ĐỊNH VỀ BẢN QUYỀN, BẢO MẬT]."
+        }
+      ]
+    },
+    {
+      "code": "Chương V",
+      "tieuDeMuc": "TỔ CHỨC THỰC HIỆN",
+      "noiDungChiTiet": "",
+      "tieuMuc": [
+        {
+          "code": "Điều 14",
+          "tieuDeMuc": "Kinh phí thực hiện",
+          "noiDungChiTiet": "[QUY ĐỊNH NGUỒN KINH PHÍ, NỘI DUNG CHI VÀ TRÁCH NHIỆM QUẢN LÝ, SỬ DỤNG KINH PHÍ PHỤC VỤ HOẠT ĐỘNG CỦA TRANG]."
+        },
+        {
+          "code": "Điều 15",
+          "tieuDeMuc": "Khen thưởng và xử lý vi phạm",
+          "noiDungChiTiet": "[QUY ĐỊNH VIỆC KHEN THƯỞNG TẬP THỂ, CÁ NHÂN CÓ ĐÓNG GÓP; XEM XÉT, XỬ LÝ CÁC HÀNH VI VI PHẠM QUY CHẾ]."
+        },
+        {
+          "code": "Điều 16",
+          "tieuDeMuc": "Tổ chức thực hiện",
+          "noiDungChiTiet": "[QUY ĐỊNH TRÁCH NHIỆM CỦA BAN BIÊN TẬP, VĂN PHÒNG ĐẢNG ỦY, CÁC CƠ QUAN, ĐƠN VỊ VÀ CÁ NHÂN LIÊN QUAN TRONG VIỆC TRIỂN KHAI, THEO DÕI VÀ THỰC HIỆN QUY CHẾ]."
+        }
+      ]
+    }
+  ]
+}
