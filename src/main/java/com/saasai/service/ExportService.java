@@ -108,8 +108,6 @@ public class ExportService {
                                 .orElseThrow(() -> new NoSuchElementException(
                                                 "Session không tồn tại hoặc không thuộc user"));
 
-                String status = session.getStatus().name();
-
                 // 3. Lấy Wizard Form
                 String wizardStateJson = draftFileService.getFormDataBySession(
                                 sessionUuid,
@@ -131,8 +129,7 @@ public class ExportService {
                 AiTemplateContent template = aiTemplateService.resolve(
                                 session,
                                 form.getLoaiVanBan(),
-                                routeInput
-                );
+                                routeInput);
 
                 // 4. AI JSON
                 // case 1: lấy body từ AI output đã lưu trong session (nếu có)
@@ -156,8 +153,15 @@ public class ExportService {
                                                                 0,
                                                                 Math.min(180, template.templateContent().length()))));
                 System.out.println("============================");
-                System.out.println("====" + session.getStatus() + " ====");
-                if (session.getStatus() == ChatSession.SessionStatus.DRAFT) {
+
+                TemplateDocument.Body aiBody = nghiQuyetExportService.parseBodyFromAi(aiJsonResponse);
+                boolean hasAiBody = aiBody != null
+                                && aiBody.getCacMuc() != null
+                                && !aiBody.getCacMuc().isEmpty();
+
+                if (hasAiBody) {
+                        body = aiBody;
+                } else if (session.getStatus() == ChatSession.SessionStatus.DRAFT) {
                         body = nghiQuyetExportService.buildBodyFromWizardBySpec(
                                         form,
                                         template.templateContent());
@@ -167,12 +171,8 @@ public class ExportService {
                         }
 
                 } else if (session.getStatus() == ChatSession.SessionStatus.EDITING) {
-                        body = nghiQuyetExportService.parseBodyFromAi(
-                                        aiJsonResponse);
-                        if (body == null || body.getCacMuc() == null || body.getCacMuc().isEmpty()) {
-                                throw new IllegalStateException(
-                                                "AI response không hợp lệ, không fallback sang wizard khi đã gọi AI");
-                        }
+                        throw new IllegalStateException(
+                                        "AI response không hợp lệ, không fallback sang wizard khi đã gọi AI");
 
                 } else {
                         throw new IllegalStateException(

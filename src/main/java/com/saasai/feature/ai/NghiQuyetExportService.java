@@ -8,6 +8,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.saasai.dto.DocumentFormDTO;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.stereotype.Service;
+import org.springframework.util.StringUtils;
 
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
@@ -76,18 +77,39 @@ public class NghiQuyetExportService {
                         // Tiêu đề vẫn là String bình thường
                         item.put(
                                         "tieuDeMuc",
-                                        nullToEmpty(section.getTieuDeMuc()));
+                                        formatTopLevelSectionHeading(section));
 
-                        // Nội dung GIỮ NGUYÊN String.
-                        // Không split ở đây.
-                        String content = section.getNoiDungChiTiet();
-
-                        if (content == null || content.isBlank()) {
-                                content = "Thiếu dữ liệu để hoàn thiện mục này.";
-                        }
+                        // Nội dung GIỮ NGUYÊN String và mở rộng mục con.
+                        String content = buildRenderableSectionContent(section);
 
                         item.put("noiDungChiTiet",
-                                        new TextRenderData(content));
+                                        new TextRenderData(safe(section.getNoiDungChiTiet())));
+
+                        List<Map<String, Object>> tieuMucRender = new ArrayList<>();
+                        if (section.getTieuMuc() != null) {
+                                for (TemplateDocument.SubSection subSection : section.getTieuMuc()) {
+                                        if (subSection == null) {
+                                                continue;
+                                        }
+
+                                        String code = safe(subSection.getCode());
+                                        String title = safe(subSection.getTieuDeMuc());
+                                        String subHeading;
+                                        if (!code.isBlank() && !title.isBlank()) {
+                                                subHeading = code + ". " + title;
+                                        } else if (!code.isBlank()) {
+                                                subHeading = code + ".";
+                                        } else {
+                                                subHeading = title;
+                                        }
+
+                                        Map<String, Object> subItem = new HashMap<>();
+                                        subItem.put("tieuDeTieuMuc", subHeading);
+                                        subItem.put("noiDungTieuMuc", safe(subSection.getNoiDungChiTiet()));
+                                        tieuMucRender.add(subItem);
+                                }
+                        }
+                        item.put("tieu_muc", tieuMucRender);
 
                         cacMucRender.add(item);
                 }
@@ -163,6 +185,7 @@ public class NghiQuyetExportService {
                 List<TemplateDocument.BodySection> sections = new ArrayList<>();
                 for (TemplateDocument.SectionSpec spec : specs) {
                         TemplateDocument.BodySection s = new TemplateDocument.BodySection();
+                        s.setCode(safe(spec.getCode()));
                         s.setTieuDeMuc(safe(spec.getTieuDeMacDinh()));
                         s.setNoiDungChiTiet(buildSectionDetail(form, spec));
                         sections.add(s);
@@ -259,10 +282,12 @@ public class NghiQuyetExportService {
                         TemplateDocument.BodySection out = new TemplateDocument.BodySection();
 
                         // TIÊU ĐỀ: luôn lấy từ TXT template
+                        out.setCode(safe(spec.getCode()));
                         out.setTieuDeMuc(
                                         safe(spec.getTieuDeMacDinh()));
 
-                        // NỘI DUNG: lấy từ AI, vẫn giữ nguyên String và \n
+                        // NỘI DUNG: lấy từ AI, gồm cả mục con tieuMuc.
+                        out.setTieuMuc(aiSection.getTieuMuc());
                         out.setNoiDungChiTiet(
                                         safe(aiSection.getNoiDungChiTiet()));
 
@@ -298,6 +323,70 @@ public class NghiQuyetExportService {
                 String canCu = firstNotBlank(form.getVanBanChiDao(), "");
                 String phapLy = firstNotBlank(form.getVanBanPhapLy(), "");
                 return (canCu + (phapLy.isBlank() ? "" : "\n" + phapLy)).trim();
+        }
+
+        private String formatTopLevelSectionHeading(TemplateDocument.BodySection section) {
+                String code = safe(section == null ? null : section.getCode());
+                String title = safe(section == null ? null : section.getTieuDeMuc());
+
+                if (code.isBlank()) {
+                        return title;
+                }
+                if (title.isBlank()) {
+                        return code;
+                }
+                return code + ". " + title;
+        }
+
+        private String buildRenderableSectionContent(TemplateDocument.BodySection section) {
+                if (section == null) {
+                        return "Thiếu dữ liệu để hoàn thiện mục này.";
+                }
+
+                List<String> parts = new ArrayList<>();
+
+                if (StringUtils.hasText(section.getNoiDungChiTiet())) {
+                        parts.add(section.getNoiDungChiTiet().trim());
+                }
+
+                if (section.getTieuMuc() != null) {
+                        for (TemplateDocument.SubSection subSection : section.getTieuMuc()) {
+                                if (subSection == null) {
+                                        continue;
+                                }
+
+                                String title = safe(subSection.getTieuDeMuc());
+                                String content = safe(subSection.getNoiDungChiTiet());
+                                if (title.isBlank() && content.isBlank()) {
+                                        continue;
+                                }
+
+                                String code = safe(subSection.getCode());
+                                String heading = title;
+                                if (!code.isBlank() && !title.isBlank()) {
+                                        heading = code + ". " + title;
+                                } else if (!code.isBlank()) {
+                                        heading = code + ".";
+                                }
+
+                                StringBuilder subPart = new StringBuilder();
+                                if (!heading.isBlank()) {
+                                        subPart.append(heading);
+                                }
+                                if (!content.isBlank()) {
+                                        if (subPart.length() > 0) {
+                                                subPart.append("\n");
+                                        }
+                                        subPart.append(content);
+                                }
+                                parts.add(subPart.toString().trim());
+                        }
+                }
+
+                String rendered = String.join("\n\n", parts).trim();
+                return rendered.isBlank()
+                                ? "Thiếu dữ liệu để hoàn thiện mục này."
+                                : rendered;
         }
 
         // Tìm template DOCX theo thứ tự

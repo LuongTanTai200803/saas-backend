@@ -68,6 +68,7 @@ public class TemplateDocument {
         private String code;
         private String tieuDeMuc;
         private String noiDungChiTiet;
+        private List<SubSection> tieuMuc = new ArrayList<>();
 
         public String getTieuDeMuc() {
             return tieuDeMuc;
@@ -91,6 +92,44 @@ public class TemplateDocument {
 
         public void setCode(String code) {
             this.code = code;
+        }
+
+        public List<SubSection> getTieuMuc() {
+            return tieuMuc;
+        }
+
+        public void setTieuMuc(List<SubSection> tieuMuc) {
+            this.tieuMuc = tieuMuc != null ? tieuMuc : new ArrayList<>();
+        }
+    }
+
+    public static class SubSection {
+        private String code;
+        private String tieuDeMuc;
+        private String noiDungChiTiet;
+
+        public String getCode() {
+            return code;
+        }
+
+        public void setCode(String code) {
+            this.code = code;
+        }
+
+        public String getTieuDeMuc() {
+            return tieuDeMuc;
+        }
+
+        public void setTieuDeMuc(String tieuDeMuc) {
+            this.tieuDeMuc = tieuDeMuc;
+        }
+
+        public String getNoiDungChiTiet() {
+            return noiDungChiTiet;
+        }
+
+        public void setNoiDungChiTiet(String noiDungChiTiet) {
+            this.noiDungChiTiet = noiDungChiTiet;
         }
     }
 

@@ -246,7 +246,8 @@ public class AiCompletionService {
                                 modelRoute,
                                 messages,
                                 input.getUserText(),
-                                context.templateContent().templateFileName());
+                                context.templateContent().templateFileName(),
+                                true);
         }
 
         // =========================================================
@@ -340,7 +341,8 @@ public class AiCompletionService {
                                 modelRoute,
                                 messages,
                                 input.getUserText(),
-                                context.templateContent().templateFileName());
+                                context.templateContent().templateFileName(),
+                                true);
         }
 
         // =========================================================
@@ -446,9 +448,17 @@ public class AiCompletionService {
                                 Không được thay đổi bố cục, số mục,
                                 tên mục, thứ tự mục nếu không cần thiết.
 
+                                QUY TẮC MỤC CHA CÓ TIỂU MỤC:
+                                - Nếu một mục cấp cao có mảng "tieuMuc" không rỗng, giữ "noiDungChiTiet" của mục cấp cao là chuỗi rỗng "".
+                                - Không thêm câu mở đầu, nội dung, câu tổng kết hoặc câu kết vào "noiDungChiTiet" của mục cấp cao có "tieuMuc".
+                                - Giữ nguyên nội dung "noiDungChiTiet" của từng tiểu mục; không xóa, gộp hoặc chuyển nội dung tiểu mục lên mục cha.
+                                - Nếu có câu kết văn bản, giữ câu đó ở trường "cauKetHanhChinh" cấp cao nhất khi trường này đã có trong cấu trúc. Không đặt câu kết vào mục cha hoặc tiểu mục; không tự thêm trường mới.
+                                - Trước khi trả kết quả, kiểm tra mọi mục có "tieuMuc": "noiDungChiTiet" của mục cha phải là "" và nội dung chi tiết chỉ nằm ở các tiểu mục tương ứng.
+
                                 %s
-                                """.formatted(
-                                templateBlock.toString().trim());
+                                """
+                                .formatted(
+                                                templateBlock.toString().trim());
         }
 
         private void appendIfNotBlank(
@@ -723,7 +733,8 @@ public class AiCompletionService {
                         ModelRoute modelRoute,
                         List<OpenRouterMessageDTO> messages,
                         String userText,
-                        String templateFileName) {
+                        String templateFileName,
+                        boolean clearParentContentWithSubsections) {
 
                 // compute hold
                 double baseHold = creditPricingService.getBaseHoldDefault();
@@ -801,6 +812,13 @@ public class AiCompletionService {
                         throw new IllegalStateException("AI không trả về kết quả");
                 }
 
+                String resultContent = aiResult.content();
+                if (clearParentContentWithSubsections) {
+                        resultContent = RefineResultNormalizer.clearParentContentWithSubsections(
+                                        resultContent,
+                                        objectMapper);
+                }
+
                 // 14. On success: compute pricing and settle
                 long promptTokens = aiResult.promptTokens();
                 long completionTokens = aiResult.completionTokens();
@@ -830,7 +848,7 @@ public class AiCompletionService {
                                 chatSessionService.saveAiResult(
                                                 session.getSessionId(),
                                                 user.getUserId(),
-                                                aiResult.content());
+                                                resultContent);
 
                                 chatSessionService.appendUserMessage(
                                                 session.getSessionUuid(),
@@ -853,7 +871,7 @@ public class AiCompletionService {
 
                 // 16. Response
                 return AiProviderResultDTO.builder()
-                                .content(aiResult.content())
+                                .content(resultContent)
                                 .model(aiResult.model())
                                 .finishReason(aiResult.finishReason())
                                 .promptTokens(aiResult.promptTokens())
