@@ -247,7 +247,7 @@ public class AiCompletionService {
                                 messages,
                                 input.getUserText(),
                                 context.templateContent().templateFileName(),
-                                false);
+                                true);
         }
 
         // =========================================================
@@ -456,8 +456,9 @@ public class AiCompletionService {
                                 - Trước khi trả kết quả, kiểm tra mọi mục có "tieuMuc": "noiDungChiTiet" của mục cha phải là "" và nội dung chi tiết chỉ nằm ở các tiểu mục tương ứng.
 
                                 %s
-                                """.formatted(
-                                templateBlock.toString().trim());
+                                """
+                                .formatted(
+                                                templateBlock.toString().trim());
         }
 
         private void appendIfNotBlank(
